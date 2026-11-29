@@ -1,7 +1,31 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26112804
+! Serial: 26112900
 ! Part: 02/06
+||rajabackpacker88.blogspot.com^
+||rajabakarat79.blogspot.com^
+||rajabakarat9.blogspot.com^
+||rajabakarat99.blogspot.com^
+||rajabandar-qq.blogspot.com^
+||rajabandar88.blogspot.com^
+||rajabandar99-1.blogspot.com^
+||rajabandar99-2.blogspot.com^
+||rajabandar99-3.blogspot.com^
+||rajabandar99-4.blogspot.com^
+||rajabandar99-game.blogspot.com^
+||rajabandar99-x.blogspot.com^
+||rajabandar999.blogspot.com^
+||rajabandar9999.blogspot.com^
+||rajabandarkiukiu.blogspot.com^
+||rajabandarpoker.blogspot.com^
+||rajabandarq.blogspot.com^
+||rajabandarq-0014.blogspot.com^
+||rajabandarq-0020.blogspot.com^
+||rajabandarq-18.blogspot.com^
+||rajabandarq-20.blogspot.com^
+||rajabandarq-com.blogspot.com^
+||rajabandarq00011.blogspot.com^
+||rajabandarq00018.blogspot.com^
 ||rajabandarq00028.blogspot.com^
 ||rajabandarq001.blogspot.com^
 ||rajabandarq0012.blogspot.com^
@@ -2460,6 +2484,7 @@
 ||rimbatvac.blogspot.com^
 ||rimbatvad.blogspot.com^
 ||rimbatvae.blogspot.com^
+||rimbatvagu.blogspot.com^
 ||rimbatvga.blogspot.com^
 ||rimbatvgb.blogspot.com^
 ||rimbatvgc.blogspot.com^
@@ -88607,6 +88632,7 @@
 ||boundlessbitesblog.com^
 ||boundlesscorporation.com^
 ||boundlessfreebies.com^
+||boundlessinc.com^
 ||boundlessnecromancer.com^
 ||boundlessroamad.com^
 ||boundlife.com^
@@ -175201,6 +175227,7 @@
 ||ceriaubm.com^
 ||ceriaubobt365.com^
 ||ceriaunditoto.com^
+||ceriawin.com^
 ||e3.ceriawlatogl88.com^
 ||f3.ceriawlatogl88.com^
 ||g3.ceriawlatogl88.com^
@@ -180046,6 +180073,7 @@
 ||charterandmay.com^
 ||charterboatcuda.com^
 ||charterboatdeliverance.com^
+||charterbuscleveland.com^
 ||charterbuslines.com^
 ||chartercapt.com^
 ||chartercollegeaviation.com^
@@ -386149,6 +386177,7 @@
 ||doshisha-sports.com^
 ||doshishoes.com^
 ||privacy.dosingel.com^
+||dosis35.com^
 ||dosisinc.com^
 ||dosisporno.com^
 ||dosity.com^
@@ -405042,6 +405071,7 @@
 ||dubaiseafoodexpo.com^
 ||dubaisehat.com^
 ||selamanya.dubaisejati.com^
+||dubaisenang.com^
 ||dubaiseru.com^
 ||dubaiservicecenter.com^
 ||dubaiservicesuae.com^
@@ -535292,6 +535322,7 @@
 ||flourandoak.com^
 ||flourdonutsandbakery.com^
 ||flouredframe.com^
+||flourette.com^
 ||flourishbaking.com^
 ||flourishfloralartistry.com^
 ||flourishingteens.com^
@@ -584251,6 +584282,7 @@
 ||gak-pernah-sarjana31.com^
 ||gak-pernah-sarjana32.com^
 ||gak-pernah-sarjana33.com^
+||gak-pernah-sarjana34.com^
 ||gak-pernah-sarjana4.com^
 ||gak-pernah-sarjana6.com^
 ||gak-pernah-sarjana7.com^
@@ -677027,6 +677059,7 @@
 ||hahasurga.com^
 ||481.hahasurga-login.com^
 ||982.hahasurga-login.com^
+||asyik.hahasurga-login.com^
 ||busa.hahasurga-login.com^
 ||kultur.hahasurga-login.com^
 ||l1.hahasurga-login.com^
@@ -746870,6 +746903,7 @@
 ||hintporn.com^
 ||hintwave.com^
 ||hinyong.com^
+||hinyoukika-saito.com^
 ||hio168.com^
 ||hiobesar95.com^
 ||hioctane.com^
@@ -913179,6 +913213,7 @@
 ||dewadorakita.it.com^
 ||dewadoraku.it.com^
 ||5rzv08xsjs.dewagame88.it.com^
+||dewahoki369.it.com^
 ||dewahoki88.it.com^
 ||agendewa.dewahoki88.it.com^
 ||cuanmax.dewahoki88.it.com^
@@ -931154,6 +931189,7 @@
 ||askd8.jala4drj.com^
 ||baje.jala4drj.com^
 ||bear1.jala4drj.com^
+||d7sd.jala4drj.com^
 ||dfhbfd.jala4drj.com^
 ||dh.jala4drj.com^
 ||domoy.jala4drj.com^
@@ -931220,6 +931256,7 @@
 ||utaa3.jala4drj.com^
 ||v26.jala4drj.com^
 ||wetr.jala4drj.com^
+||whte3.jala4drj.com^
 ||wolo.jala4drj.com^
 ||ysprs.jala4drj.com^
 ||zzy.jala4drj.com^
@@ -931229,6 +931266,7 @@
 ||zx.jala4dsb.com^
 ||jala4ge7.com^
 ||0aoc4.jala4jhd.com^
+||384fa.jala4jhd.com^
 ||954fc.jala4jhd.com^
 ||asike.jala4jhd.com^
 ||biasz.jala4jhd.com^
@@ -931246,6 +931284,7 @@
 ||jskfa.jala4jhd.com^
 ||juju.jala4jhd.com^
 ||krw2.jala4jhd.com^
+||lisse.jala4jhd.com^
 ||loms.jala4jhd.com^
 ||mamod.jala4jhd.com^
 ||meww.jala4jhd.com^
@@ -931265,6 +931304,7 @@
 ||rune.jala4jhd.com^
 ||runi.jala4jhd.com^
 ||runu.jala4jhd.com^
+||sana.jala4jhd.com^
 ||smile.jala4jhd.com^
 ||soy8.jala4jhd.com^
 ||tddy.jala4jhd.com^
@@ -931282,7 +931322,9 @@
 ||aldf.jala4l08.com^
 ||asifmkp.jala4l08.com^
 ||bib2.jala4l08.com^
+||carde.jala4l08.com^
 ||chap.jala4l08.com^
+||dlgh.jala4l08.com^
 ||fadel.jala4l08.com^
 ||fadil.jala4l08.com^
 ||glee.jala4l08.com^
@@ -931293,6 +931335,7 @@
 ||mnwq.jala4l08.com^
 ||ncs1.jala4l08.com^
 ||sdjf.jala4l08.com^
+||sjf34.jala4l08.com^
 ||sld.jala4l08.com^
 ||wod.jala4l08.com^
 ||ws.jala4l08.com^
@@ -931357,6 +931400,7 @@
 ||staza.jala4qhs.com^
 ||uefe.jala4qhs.com^
 ||uhds.jala4qhs.com^
+||ulad.jala4qhs.com^
 ||wads.jala4qhs.com^
 ||wenn.jala4qhs.com^
 ||wonn.jala4qhs.com^
@@ -931404,6 +931448,7 @@
 ||nds.jala8ijh.com^
 ||nqas.jala8ijh.com^
 ||obs4.jala8ijh.com^
+||plo2.jala8ijh.com^
 ||selen.jala8ijh.com^
 ||sh2rd.jala8ijh.com^
 ||swa0p.jala8ijh.com^
@@ -932710,6 +932755,7 @@
 ||l829i.jalapum81.com^
 ||limlo.jalapum81.com^
 ||lomlo.jalapum81.com^
+||momo.jalapum81.com^
 ||topz.jalapum81.com^
 ||uki.jalapum81.com^
 ||vbnm02.jalapum81.com^
@@ -933127,6 +933173,7 @@
 ||iiih.jalavux29.com^
 ||lomlo.jalavux29.com^
 ||mcd.jalavux29.com^
+||mdl.jalavux29.com^
 ||mzid.jalavux29.com^
 ||nadia88.jalavux29.com^
 ||neyko.jalavux29.com^
@@ -1019300,6 +1019347,7 @@
 ||kampungbola99wow.com^
 ||kampungbudayapolowijen.com^
 ||kampungbunda.com^
+||kampungcahaya.com^
 ||kampungcapsa.com^
 ||kampungcepat.com^
 ||kampungcerah.com^
@@ -1020672,8 +1020720,10 @@
 ||kangcook.com^
 ||kangcumi.com^
 ||kangdepoeu.com^
+||kangdepofr.com^
 ||kangdepogo.com^
 ||kangdepoid.com^
+||kangdepois.com^
 ||kangdepojp.com^
 ||kangdepoo.com^
 ||kang.kangdeporesmi.com^
@@ -1112995,6 +1113045,7 @@
 ||lakustamina.com^
 ||lakusuara.com^
 ||lakusuarahati.com^
+||lakusuaramerdu.com^
 ||lakusudah.com^
 ||lakusudut.com^
 ||lakusuka.com^
@@ -1246628,6 +1246679,7 @@
 ||mamangbet88.com^
 ||amp.mamangcuan.com^
 ||mamangdes.com^
+||mamanggacoran.com^
 ||mamanghoki77.com^
 ||mamanghoki88.com^
 ||mamangpunyaracikan.com^
@@ -1444421,6 +1444473,8 @@
 ||nobarhpbola.com^
 ||nobarid1.com^
 ||nobarid3.com^
+||nobarid4.com^
+||nobarid5.com^
 ||nobarindo.com^
 ||nobarjav.com^
 ||nobarkeluaran.com^
@@ -1459610,6 +1459664,7 @@
 ||nusa211-jiwa.com^
 ||nusa211meledak.com^
 ||nusa211merdeka.com^
+||nusa211pro.com^
 ||nusa211view.com^
 ||nusa211web.com^
 ||nusa21a.com^
@@ -1532241,6 +1532296,9 @@
 ||ayok.paris88-grivance.com^
 ||jp.paris88-grivance.com^
 ||kita.paris88-grivance.com^
+||main1.paris88-grivance.com^
+||main2.paris88-grivance.com^
+||main3.paris88-grivance.com^
 ||main4.paris88-grivance.com^
 ||main5.paris88-grivance.com^
 ||pasti.paris88-grivance.com^
@@ -1715746,6 +1715804,7 @@
 ||raja77hajar.com^
 ||raja77harum.com^
 ||raja77helium.com^
+||raja77himbau.com^
 ||raja77jingga.com^
 ||raja77jiwa.com^
 ||raja77kering.com^
@@ -1719257,6 +1719316,7 @@
 ||rajalangit99.com^
 ||rajalangit99a.com^
 ||rajalangit99b.com^
+||rajalangitbos.com^
 ||rajalangitinfo.com^
 ||rajalangitkongsibet.com^
 ||rajalangitmungkin.com^
@@ -1731547,6 +1731607,7 @@
 ||ratumacau1.com^
 ||ratumacau4dd.com^
 ||ratumacau5.com^
+||vip.ratumacau7.com^
 ||ratumacauu.com^
 ||ratumadiun.com^
 ||ratumagelang.com^
@@ -1753227,6 +1753288,7 @@
 ||restaurantecancires.com^
 ||restaurantecanoa.com^
 ||restaurantecarlota.com^
+||restaurantecasaamadeo.com^
 ||restaurantecasadecitas.com^
 ||restaurantecasadosushi.com^
 ||restaurantecasagerardo.com^
@@ -1767846,6 +1767908,7 @@
 ||rochesterconcretesolutions.com^
 ||rochesterdeafclub.com^
 ||rochesterfutbolclub.com^
+||rochesterhillsmichigandentistry.com^
 ||rochesterjuneteenth.com^
 ||rochesterjunkremovers.com^
 ||rochesterkali.com^
@@ -1794520,6 +1794583,7 @@
 ||rrtogel.com^
 ||rrtoto.com^
 ||rrtotodemo.com^
+||rrtotoslot.com^
 ||rrtp99persen.com^
 ||rrtpdrag0n99.com^
 ||rrtpdrag0n999.com^
@@ -1850280,87 +1850344,3 @@
 ||rtprambo77hariini.com^
 ||rtprambototo.com^
 ||rtpramebola88.com^
-||rtpramentoto.com^
-||rtpramtoto.com^
-||rtpramuan88.com^
-||rtprans.com^
-||rtpransslot88.com^
-||rtpranswin.com^
-||rtprantai88.com^
-||rtprantaitoto.com^
-||rtprapi888.com^
-||rtprapitoto.com^
-||rtprapitoto171.com^
-||rtprapkpk.com^
-||rtpras.com^
-||rtpras777.com^
-||rtprasa4d.com^
-||rtprasakeren.com^
-||rtprasamantap.com^
-||rtprastatoto.com^
-||rtprastoto.com^
-||rtprastoto1.com^
-||rtprastoto2.com^
-||rtprastototop.com^
-||rtprastotoupdate.com^
-||rtpratebayi.com^
-||rtpratetoto.com^
-||rtpratetototogel.com^
-||datamacau.rtpratetototogel.com^
-||rtprating-solid188.com^
-||rtpratogacor.com^
-||rtpratogelmaju.com^
-||rtpratoto.com^
-||rtpratoto1.com^
-||rtpratovip.com^
-||rtpratting.com^
-||rtpratu129.com^
-||rtpratu27.com^
-||rtpratu29.com^
-||rtpratu3388.com^
-||rtpratu55.com^
-||rtpratu78.com^
-||rtpratubola303.com^
-||rtpratufafa.com^
-||rtpratugaming.com^
-||rtpratujd.com^
-||rtpratujudi.com^
-||rtpratulebah168.com^
-||rtpratulontejitu.com^
-||rtpraturesmi.com^
-||rtpratuselot.com^
-||rtpratuselot1.com^
-||rtpratuselotz.com^
-||rtpratuslot.com^
-||rtpratuslot1.com^
-||rtpratuslot138.com^
-||rtpratuslot303.com^
-||rtpratuzeus.com^
-||rtpratuzeuswin.com^
-||rtpravaslot.com^
-||rtprawit128.com^
-||rtpraya4d.com^
-||rtpraya999.com^
-||rtprb22.com^
-||rtprb88cihuy.com^
-||rtprbslot88.com^
-||rtprbtea.com^
-||rtprc55bet.com^
-||rtprcb4d.com^
-||rtprcti.com^
-||rtprctikeras.com^
-||rtprdtoto.com^
-||rtpreal24jam.com^
-||rtprealbet99.com^
-||rtprealgd8.com^
-||rtprealgd88.com^
-||rtprealidnarena.com^
-||rtprealkaskus.com^
-||link.rtprealpodiumtoto.com^
-||rtprealrb22.com^
-||rtprealtime.com^
-||rtprealtimegd8.com^
-||rtpreceh303.com^
-||rtpreceh88.com^
-||rtprectoto.com^
-||rtprectoto10.com^

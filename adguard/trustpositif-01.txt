@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26112804
+! Serial: 26112900
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||0gomovies.ac^
@@ -1189,6 +1189,7 @@
 ||afronet.africa^
 ||agennalo.africa^
 ||agenpaito.africa^
+||ajabu.africa^
 ||alurtoto.africa^
 ||novuhealth.amani.africa^
 ||armada777.africa^
@@ -7725,6 +7726,7 @@
 ||carsex.app^
 ||carta4.app^
 ||cartas.app^
+||carteltoto.app^
 ||cartoonporno.app^
 ||cartoonsporn.app^
 ||cartoonxxx.app^
@@ -16635,6 +16637,7 @@
 ||berlian177toto.netlify.app^
 ||berlian177vip.netlify.app^
 ||berlian189-id.netlify.app^
+||berlian777-yiwayiwa.netlify.app^
 ||berlian777main.netlify.app^
 ||berlian99-jokoboy.netlify.app^
 ||berlianbet22.netlify.app^
@@ -283859,6 +283862,7 @@
 ||koiprincess.biz^
 ||koislot.biz^
 ||koislot88.biz^
+||koitogel.biz^
 ||koitoto.biz^
 ||koitoto168.biz^
 ||koiwai.biz^
@@ -714517,6 +714521,7 @@
 ||kaa.jalama78.cc^
 ||kimz.jalama78.cc^
 ||kira34.jalama78.cc^
+||kite.jalama78.cc^
 ||klmc.jalama78.cc^
 ||kna.jalama78.cc^
 ||krm.jalama78.cc^
@@ -714546,8 +714551,10 @@
 ||pop2.jalama78.cc^
 ||sabr4.jalama78.cc^
 ||sayur.jalama78.cc^
+||snf38.jalama78.cc^
 ||taq.jalama78.cc^
 ||tata.jalama78.cc^
+||tudei.jalama78.cc^
 ||tuiz.jalama78.cc^
 ||yru2.jalama78.cc^
 ||zwtb.jalama78.cc^
@@ -725134,6 +725141,7 @@
 ||livejasmine.cc^
 ||livejili.cc^
 ||livemacau.cc^
+||display63.livenobar.cc^
 ||field821.livenobar.cc^
 ||friends.livenobar.cc^
 ||goal801.livenobar.cc^
@@ -879217,7 +879225,10 @@
 ||7kamustoto.cfd^
 ||7kuda.cfd^
 ||7legal4d.cfd^
+||lewisqq.7llsfell1g526wooden.cfd^
+||morganf.7llsfell1g526wooden.cfd^
 ||nick4u79.7llsfell1g526wooden.cfd^
+||roman7oo9.7llsfell1g526wooden.cfd^
 ||roman7p1x.7llsfell1g526wooden.cfd^
 ||roman7uux.7llsfell1g526wooden.cfd^
 ||roman7yt4.7llsfell1g526wooden.cfd^
@@ -880311,6 +880322,7 @@
 ||mimi.a5s4built5kdnnuhurt.cfd^
 ||mimi9d.a5s4built5kdnnuhurt.cfd^
 ||nia4k7z.a5s4built5kdnnuhurt.cfd^
+||niae9r.a5s4built5kdnnuhurt.cfd^
 ||niart.a5s4built5kdnnuhurt.cfd^
 ||nick1r9t.a5s4built5kdnnuhurt.cfd^
 ||roan7.a5s4built5kdnnuhurt.cfd^
@@ -1020234,6 +1020246,7 @@
 ||nick8p3v.c88k1wonderu067brave.cfd^
 ||nick9p1v.c88k1wonderu067brave.cfd^
 ||nick9v4z.c88k1wonderu067brave.cfd^
+||nicknih.c88k1wonderu067brave.cfd^
 ||osmarwvn.c88k1wonderu067brave.cfd^
 ||oswald2hpb.c88k1wonderu067brave.cfd^
 ||robpg8.c88k1wonderu067brave.cfd^
@@ -1044962,6 +1044975,7 @@
 ||beckymik9.q2l0completelyuea1piece.cfd^
 ||beckymmy5.q2l0completelyuea1piece.cfd^
 ||beckynj5.q2l0completelyuea1piece.cfd^
+||beckyo.q2l0completelyuea1piece.cfd^
 ||beckyokg3.q2l0completelyuea1piece.cfd^
 ||beckypo0.q2l0completelyuea1piece.cfd^
 ||beckyu72.q2l0completelyuea1piece.cfd^
@@ -1044969,9 +1044983,11 @@
 ||beckyvb4.q2l0completelyuea1piece.cfd^
 ||beckyxmwg.q2l0completelyuea1piece.cfd^
 ||beckyyu2.q2l0completelyuea1piece.cfd^
+||beckyz754.q2l0completelyuea1piece.cfd^
 ||beckyzz22.q2l0completelyuea1piece.cfd^
 ||ben9gq7.q2l0completelyuea1piece.cfd^
 ||benqqt6.q2l0completelyuea1piece.cfd^
+||bingo6koa.q2l0completelyuea1piece.cfd^
 ||britc18c.q2l0completelyuea1piece.cfd^
 ||britcji.q2l0completelyuea1piece.cfd^
 ||dantebc3.q2l0completelyuea1piece.cfd^
@@ -1045023,6 +1045039,7 @@
 ||nick9vys.q2l0completelyuea1piece.cfd^
 ||nickghx1.q2l0completelyuea1piece.cfd^
 ||nickj5m.q2l0completelyuea1piece.cfd^
+||nicktm5.q2l0completelyuea1piece.cfd^
 ||oswaldne8.q2l0completelyuea1piece.cfd^
 ||rayne4pl0.q2l0completelyuea1piece.cfd^
 ||roan5367.q2l0completelyuea1piece.cfd^
@@ -1064800,6 +1064817,7 @@
 ||toot.chat^
 ||topnhacaiuytin.chat^
 ||topslot88.chat^
+||toto138.chat^
 ||totokl.chat^
 ||totovip.chat^
 ||trenchddit.chat^
@@ -1197240,6 +1197258,7 @@
 ||legendtotoo1.club^
 ||legianbet.club^
 ||legianocasino-fr.club^
+||legit-sultangacor.club^
 ||legit77.club^
 ||legit77-asli.club^
 ||legit805.club^
@@ -1226185,6 +1226204,7 @@
 ||xocdiavn.club^
 ||xofls.club^
 ||xoilac.club^
+||xoilac3.club^
 ||xoilac7.club^
 ||xoilaclive.club^
 ||xoilactv3.club^
@@ -1260584,6 +1260604,7 @@
 ||gregoryfinkelson.co^
 ||gregorykeough.co^
 ||gregswensonphd.co^
+||grendbet88.co^
 ||gresik.co^
 ||greybet11.co^
 ||gridtoto.co^
@@ -1268777,6 +1268798,7 @@
 ||klikwin888.co^
 ||klikwin88new.co^
 ||klikwin99.co^
+||klikxxi.co^
 ||klikzeus999.co^
 ||klincibet.co^
 ||klinik4d.co^
@@ -1312320,6 +1312342,7 @@
 ||zabbet111.co^
 ||zabbet168.co^
 ||zadulqq.co^
+||zainbuilders.co^
 ||zaini.co^
 ||zakladki.co^
 ||zalandoshop.co^
@@ -1313064,6 +1313087,7 @@
 ||xdewa.codes^
 ||xn--w8jc5oub.codes^
 ||xnxx.codes^
+||xoilactv1.codes^
 ||xvideos.codes^
 ||xxxmovs.codes^
 ||youporngay.codes^
@@ -1390121,6 +1390145,7 @@
 ||id17.808bola27.com^
 ||808bola270.com^
 ||808bola272.com^
+||id32.808bola273.com^
 ||www3.808bola273.com^
 ||808bola29.com^
 ||id17.808bola29.com^
@@ -1390390,6 +1390415,7 @@
 ||idn299.808ontv1.com^
 ||idn300.808ontv1.com^
 ||idn305.808ontv1.com^
+||idn333.808ontv1.com^
 ||808ontv2.com^
 ||idn276.808ontv2.com^
 ||808petir.com^
@@ -1456001,6 +1456027,7 @@
 ||airtogel.airgunungmyoboku.com^
 ||akses.airgunungmyoboku.com^
 ||berdua.airgunungmyoboku.com^
+||berempat.airgunungmyoboku.com^
 ||bersatu.airgunungmyoboku.com^
 ||bertiga.airgunungmyoboku.com^
 ||cnm889.airgunungmyoboku.com^
@@ -1485632,6 +1485659,7 @@
 ||alphacomdvd.com^
 ||nczapv.alphacredits247.com^
 ||alphacrusher.com^
+||alphactor.com^
 ||alphadeltacom.com^
 ||alphadesignagency.com^
 ||alphadiax500.com^
@@ -1819156,6 +1819184,7 @@
 ||liveslotter.blogspot.com^
 ||liveslotzeus.blogspot.com^
 ||livesmart289.blogspot.com^
+||livesmrtv.blogspot.com^
 ||livesp0rts07.blogspot.com^
 ||livesporn.blogspot.com^
 ||livesportstv212.blogspot.com^
@@ -1852958,27 +1852987,3 @@
 ||rajaartikeltogel.blogspot.com^
 ||rajaayamasia.blogspot.com^
 ||rajabaccarat99.blogspot.com^
-||rajabackpacker88.blogspot.com^
-||rajabakarat79.blogspot.com^
-||rajabakarat9.blogspot.com^
-||rajabakarat99.blogspot.com^
-||rajabandar-qq.blogspot.com^
-||rajabandar88.blogspot.com^
-||rajabandar99-1.blogspot.com^
-||rajabandar99-2.blogspot.com^
-||rajabandar99-3.blogspot.com^
-||rajabandar99-4.blogspot.com^
-||rajabandar99-game.blogspot.com^
-||rajabandar99-x.blogspot.com^
-||rajabandar999.blogspot.com^
-||rajabandar9999.blogspot.com^
-||rajabandarkiukiu.blogspot.com^
-||rajabandarpoker.blogspot.com^
-||rajabandarq.blogspot.com^
-||rajabandarq-0014.blogspot.com^
-||rajabandarq-0020.blogspot.com^
-||rajabandarq-18.blogspot.com^
-||rajabandarq-20.blogspot.com^
-||rajabandarq-com.blogspot.com^
-||rajabandarq00011.blogspot.com^
-||rajabandarq00018.blogspot.com^
