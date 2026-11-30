@@ -1,7 +1,43 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26112900
+! Serial: 26113001
 ! Part: 02/06
+||raja-mpo.blogspot.com^
+||raja-poker-99.blogspot.com^
+||raja-poker-qq.blogspot.com^
+||raja-qq1.blogspot.com^
+||raja-sahabatqq.blogspot.com^
+||raja-sekor.blogspot.com^
+||raja-seo-poker.blogspot.com^
+||raja-slot.blogspot.com^
+||raja-slot88-atm4d2.blogspot.com^
+||raja-slot88-login.blogspot.com^
+||raja-slot888.blogspot.com^
+||raja-slotonline.blogspot.com^
+||raja-slotterpercaya.blogspot.com^
+||raja-togel-uang4d.blogspot.com^
+||raja-togeler.blogspot.com^
+||raja-toto-slot.blogspot.com^
+||raja01lendir.blogspot.com^
+||raja123vip.blogspot.com^
+||raja168bet.blogspot.com^
+||raja328slot.blogspot.com^
+||raja3655.blogspot.com^
+||raja365linkalternatif.blogspot.com^
+||raja62slot.blogspot.com^
+||raja777service.blogspot.com^
+||raja77news.blogspot.com^
+||raja787slot.blogspot.com^
+||raja8054d.blogspot.com^
+||raja88-net.blogspot.com^
+||raja88togel.blogspot.com^
+||rajaanewsberita.blogspot.com^
+||rajaartikelbola.blogspot.com^
+||rajaartikelcasino.blogspot.com^
+||rajaartikelslot.blogspot.com^
+||rajaartikeltogel.blogspot.com^
+||rajaayamasia.blogspot.com^
+||rajabaccarat99.blogspot.com^
 ||rajabackpacker88.blogspot.com^
 ||rajabakarat79.blogspot.com^
 ||rajabakarat9.blogspot.com^
@@ -70700,6 +70736,7 @@
 ||bola99pedia.com^
 ||bola99play.com^
 ||link1.bola99play.com^
+||bola99pusat.com^
 ||bola99s.com^
 ||bola99sip.com^
 ||bola99slot.com^
@@ -78976,6 +79013,7 @@
 ||bonusdingdongtogel.com^
 ||bonusdippp.com^
 ||bonusdisgm.com^
+||bonusdistro.com^
 ||bonusdiva168.com^
 ||bonusdiyari01.com^
 ||bonusdiyari1.com^
@@ -85424,6 +85462,7 @@
 ||bosjokerku.com^
 ||bosjoko.com^
 ||bosjoko-amp100.com^
+||bosjoko-amp102.com^
 ||bosjoko-amp21.com^
 ||bosjoko-amp29.com^
 ||bosjoko-amp36.com^
@@ -85511,6 +85550,7 @@
 ||ifxx70yl.bosjoko70.com^
 ||n9iwmuq6.bosjoko70.com^
 ||bosjoko71902.com^
+||bosjoko72143.com^
 ||bosjoko73821.com^
 ||bosjoko74183.com^
 ||bosjoko75468.com^
@@ -94887,6 +94927,7 @@
 ||bragx.com^
 ||brahecorp.com^
 ||brahma-boots.com^
+||brahmamadhurya.com^
 ||brahmarakshas.com^
 ||brahmaridgeeventcenter.com^
 ||brahmasamhita.com^
@@ -105175,6 +105216,7 @@
 ||bt4dg.com^
 ||bt5best.com^
 ||bt5s.com^
+||bt62a.com^
 ||bt735.com^
 ||bt78bet.com^
 ||bt78game.com^
@@ -218596,6 +218638,7 @@
 ||citawin71724.com^
 ||citawin72569.com^
 ||citawin72592.com^
+||citawin72639.com^
 ||citawin72883.com^
 ||citawin73892.com^
 ||citawin74205.com^
@@ -221021,6 +221064,8 @@
 ||classiccamaroclubuk.com^
 ||classiccandybox.com^
 ||classiccaravansaustralia.com^
+||classiccareerclothing.com^
+||terms.classiccareerclothing.com^
 ||classiccarlife.com^
 ||classiccarprints.com^
 ||classiccarreras.com^
@@ -297763,6 +297808,7 @@
 ||dana30020.com^
 ||dana30092.com^
 ||dana30144.com^
+||dana30154.com^
 ||dana30319.com^
 ||dana30354.com^
 ||dana30391.com^
@@ -299010,6 +299056,7 @@
 ||danatoto73.com^
 ||danatoto73158.com^
 ||danatoto74.com^
+||danatoto74168.com^
 ||danatoto74455.com^
 ||danatoto77.com^
 ||danatoto777.com^
@@ -301185,6 +301232,7 @@
 ||dapurtoto8.com^
 ||dapurtoto808.com^
 ||dapurtoto88.com^
+||dapurtotoadil.com^
 ||dapurtotoajaib.com^
 ||dapurtotoalternatif.com^
 ||dapurtotoaman.com^
@@ -308371,6 +308419,7 @@
 ||dayafatcai.com^
 ||dayagacor.com^
 ||dayaggbet188.com^
+||dayagran.com^
 ||dayaguna.com^
 ||dayahisap.com^
 ||dayahoki.com^
@@ -309211,6 +309260,7 @@
 ||dbltotocantik.com^
 ||dbltotocatur.com^
 ||dbltotoceri.com^
+||dbltotoceria.com^
 ||dbltotocold.com^
 ||dbltotocool.com^
 ||dbltotodadu.com^
@@ -314945,6 +314995,7 @@
 ||dehippawaholidayresorts.com^
 ||dehkadehbattery.com^
 ||dehltotogo.com^
+||dehltotosamo.com^
 ||dehockeynight.com^
 ||dehofjes.com^
 ||dehomefurniture.com^
@@ -320896,6 +320947,7 @@
 ||depobos-amp87.com^
 ||depobos-amp91.com^
 ||depobos-amp94.com^
+||depobos-amp99.com^
 ||login.depobos-less02.com^
 ||depobos-login.com^
 ||depobos-vip.com^
@@ -321002,6 +321054,7 @@
 ||depobos71432.com^
 ||depobos72764.com^
 ||depobos72871.com^
+||depobos73015.com^
 ||depobos73045.com^
 ||depobos74398.com^
 ||depobos75809.com^
@@ -326723,6 +326776,7 @@
 ||dewa01store.com^
 ||dewa01win.com^
 ||dewa02.com^
+||dewa05.com^
 ||dewa07a.com^
 ||dewa07rtp.com^
 ||dewa08.com^
@@ -334770,6 +334824,7 @@
 ||dewi5000jh.com^
 ||dewi5000kk.com^
 ||dewi5000m.com^
+||dewi5000nh.com^
 ||dewi5000now.com^
 ||dewi5000now3.com^
 ||dewi5000now5.com^
@@ -344575,6 +344630,7 @@
 ||dingdongtogel-amp92.com^
 ||dingdongtogel-amp93.com^
 ||dingdongtogel-amp94.com^
+||dingdongtogel-amp95.com^
 ||dingdongtogel-amp97.com^
 ||dingdongtogel-amp99.com^
 ||dingdongtogel-vip.com^
@@ -372445,6 +372501,7 @@
 ||diwa-777.com^
 ||diwa-a.com^
 ||diwa-labs.com^
+||diwaallking.com^
 ||diwama.com^
 ||diwanghuisuo.com^
 ||diwangkarabeachsanur.com^
@@ -376530,6 +376587,7 @@
 ||dogclaws.com^
 ||dogclipart.com^
 ||dogcollarnow.com^
+||dogcorso.com^
 ||dogcreampie.com^
 ||dogcum.com^
 ||dogcumdrinkers.com^
@@ -376997,6 +377055,7 @@
 ||doipedoi.com^
 ||doiplay88.com^
 ||doiplay888.com^
+||yht.doipld5.com^
 ||doiqq.com^
 ||say.doisayoeti.com^
 ||doislotn.com^
@@ -384849,6 +384908,7 @@
 ||dora-suarez.com^
 ||dora-win.com^
 ||dora188tokyo.com^
+||dora21.com^
 ||dora303.com^
 ||dora303slot.com^
 ||dora4d.com^
@@ -452062,6 +452122,7 @@
 ||leveltigapuluhlima.emaskitawangi.com^
 ||leveltigapuluhsatu.emaskitawangi.com^
 ||leveltigapuluhtiga.emaskitawangi.com^
+||leveltigapuluhtujuh.emaskitawangi.com^
 ||leveltujuh.emaskitawangi.com^
 ||leveltujuhbelas.emaskitawangi.com^
 ||emaskiu.com^
@@ -498250,6 +498311,7 @@
 ||fatcai-amp50.com^
 ||fatcai-amp52.com^
 ||fatcai-amp55.com^
+||fatcai-amp57.com^
 ||fatcai-amp59.com^
 ||fatcai-amp60.com^
 ||fatcai-amp66.com^
@@ -521387,6 +521449,7 @@
 ||fia88712.com^
 ||fia88911.com^
 ||fia88991.com^
+||fia89031.com^
 ||fia89088.com^
 ||fia89100.com^
 ||fia89124.com^
@@ -547889,6 +547952,7 @@
 ||foya168.com^
 ||foya2foya.com^
 ||foya606.com^
+||foya606a.com^
 ||foya69.com^
 ||foya77.com^
 ||foya77slot.com^
@@ -579280,6 +579344,8 @@
 ||gacoan88win.com^
 ||cuan.gacoan88win.com^
 ||gacoan99.com^
+||gacoan99c.com^
+||home.gacoan99f.com^
 ||gacoanaci.com^
 ||gacoanahong.com^
 ||gacoanbagus.com^
@@ -596545,6 +596611,7 @@
 ||gas303login.com^
 ||gas338.com^
 ||gas338slot.com^
+||gas33a.com^
 ||gas38.com^
 ||gas388.com^
 ||gas388-id.com^
@@ -614914,6 +614981,7 @@
 ||geng31312.com^
 ||geng31380.com^
 ||geng31386.com^
+||geng31395.com^
 ||geng31414.com^
 ||geng31419.com^
 ||geng31452.com^
@@ -626688,6 +626756,7 @@
 ||gg228a.com^
 ||gg2888a.com^
 ||gg288aa.com^
+||gg288cc.com^
 ||tnt1.gg288laris.com^
 ||link1.gg288top.com^
 ||link10.gg288top.com^
@@ -630002,6 +630071,7 @@
 ||gila4d-3.com^
 ||gila4d-a.com^
 ||gila4d-aa.com^
+||gila4d-abc.com^
 ||gila4d-autodepo.com^
 ||gila4d-b.com^
 ||gila4d-bandar.com^
@@ -649564,6 +649634,7 @@
 ||goltogel-amp185.com^
 ||goltogel-amp187.com^
 ||goltogel-amp191.com^
+||goltogel-amp193.com^
 ||goltogel-amp21.com^
 ||goltogel-amp29.com^
 ||goltogel-amp33.com^
@@ -666651,6 +666722,7 @@
 ||haha.gta-ini.com^
 ||hai.gta-ini.com^
 ||halo.gta-ini.com^
+||hari.gta-ini.com^
 ||hehe.gta-ini.com^
 ||helo.gta-ini.com^
 ||hihi.gta-ini.com^
@@ -689953,6 +690025,7 @@
 ||hariomoptical.com^
 ||hariompoker.com^
 ||haripandawa4d.com^
+||haripedangwin.com^
 ||haripentawin.com^
 ||haripenuhsemangat.com^
 ||haripenuhwarna.com^
@@ -711848,6 +711921,7 @@
 ||luckyangel.hatenablog.com^
 ||luckypoker77.hatenablog.com^
 ||lukaskwgu885.hatenablog.com^
+||mabosway.hatenablog.com^
 ||macaubet.hatenablog.com^
 ||mackkim39.hatenablog.com^
 ||maduqq.hatenablog.com^
@@ -751632,6 +751706,7 @@
 ||hksore1.com^
 ||hkspools.com^
 ||hksportevents.com^
+||hksportschiro.com^
 ||hkstarphoto.com^
 ||hkstarpools.com^
 ||hkstream.com^
@@ -753134,6 +753209,7 @@
 ||hobi188spade.com^
 ||azure.hobi188spain.com^
 ||bell.hobi188spain.com^
+||cheers.hobi188spain.com^
 ||hobi188spin.com^
 ||hobi188star.com^
 ||hobi188sui.com^
@@ -756124,6 +756200,7 @@
 ||hoki178gcr.com^
 ||hoki178ge.com^
 ||hoki178h.com^
+||hoki178have.com^
 ||hoki178hg.com^
 ||hoki178hole.com^
 ||hoki178j.com^
@@ -758342,6 +758419,7 @@
 ||hokijitu39201.com^
 ||hokijitu70.com^
 ||hokijitu71.com^
+||hokijitu71053.com^
 ||hokijitu711.com^
 ||hokijitu75062.com^
 ||hokijitu76395.com^
@@ -769982,6 +770060,7 @@
 ||horaspokerzeus.com^
 ||horaspokerzone1.com^
 ||horaspoket.com^
+||horaspot.com^
 ||horaspremier88.com^
 ||horasprince.com^
 ||horaspusaran88.com^
@@ -803036,6 +803115,12 @@
 ||hot1080p.com^
 ||hot118.com^
 ||hot128apk.com^
+||hot128app.com^
+||hot128appp.com^
+||hot128gamesn.com^
+||hot128link.com^
+||hot128official.com^
+||hot128official1.com^
 ||hot138slot.com^
 ||hot16.com^
 ||hot1678.com^
@@ -846427,6 +846512,7 @@
 ||ibet44pragmatic.com^
 ||ibet44raja.com^
 ||ibet44s.com^
+||ibet44slots.com^
 ||ibet44sports.com^
 ||ibet44top.com^
 ||ibet44url.com^
@@ -857841,6 +857927,7 @@
 ||idx2024.com^
 ||idx265388.com^
 ||idx30.com^
+||idx37.com^
 ||idx4dplay.com^
 ||idx62.com^
 ||idx66gacor.com^
@@ -863991,6 +864078,7 @@
 ||ikontotolink.com^
 ||ikontotomacau.com^
 ||ikontotomasuk.com^
+||ikontotopagi.com^
 ||ikontotopro.com^
 ||ikontotoresmi.com^
 ||ikontotortp.com^
@@ -878290,6 +878378,7 @@
 ||indoslot303vip.com^
 ||indoslot303viral.com^
 ||indoslot303w.com^
+||indoslot303wd.com^
 ||indoslot303web.com^
 ||indoslot303win.com^
 ||indoslot303wins.com^
@@ -879928,6 +880017,7 @@
 ||indratgl.com^
 ||indratgl-amp100.com^
 ||indratgl-amp167.com^
+||indratgl-amp169.com^
 ||indratgl-amp29.com^
 ||indratgl-amp33.com^
 ||indratgl-amp36.com^
@@ -891485,6 +891575,7 @@
 ||interwettenguncel.com^
 ||interwettenswis.com^
 ||interwin.com^
+||id.interwin.com^
 ||interwin-bears.com^
 ||link.interwin-bio.com^
 ||interwin-dota.com^
@@ -891561,6 +891652,7 @@
 ||interwinpp.com^
 ||interwinpro.com^
 ||interwinsbo.com^
+||interwinscan.com^
 ||interwinslot.com^
 ||interwinslotgacor.com^
 ||interwinslots.com^
@@ -893280,6 +893372,7 @@
 ||iosbethoki.com^
 ||iosbethope.com^
 ||iosbetice.com^
+||iosbetisle.com^
 ||iosbetjp.com^
 ||iosbetjuara.com^
 ||iosbetkilat.com^
@@ -893306,6 +893399,7 @@
 ||iosbetplus.com^
 ||iosbetprime.com^
 ||iosbetreal.com^
+||iosbetrise.com^
 ||iosbetrocket.com^
 ||iosbetron.com^
 ||iosbetrora.com^
@@ -893314,6 +893408,7 @@
 ||iosbetsatu.com^
 ||iosbetshine.com^
 ||iosbetshow.com^
+||iosbetsilver.com^
 ||iosbetsonic.com^
 ||iosbetstrong.com^
 ||iosbetsummer.com^
@@ -901298,6 +901393,7 @@
 ||istana404pol.com^
 ||istana404pure.com^
 ||istana404real.com^
+||istana404resmi.com^
 ||istana404rev.com^
 ||istana404rr.com^
 ||istana404rtp.com^
@@ -912151,6 +912247,7 @@
 ||win.bambuhoki88ong.it.com^
 ||bandar-qq.it.com^
 ||bandar-tentoto.it.com^
+||bandar55alt.it.com^
 ||bandar80.it.com^
 ||bandar80maxwin.it.com^
 ||bandar99.it.com^
@@ -912679,6 +912776,7 @@
 ||brusko-dago-2026.it.com^
 ||bt274626.it.com^
 ||bt4567123.it.com^
+||bt62.it.com^
 ||btstoto.it.com^
 ||buahanggur.it.com^
 ||buahapel.it.com^
@@ -919127,6 +919225,7 @@
 ||slot-gacor-2.virtusplay.it.com^
 ||slot-gacor-20.virtusplay.it.com^
 ||slot-gacor-21.virtusplay.it.com^
+||slot-gacor-22.virtusplay.it.com^
 ||slot-gacor-3.virtusplay.it.com^
 ||slot-gacor-4.virtusplay.it.com^
 ||slot-gacor-5.virtusplay.it.com^
@@ -958856,6 +958955,7 @@
 ||jayalover.com^
 ||jayalovers.com^
 ||jayaluckyslot99.com^
+||jayalution.com^
 ||jayaluxury138.com^
 ||jayalxku.com^
 ||jayalxku2.com^
@@ -968747,6 +968847,7 @@
 ||jfoxli.com^
 ||m.jfparie.com^
 ||jfpgalleries.com^
+||jfpimmigration.com^
 ||jfpjq.com^
 ||jfpontagarca.com^
 ||jfporn.com^
@@ -976663,6 +976764,7 @@
 ||jktjkt2.com^
 ||jktjkt27.com^
 ||jktjkt3.com^
+||jktjkt30.com^
 ||jktjkt36.com^
 ||jktjkt38.com^
 ||jktjkt38a.com^
@@ -986049,6 +986151,7 @@
 ||jonitogel-amp112.com^
 ||jonitogel-amp117.com^
 ||jonitogel-amp137.com^
+||jonitogel-amp139.com^
 ||jonitogel-amp150.com^
 ||jonitogel-amp162.com^
 ||jonitogel-amp181.com^
@@ -995689,6 +995792,7 @@
 ||juara138situs.com^
 ||juara14.com^
 ||juara146.com^
+||juara16280751ef.com^
 ||juara168.com^
 ||juara168bola.com^
 ||juara17.com^
@@ -995801,6 +995905,7 @@
 ||juara39224.com^
 ||juara39291.com^
 ||juara39322.com^
+||juara39350.com^
 ||juara39445.com^
 ||juara39502.com^
 ||juara39561.com^
@@ -995917,6 +996022,7 @@
 ||juara88-amp66.com^
 ||juara88-amp69.com^
 ||juara88-amp80.com^
+||juara88-amp82.com^
 ||juara88-amp91.com^
 ||juara88-amp96.com^
 ||juara88-amp98.com^
@@ -1004656,6 +1004762,7 @@
 ||jutawanbet75238.com^
 ||jutawanbet76193.com^
 ||jutawanbet76296.com^
+||jutawanbet77814.com^
 ||jutawanbet78469.com^
 ||jutawanbet79514.com^
 ||jutawanbet90.com^
@@ -1015248,6 +1015355,7 @@
 ||kagaonsenkyoumarathon.com^
 ||kagawa-parapara.com^
 ||kagawa-ra.com^
+||app.kagayaku21.com^
 ||kagbz.com^
 ||kage303.com^
 ||kage303a.com^
@@ -1019287,6 +1019395,7 @@
 ||kampsrembagus.com^
 ||kampucheanyc.com^
 ||kampung-rtp12.com^
+||kampung138-login.com^
 ||kampung138amp.com^
 ||kampung138c.com^
 ||kampung138gcr1.com^
@@ -1020587,6 +1020696,7 @@
 ||kangbet66.com^
 ||kangbet88.com^
 ||kangbetaja.com^
+||kangbetaman.com^
 ||kangbetasia.com^
 ||kangbetasik.com^
 ||kangbetasli.com^
@@ -1020659,6 +1020769,7 @@
 ||kangbetmain.com^
 ||kangbetmaju.com^
 ||kangbetmania.com^
+||kangbetmanis.com^
 ||kangbetmantap.com^
 ||kangbetmapan.com^
 ||kangbetmari.com^
@@ -1045573,6 +1045684,7 @@
 ||kelinci88two.com^
 ||kelinci88type.com^
 ||kelinci88update.com^
+||kelinci88val.com^
 ||kelinci88ven.com^
 ||kelinci88vil.com^
 ||kelinci88wil.com^
@@ -1070500,6 +1070612,7 @@
 ||kitazawatyphoon.com^
 ||kitazenxxx.com^
 ||kitazora4d.com^
+||kitbauman.com^
 ||kitbowls.com^
 ||kitboxdesign.com^
 ||kitboys.com^
@@ -1081892,6 +1082005,7 @@
 ||kokobumer.com^
 ||kokobumx.com^
 ||kokobumz.com^
+||kokocair.com^
 ||kokocapsa.com^
 ||kokochip.com^
 ||gudangtoto.kokocicijakarta.com^
@@ -1089175,6 +1089289,7 @@
 ||kopiaworld.com^
 ||kopibandar.com^
 ||kopibarca.com^
+||kopibaru.com^
 ||kopibasi.com^
 ||kopibet123.com^
 ||kopibet303a.com^
@@ -1095285,6 +1095400,7 @@
 ||kpktqw.com^
 ||kpktrans.com^
 ||kpktrb.com^
+||kpktrik.com^
 ||kpktrl.com^
 ||kpktruks.com^
 ||kpktruster.com^
@@ -1105400,6 +1105516,7 @@
 ||kvrff.com^
 ||kvtoto.com^
 ||kvtoto02.com^
+||kvtoto03.com^
 ||kvtotoaceh.com^
 ||kvtotoakses.com^
 ||kvtotoalam.com^
@@ -1105847,6 +1105964,7 @@
 ||meiniuba4.kxcvnim.com^
 ||mingtren2.kxcvnim.com^
 ||sqdvhk4vs.kxcvnim.com^
+||yht.kxf7rzk.com^
 ||pajak.kxhago.com^
 ||kxkanmh1.com^
 ||app-static-26481.kxm9z.com^
@@ -1106898,6 +1107016,7 @@
 ||la30294.com^
 ||la30319.com^
 ||la30377.com^
+||la30435.com^
 ||la30565.com^
 ||la30990.com^
 ||la31010.com^
@@ -1118311,6 +1118430,7 @@
 ||lapak89jp.com^
 ||lapak99.com^
 ||lapak99-amp100.com^
+||lapak99-amp102.com^
 ||lapak99-amp21.com^
 ||lapak99-amp29.com^
 ||lapak99-amp36.com^
@@ -1118338,6 +1118458,7 @@
 ||lapak99-amp96.com^
 ||lapak99-amp97.com^
 ||lapak99-amp98.com^
+||lapak9971940.com^
 ||lapak9972519.com^
 ||lapak9974198.com^
 ||lapak9978305.com^
@@ -1120764,6 +1120885,7 @@
 ||dragon43-dragonn.laruemoderne.com^
 ||elang24-elangg.laruemoderne.com^
 ||elang43.laruemoderne.com^
+||foya606-foya.laruemoderne.com^
 ||gampangjp99-gampangjpp.laruemoderne.com^
 ||golda23-goldaa.laruemoderne.com^
 ||harta16-16.laruemoderne.com^
@@ -1131961,6 +1132083,7 @@
 ||legacypickle.com^
 ||legacypinehurst.com^
 ||legacypinesgc.com^
+||legacyportraitsky.com^
 ||legacyproductsinc.com^
 ||legacyrepairpa.com^
 ||legacyrestorationtrust.com^
@@ -1144933,6 +1145056,7 @@
 ||lf00--longfu88.com^
 ||lf2008.com^
 ||lf45.com^
+||lf55--longfu88.com^
 ||lf72my.com^
 ||lfarr.com^
 ||lfaxjz.com^
@@ -1154934,6 +1155058,7 @@
 ||ligabandot-amp74.com^
 ||ligabandot-amp75.com^
 ||ligabandot-amp80.com^
+||ligabandot-amp82.com^
 ||ligabandot-amp86.com^
 ||ligabandot-amp87.com^
 ||ligabandot-amp91.com^
@@ -1160232,6 +1160357,7 @@
 ||line71483.com^
 ||line75924.com^
 ||line76168.com^
+||line76502.com^
 ||line78306.com^
 ||line80000.com^
 ||line80003.com^
@@ -1160681,6 +1160807,7 @@
 ||linetogel-amp100.com^
 ||linetogel-amp103.com^
 ||linetogel-amp154.com^
+||linetogel-amp156.com^
 ||linetogel-amp165.com^
 ||linetogel-amp21.com^
 ||linetogel-amp29.com^
@@ -1162270,6 +1162397,7 @@
 ||link-papua.com^
 ||link-pasarantogel.com^
 ||link-pasarantogel2.com^
+||link-pasukan-88.com^
 ||link-pedro77.com^
 ||link-pegasus4d.com^
 ||link-pegasusplay77.com^
@@ -1171699,6 +1171827,7 @@
 ||lisbonorlando.com^
 ||lisbonsouthhostel.com^
 ||lisbontop.com^
+||lisbontoto.com^
 ||lisbontoto88.com^
 ||lisbontotoai.com^
 ||lisbontotoasli.com^
@@ -1190506,6 +1190635,7 @@
 ||loginundi.com^
 ||cara.loginunikbet.com^
 ||fast.loginunikbet.com^
+||mau.loginunikbet.com^
 ||loginuno138.com^
 ||loginunsurbaru.com^
 ||loginunsurnew.com^
@@ -1214813,6 +1214943,7 @@
 ||m789bni.com^
 ||m78stars.com^
 ||m79win.com^
+||xrn.m7c359.com^
 ||m7financial.com^
 ||m7nf7.com^
 ||cake.m7o5fi.com^
@@ -1243345,6 +1243476,7 @@
 ||malaysiasweep.com^
 ||malaysiathings.com^
 ||malaysiatoto4d.com^
+||malaysiatoto88.com^
 ||malaysiatotobaik.com^
 ||malaysiatotomaknum.com^
 ||malaysiatravelblog.com^
@@ -1249292,6 +1249424,7 @@
 ||mancingduit39723.com^
 ||mancingduit70.com^
 ||mancingduit71432.com^
+||mancingduit72421.com^
 ||mancingduit74398.com^
 ||mancingduit75809.com^
 ||mancingduit76150.com^
@@ -1268069,6 +1268202,7 @@
 ||markaswd-amp75.com^
 ||markaswd-amp8.com^
 ||markaswd-amp80.com^
+||markaswd-amp82.com^
 ||markaswd-amp86.com^
 ||markaswd-amp87.com^
 ||markaswd-amp94.com^
@@ -1275659,6 +1275793,7 @@
 ||masukgwk.com^
 ||masukgwk4d.com^
 ||mobile.masukharapanqq.com^
+||on.masukharapanqq.com^
 ||masukhatori77.com^
 ||masukhijau.com^
 ||masukhitz.com^
@@ -1275855,6 +1275990,7 @@
 ||masukkita008.com^
 ||masukklik777.com^
 ||masukkobel4d.com^
+||amp.masukkokogacor77.com^
 ||masukkolam.com^
 ||masukks88.com^
 ||masuklagi.com^
@@ -1277207,6 +1277343,7 @@
 ||matahokilogin.com^
 ||matahokimahjong.com^
 ||matahokimantap.com^
+||matahokimaster.com^
 ||matahokimaxwin.com^
 ||matahokinew.com^
 ||matahokiofficial.com^
@@ -1311874,6 +1312011,7 @@
 ||merdekawla.com^
 ||merdekawn.com^
 ||merdekawnamp.com^
+||merdekawnstar.com^
 ||merdekawuf.com^
 ||merdekayu.com^
 ||merdekka777.com^
@@ -1318096,6 +1318234,7 @@
 ||mhgmantap.com^
 ||mhgnet.com^
 ||mhgokil.com^
+||4gd.mhgosb3.com^
 ||mhhari.com^
 ||mhhcservices.com^
 ||mhhebat.com^
@@ -1329325,6 +1329464,7 @@
 ||miogelas.com^
 ||miogem.com^
 ||miogendang.com^
+||miogerak.com^
 ||miogitar.com^
 ||miogoa.com^
 ||miogod.com^
@@ -1337047,6 +1337187,7 @@
 ||sv388.mjavyanna.com^
 ||ws168.mjavyanna.com^
 ||mjb-amp.com^
+||mjb123k.com^
 ||mjbdq.com^
 ||slot-olympus.mjbletters.com^
 ||slot-zeus.mjbletters.com^
@@ -1409702,6 +1409843,7 @@
 ||naga2000fa.com^
 ||naga2000fb.com^
 ||naga2000fc.com^
+||naga2000fd.com^
 ||naga2000frtp.com^
 ||naga2000gacor.com^
 ||naga2000game.com^
@@ -1417166,6 +1417308,7 @@
 ||nanastoto73.com^
 ||nanastoto73615.com^
 ||nanastoto74.com^
+||nanastoto74026.com^
 ||nanastoto75.com^
 ||nanastoto76184.com^
 ||nanastoto765.com^
@@ -1421232,6 +1421375,7 @@
 ||natures-cuisine.com^
 ||natures-health-foods.com^
 ||natures-passion.com^
+||natures-pharm.com^
 ||natures-sexy.com^
 ||natures-store.com^
 ||naturesadv.com^
@@ -1435756,6 +1435900,7 @@
 ||ng4a.com^
 ||ng4porno.com^
 ||ng4u.com^
+||ng59--longfu88.com^
 ||512.ng6726.com^
 ||brbsq.ng6726.com^
 ||x2l29kj2p4mi6xeo.ng6726.com^
@@ -1481560,6 +1481705,7 @@
 ||omtogelpromo.com^
 ||omtogelpromo1.com^
 ||omtogelpt.com^
+||omtogelpvp.com^
 ||omtogelrabu.com^
 ||omtogelraja.com^
 ||omtogelreal.com^
@@ -1484071,6 +1484217,7 @@
 ||onefamilygift.com^
 ||onefaps.com^
 ||onefashionbudapest.com^
+||yht.onefb22.com^
 ||onefeat.com^
 ||onefederalrestaurant.com^
 ||onefemdom.com^
@@ -1491192,6 +1491339,7 @@
 ||pay4d.onrender.com^
 ||pay4d-rtp.onrender.com^
 ||pay4de.onrender.com^
+||pedetogel-01.onrender.com^
 ||pegasus303.onrender.com^
 ||pejuangasiabet77.onrender.com^
 ||pelangi-rtp.onrender.com^
@@ -1494996,6 +1495144,7 @@
 ||oppa85547.com^
 ||oppa85569.com^
 ||oppa85585.com^
+||oppa85820.com^
 ||oppa85888.com^
 ||oppa86-aman.com^
 ||oppa86-exo.com^
@@ -1495118,6 +1495267,7 @@
 ||oppatogel.com^
 ||oppatoto.com^
 ||oppatoto-amp102.com^
+||oppatoto-amp104.com^
 ||oppatoto-amp167.com^
 ||oppatoto-amp178.com^
 ||oppatoto-amp190.com^
@@ -1495164,6 +1495314,7 @@
 ||oppatoto73941.com^
 ||oppatoto74.com^
 ||oppatoto75.com^
+||oppatoto75719.com^
 ||oppatoto76218.com^
 ||oppatoto78305.com^
 ||oppatoto78462.com^
@@ -1503273,6 +1503424,7 @@
 ||osaka108.com^
 ||osaka138.com^
 ||osaka14.com^
+||osaka17.com^
 ||osaka17bowl.com^
 ||osaka17fit.com^
 ||osaka17hoki.com^
@@ -1517201,6 +1517353,7 @@
 ||angkanet.paitohub.com^
 ||w1.paitohub.com^
 ||w2.paitohub.com^
+||w3.paitohub.com^
 ||web.paitohub.com^
 ||paitohukum.com^
 ||paitoidncash.com^
@@ -1540803,6 +1540956,7 @@
 ||patihtoto28.com^
 ||patihtoto40126752ef.com^
 ||patihtoto45227309ef.com^
+||patihtoto57463441ef.com^
 ||patihtoto57838647ef.com^
 ||patihtoto64452554ef.com^
 ||patihtoto70.com^
@@ -1545666,6 +1545820,7 @@
 ||pb88f.com^
 ||pb88fm.com^
 ||pb88g.com^
+||pb88gasmaju.com^
 ||pb88gfda.com^
 ||pb88ggg.com^
 ||pb88ghj.com^
@@ -1548750,6 +1548905,7 @@
 ||ped77ascend.com^
 ||ped77central.com^
 ||ped77fusion.com^
+||ped77gamepola.com^
 ||ped77hyper.com^
 ||ped77ignite.com^
 ||ped77main.com^
@@ -1548967,6 +1549123,7 @@
 ||pedetogel-1.com^
 ||pedetogel-11.com^
 ||situs.pedetogel-store.com^
+||toto11.pedetogel-store.com^
 ||toto2.pedetogel-store.com^
 ||toto4.pedetogel-store.com^
 ||toto7.pedetogel-store.com^
@@ -1548975,6 +1549132,7 @@
 ||pedetogel001.com^
 ||pedetogel002.com^
 ||pedetogel003.com^
+||pedetogel004.com^
 ||pedetogel01.com^
 ||pedetogel1.com^
 ||pedetogel10.com^
@@ -1549064,6 +1549222,7 @@
 ||pedia77jaya.com^
 ||pedia77joy.com^
 ||pedia77keep.com^
+||pedia77latte.com^
 ||pedia77long.com^
 ||pedia77luckyspin.com^
 ||pedia77mania.com^
@@ -1549075,6 +1549234,7 @@
 ||pedia77network.com^
 ||pedia77node.com^
 ||pedia77ombak.com^
+||pedia77origin.com^
 ||pedia77pede.com^
 ||pedia77platform.com^
 ||pedia77play.com^
@@ -1549084,6 +1549244,7 @@
 ||pedia77rawr.com^
 ||pedia77record.com^
 ||pedia77rgb.com^
+||pedia77royal.com^
 ||pedia77sang.com^
 ||pedia77secret.com^
 ||pedia77shadow.com^
@@ -1565977,6 +1566138,7 @@
 ||pesona-amp.com^
 ||pesona-amp100.com^
 ||pesona-amp103.com^
+||pesona-amp105.com^
 ||pesona-amp175.com^
 ||pesona-amp177.com^
 ||pesona-amp21.com^
@@ -1600921,6 +1601083,7 @@
 ||pohonemas33ag.com^
 ||pohonemas33ah.com^
 ||pohonemas33ai.com^
+||pohonemas33ak.com^
 ||pohonemas33asli.com^
 ||pohonemas33bet.com^
 ||pohonemas33new.com^
@@ -1605987,6 +1606150,7 @@
 ||pola4dtop.com^
 ||pola4dtop1.com^
 ||pola4dtoto.com^
+||pola4dvvip.com^
 ||pola4dwin.com^
 ||pola5-kaskus.com^
 ||pola500.com^
@@ -1640101,6 +1640265,7 @@
 ||poster303rp.com^
 ||poster303smile.com^
 ||poster303smurf.com^
+||poster303sung.com^
 ||poster303super.com^
 ||poster303terbaik.com^
 ||poster303top.com^
@@ -1651818,12 +1651983,14 @@
 ||prediksi81.com^
 ||prediksi828bet.com^
 ||prediksi855.com^
+||prediksi86.com^
 ||prediksi8888.com^
 ||prediksi888slot.com^
 ||prediksi88bet.com^
 ||prediksi88emas.com^
 ||prediksi88togel.com^
 ||prediksi96ace.com^
+||prediksi98.com^
 ||prediksi99.com^
 ||prediksi999.com^
 ||prediksi99bola.com^
@@ -1658792,6 +1658959,7 @@
 ||primatokekwin.com^
 ||primatoto.com^
 ||primatoto4d.com^
+||primatotocun.com^
 ||primatotogacor.com^
 ||primatotojaya.com^
 ||primatotomacau.com^
@@ -1674131,6 +1674299,7 @@
 ||pulaujudiultimate.com^
 ||pulaujudiultra.com^
 ||pulaujudiutama.com^
+||pulaujudivela.com^
 ||pulaujudivip.com^
 ||pulaujudiviral.com^
 ||pulaujudiwager.com^
@@ -1674620,6 +1674789,7 @@
 ||pulitoto-amp123.com^
 ||pulitoto-amp125.com^
 ||pulitoto-amp152.com^
+||pulitoto-amp154.com^
 ||pulitoto-amp161.com^
 ||pulitoto-amp185.com^
 ||pulitoto-amp21.com^
@@ -1680984,6 +1681154,7 @@
 ||pusatinfolunatogel.com^
 ||pusatinfooppatoto.com^
 ||pusatinfooppatoto1.com^
+||pusatinfooppatoto2.com^
 ||pusatinfopatihtoto.com^
 ||pusatinfoprotogel.com^
 ||pusatinfopwvip4d.com^
@@ -1681516,17 +1681687,20 @@
 ||pusattglapp.com^
 ||pusattglbos.com^
 ||pusattgljp.com^
+||pusattglkita.com^
 ||pusattglklik.com^
 ||pusattglku.com^
 ||pusattgllagi.com^
 ||pusattglmax.com^
 ||pusattglmenang.com^
 ||pusattglnyaman.com^
+||pusattglofficial.com^
 ||pusattglonline.com^
 ||pusattglpanen.com^
 ||pusattglresmi.com^
 ||pusattgls.com^
 ||pusattglvip.com^
+||pusattglwd.com^
 ||pusattoba2024.com^
 ||pusattogel.com^
 ||pusattogel-asli.com^
@@ -1685689,6 +1685863,7 @@
 ||pwvip32488.com^
 ||pwvip32544.com^
 ||pwvip32553.com^
+||pwvip32579.com^
 ||pwvip32677.com^
 ||pwvip32744.com^
 ||pwvip32783.com^
@@ -1685757,6 +1685932,7 @@
 ||pwvip4d-amp70.com^
 ||pwvip4d-amp74.com^
 ||pwvip4d-amp75.com^
+||pwvip4d-amp76.com^
 ||pwvip4d-amp86.com^
 ||pwvip4d-amp87.com^
 ||pwvip4d-amp91.com^
@@ -1685769,6 +1685945,7 @@
 ||pwvip4d2635.com^
 ||pwvip4d28.com^
 ||pwvip4d2941.com^
+||pwvip4d36661318ef.com^
 ||pwvip4d52973413ef.com^
 ||pwvip4d61321825ef.com^
 ||pwvip4d70.com^
@@ -1730816,6 +1730993,7 @@
 ||ratu338c.com^
 ||ratu338cuan.com^
 ||ratu338d.com^
+||ratu338dana.com^
 ||ratu338dewa.com^
 ||ratu338e.com^
 ||ratu338f.com^
@@ -1731908,6 +1732086,7 @@
 ||ratusapihk.com^
 ||portal.ratusapiofficial.com^
 ||portal1.ratusapiofficial.com^
+||portal2.ratusapiofficial.com^
 ||ratusapisg.com^
 ||ratusapiwd.com^
 ||ratusaudara.com^
@@ -1764607,6 +1764786,7 @@
 ||rinjani303.com^
 ||rinjani4d.com^
 ||rinjani4d01.com^
+||rinjani4d02.com^
 ||rinjanibiru.com^
 ||rinjanicafe.com^
 ||rinjanicakep.com^
@@ -1766239,6 +1766419,7 @@
 ||rk5-navi.com^
 ||rk55.com^
 ||rk55-apk.com^
+||rk55-info.com^
 ||rk55-m.com^
 ||rk55-x.com^
 ||rk552.com^
@@ -1766246,6 +1766427,7 @@
 ||rk55a.com^
 ||rk55a2.com^
 ||rk55abc456.com^
+||rk55aw.com^
 ||rk55b.com^
 ||rk55c.com^
 ||rk55com.com^
@@ -1766262,8 +1766444,11 @@
 ||rk55nol.com^
 ||rk55t9.com^
 ||rk55w8.com^
+||rk55w9.com^
 ||rk5abc123.com^
+||rk5ah.com^
 ||rk5g5.com^
+||rk5game.com^
 ||rk5j7.com^
 ||rk5k3z.com^
 ||rk5nav.com^
@@ -1792093,6 +1792278,7 @@
 ||royalsirlancelot.com^
 ||portal.royalslot-ambisi.com^
 ||royalslot-cook.com^
+||sicepatsgacor.royalslot-gacor.com^
 ||primadona.royalslot-happy.com^
 ||royalslot-note.com^
 ||free3.royalslot-senang.com^
@@ -1792195,6 +1792381,7 @@
 ||royalslots99.com^
 ||royalslotsite98.com^
 ||royalslotsonline.com^
+||royalslotsports.com^
 ||royalslotsrealm.com^
 ||royalslott.com^
 ||royalslottop.com^
@@ -1792480,6 +1792667,7 @@
 ||royaltotox59.com^
 ||royaltotox6.com^
 ||royaltotox60.com^
+||royaltotox61.com^
 ||royaltotox7.com^
 ||royaltotox8.com^
 ||royaltotox9.com^
@@ -1792842,6 +1793030,7 @@
 ||rp55login08.com^
 ||rp55m4i.com^
 ||rp55navi.com^
+||rp55nt1.com^
 ||rp55q6v.com^
 ||rp55v1.com^
 ||rp55v2.com^
@@ -1850143,204 +1850332,3 @@
 ||rtpradenjpgacor.com^
 ||rtpradeontoto.com^
 ||rtpradja.com^
-||rtpradja88.com^
-||rtpradjaspin.com^
-||rtpraffi888.com^
-||rtpraffiwd.com^
-||rtprafi.com^
-||rtprafi168.com^
-||rtprafi88.com^
-||rtprafi99.com^
-||rtpragaku88.com^
-||rtprahayu88.com^
-||rtprahayu88a.com^
-||rtprahayu88gcr.com^
-||rtprahayu88jitu.com^
-||rtprahwanatogel.com^
-||login1.rtprainbow178.com^
-||rtpraja-vigor.com^
-||rtpraja100.com^
-||rtpraja118.com^
-||rtpraja118slot.com^
-||rtpraja186.com^
-||rtpraja188jp.com^
-||rtpraja258.com^
-||rtpraja288.com^
-||rtpraja29.com^
-||rtpraja303.com^
-||rtpraja328.com^
-||rtpraja328sakti.com^
-||rtpraja389.com^
-||rtpraja404.com^
-||rtpraja404gacor.com^
-||rtpraja404lv.com^
-||rtpraja404ok.com^
-||rtpraja5000.com^
-||rtpraja787.com^
-||rtpraja787baru.com^
-||rtpraja787terbaru.com^
-||rtpraja808.com^
-||rtpraja88id.com^
-||rtpraja9.com^
-||rtpraja95.com^
-||rtpraja97.com^
-||rtpraja98.com^
-||rtpraja9a.com^
-||rtprajaakurat.com^
-||rtprajaangka.com^
-||rtprajabandot.com^
-||rtprajaberlian.com^
-||rtprajabet.com^
-||rtprajabetku.com^
-||rtprajabingo.com^
-||rtprajabom.com^
-||rtprajabos.com^
-||rtprajabos2024.com^
-||rtprajacash.com^
-||rtprajacash8.com^
-||rtprajacash99.com^
-||rtprajacuan.com^
-||akses.rtprajacuanbos.com^
-||aktif.rtprajacuanbos.com^
-||go.rtprajacuanbos.com^
-||id.rtprajacuanbos.com^
-||terbaik.rtprajacuanbos.com^
-||rtprajacukong1.com^
-||rtprajacukong88.com^
-||rtprajaemas.com^
-||rtprajafafa.com^
-||rtprajagacor.com^
-||rtprajagacor-88.com^
-||rtprajagacor33.com^
-||rtprajagacor33x.com^
-||rtprajagacor88.com^
-||rtprajagacor88ni.com^
-||rtprajagcor88.com^
-||rtprajaharga1.com^
-||rtprajaharga11.com^
-||rtprajaharga12.com^
-||rtprajaharga13.com^
-||rtprajaharga15.com^
-||rtprajaharga16.com^
-||rtprajaharga17.com^
-||rtprajaharga18.com^
-||rtprajaharga19.com^
-||rtprajaharga2.com^
-||rtprajaharga20.com^
-||rtprajaharga22.com^
-||rtprajaharga23.com^
-||rtprajaharga24.com^
-||rtprajaharga25.com^
-||rtprajaharga26.com^
-||rtprajaharga27.com^
-||rtprajaharga28.com^
-||rtprajaharga29.com^
-||rtprajaharga3.com^
-||rtprajaharga30.com^
-||rtprajaharga31.com^
-||rtprajaharga32.com^
-||rtprajaharga33.com^
-||rtprajaharga34.com^
-||rtprajaharga35.com^
-||rtprajaharga36.com^
-||rtprajaharga37.com^
-||rtprajaharga39.com^
-||rtprajaharga4.com^
-||rtprajaharga40.com^
-||rtprajaharga41.com^
-||rtprajaharga5.com^
-||rtprajaharga6.com^
-||rtprajaharga7.com^
-||rtprajaharga8.com^
-||rtprajahoki.com^
-||rtprajahoki138.com^
-||rtprajahoki168.com^
-||rtprajahoki899.com^
-||rtprajahokii.com^
-||rtprajaindo.com^
-||rtprajajudi33.com^
-||rtprajajudi88jp.com^
-||rtprajaku.com^
-||rtprajaku4d.com^
-||rtprajalaki.com^
-||rtprajalangit.com^
-||rtprajalangit77.com^
-||rtprajalotre.com^
-||rtprajamahjong.com^
-||rtprajamania.com^
-||rtprajamania1.com^
-||rtprajamantap.com^
-||rtprajamenang.com^
-||rtprajampo.com^
-||rtprajamxwn33.com^
-||rtprajaneko.com^
-||rtprajangamen.com^
-||rtprajaolb388.com^
-||rtprajaox.com^
-||rtprajapanda88.com^
-||rtprajaperak.com^
-||rtprajapetir.com^
-||rtprajaplay.com^
-||rtprajapompa88.com^
-||rtprajasemar1.com^
-||rtprajasgptoto.com^
-||rtprajaslot.com^
-||rtprajaslot303.com^
-||rtprajaslot5000.com^
-||rtprajaslotjp.com^
-||rtprajasloto.com^
-||rtprajaslotter.com^
-||rtprajaslotter1.com^
-||rtprajaspin69.com^
-||rtprajasport.com^
-||rtprajatoto1.com^
-||rtprajatoto1gacor.com^
-||rtprajatoto2.com^
-||rtprajatoto2mix.com^
-||rtprajatoto2nih.com^
-||rtprajatoto2oke.com^
-||rtprajatoto2spin.com^
-||rtprajatoto3.com^
-||rtprajatoto3go.com^
-||rtprajatoto3new.com^
-||rtprajatoto4.com^
-||rtprajatoto4auto.com^
-||rtprajatoto4boss.com^
-||rtprajatoto4public.com^
-||rtprajatotodua.com^
-||rtprajatotoempat.com^
-||rtprajatotofast.com^
-||rtprajatotoku.com^
-||rtprajatotopasti.com^
-||rtprajatotosatu.com^
-||rtprajatototiga.com^
-||rtprajautama.com^
-||rtprajautamaa.com^
-||rtprajautamawin.com^
-||rtprajautamawin1.com^
-||rtprajautamawin2.com^
-||rtprajavip777.com^
-||rtprajawali888.com^
-||rtprajawali988.com^
-||rtprajawin.com^
-||rtprajawin3.com^
-||rtprajawins.com^
-||rtprajawins1.com^
-||rtprajawins2.com^
-||rtprajawins3.com^
-||rtprajazeus.com^
-||rtprajazeus89.com^
-||rtprajinslot.com^
-||rtprakatoto.com^
-||rtpraksasa123.com^
-||rtpraksasatogel.com^
-||rtpraksasatogelgacor.com^
-||rtprakyat5000.com^
-||rtprakyatslot.com^
-||rtpramai189.com^
-||rtpramatogel.com^
-||rtpramayana77.com^
-||rtprambo77.com^
-||rtprambo77hariini.com^
-||rtprambototo.com^
-||rtpramebola88.com^
