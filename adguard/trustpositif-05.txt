@@ -1,30 +1,7 @@
 ! Title: Trust Positif Kominfo part 05 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120103
+! Serial: 26120104
 ! Part: 05/06
-||seotest1.net^
-||seotest3.net^
-||seoul-anma.net^
-||seoulbeauty.net^
-||seoullottery.net^
-||seoulpools.net^
-||seozoo.net^
-||sepak123.net^
-||sepak4dslot.net^
-||sepak88.net^
-||sepak88slot.net^
-||sepakbola138.net^
-||sepakbola228.net^
-||sepakbola365.net^
-||sepakbola855.net^
-||sepakbola88.net^
-||sepakbolacc.net^
-||sepakbolacc10.net^
-||sepakbolacc2.net^
-||sepakbolacc3.net^
-||sepakbolacc4.net^
-||sepakbolacc5.net^
-||sepakbolacc6.net^
 ||sepakbolacc7.net^
 ||sepakbolacc8.net^
 ||sepakbolacc9.net^
@@ -168038,7 +168015,6 @@
 ||babeeh.online^
 ||babegawe.online^
 ||babego.online^
-||babeh.online^
 ||babeh138.online^
 ||babeh303.online^
 ||babeh4d.online^
@@ -888017,7 +887993,6 @@
 ||sidoupdate.pro^
 ||sidualima.pro^
 ||siejie23jos.pro^
-||siemas.pro^
 ||siera88.pro^
 ||siera88gacor.pro^
 ||siera88jackpot.pro^
@@ -2049836,3 +2049811,12 @@
 ||slot-gacor-santuy.howardfacilities.co.uk^
 ||slot-gacor-scatter-petir.howardfacilities.co.uk^
 ||slot-gacor-semongko.howardfacilities.co.uk^
+||slot-gacor-sensasional.howardfacilities.co.uk^
+||slot-gacor-server-asia.howardfacilities.co.uk^
+||slot-gacor-server-eropa.howardfacilities.co.uk^
+||slot-gacor-server-luar-negri.howardfacilities.co.uk^
+||slot-gacor-server-thailand.howardfacilities.co.uk^
+||slot-gacor-sga508.howardfacilities.co.uk^
+||slot-gacor-singapore-hari-ini.howardfacilities.co.uk^
+||slot-gacor-situs-luar-negeri.howardfacilities.co.uk^
+||slot-gacor-slot-online-wiggginnscasey.howardfacilities.co.uk^

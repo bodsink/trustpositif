@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120103
+! Serial: 26120104
 ! Part: 02/06
 ||prediksiradentoto.blogspot.com^
 ||prediksirajasurga.blogspot.com^
@@ -327643,7 +327643,6 @@
 ||desawisatatulungrejo.com^
 ||desawisatawonosunyo.com^
 ||desawolwalbarat.com^
-||desawonorejo.com^
 ||desaxxx.com^
 ||desayele.com^
 ||desayunossorpresadeamor.com^
@@ -435892,7 +435891,6 @@
 ||ebikesscooter.com^
 ||ebikesspecialtystore.com^
 ||ebikin.com^
-||ebimbel.com^
 ||ebimedialab.com^
 ||ebimilf.com^
 ||ebinacash.com^
@@ -717607,7 +717605,6 @@
 ||hastag4d.com^
 ||hastagajaterus.com^
 ||hastagviper.com^
-||hastakarta.com^
 ||hastalavista.com^
 ||hastapp.com^
 ||hastarehberi.com^
@@ -969507,7 +969504,6 @@
 ||jejak69.com^
 ||jejakangka.com^
 ||jejakbahagiaselalu.com^
-||jejakbandar.com^
 ||jejakbersama.com^
 ||jejakbingkai.com^
 ||jejakbogil.com^
@@ -975463,7 +975459,6 @@
 ||jgbkr.com^
 ||jgbtours.com^
 ||jgcdecorators.com^
-||jgcdrivingrange.com^
 ||jgchanger.com^
 ||jgclub.com^
 ||dh.jgdtd.com^
@@ -1058071,7 +1058066,6 @@
 ||kerjabet.com^
 ||kerjabetting.com^
 ||kerjabox.com^
-||kerjadibali.com^
 ||kerjadigitalmarketing.com^
 ||kerjagame.com^
 ||kerjahebatberhasil.com^
@@ -1120244,7 +1120238,6 @@
 ||laksamanaslot.com^
 ||laksamanaspr.com^
 ||laksamanaxyz1.com^
-||laksanaelang.com^
 ||laksanapetir.com^
 ||laksanasoko.com^
 ||laksanasurga.com^
@@ -1126560,7 +1126553,6 @@
 ||lapakobengbet.com^
 ||lapakocto.com^
 ||lapakok.com^
-||lapakoke.com^
 ||lapakolislot.com^
 ||lapakom.com^
 ||lapakosototo.com^
@@ -1423919,7 +1423911,6 @@
 ||nalukava.com^
 ||naluri303.com^
 ||naluridapatmaxwin.com^
-||naluriku.com^
 ||nalurimu.com^
 ||nalusamusic.com^
 ||nalworldwide.com^
@@ -1848991,3 +1848982,11 @@
 ||rtplive-olxtotojitu.com^
 ||rtplive-pandapetir88.com^
 ||rtplive-pandora88.com^
+||rtplive-pendekar138.com^
+||rtplive-pompa138.com^
+||rtplive-pusat4d.com^
+||rtplive-putin138.com^
+||rtplive-pututogel.com^
+||rtplive-raya108.com^
+||rtplive-rtp8000.com^
+||rtplive-sam99.com^

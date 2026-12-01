@@ -1,20 +1,7 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120103
+! Serial: 26120104
 ! Part: 04/06
-||pro988slot.homes^
-||proasialive88zona.homes^
-||proayamjago4d.homes^
-||probaby.homes^
-||probet855wonder.homes^
-||probet888.homes^
-||procontractorsusa.homes^
-||produk303.homes^
-||produk303rtp.homes^
-||produk303vip.homes^
-||profit88-mago.homes^
-||programer-bet138.homes^
-||progres-suster.homes^
 ||proindoslots.homes^
 ||projamslot77.homes^
 ||prokupu168.homes^
@@ -67769,7 +67756,6 @@
 ||citra-garden-serpong.co.id^
 ||citra8aeroworld.co.id^
 ||citrakarismautama.co.id^
-||citraloka.co.id^
 ||gudangtoto.citraloka.co.id^
 ||citraniagatransport.co.id^
 ||444bet.citraservices.co.id^
@@ -70205,7 +70191,6 @@
 ||cucukakek89.id^
 ||mobile.cucutotopasti.id^
 ||cuddl.id^
-||cuddleme.id^
 ||cuijms.id^
 ||m.cuijms.id^
 ||cukong4d.id^
@@ -75230,7 +75215,6 @@
 ||fufufafaa.halamanresmi.id^
 ||jutawanaslibet.halamanresmi.id^
 ||menuu.halamanresmi.id^
-||halamansatu.id^
 ||hallomilo.id^
 ||halo303.id^
 ||halo88.id^
@@ -85249,7 +85233,6 @@
 ||majapahitgcr.id^
 ||majapahitgroup.id^
 ||majapahitreborn.id^
-||majelis.id^
 ||hugo-89-slot.majlisalbarzakh.id^
 ||services-data.majoo.id^
 ||major55.id^
@@ -94133,7 +94116,6 @@
 ||otomu.id^
 ||qq88bet.otomu.id^
 ||otopia.id^
-||otopos.id^
 ||slot-gacor.otoproject.id^
 ||otoraja.id^
 ||ototekno.id^
@@ -97369,7 +97351,6 @@
 ||relaxtoto.id^
 ||religie.id^
 ||order.relxbali.id^
-||relyon.id^
 ||remahkata.id^
 ||rembotogel.id^
 ||rembototo.id^
@@ -98494,7 +98475,6 @@
 ||satubangsa.id^
 ||satuidigital.id^
 ||satumenit.id^
-||satumomen.id^
 ||satuoku.id^
 ||satupemerintah.id^
 ||satupena.id^
@@ -105090,7 +105070,6 @@
 ||temveoraig.web.id^
 ||terpercayaindonesia.web.id^
 ||stabil.thevidaclinic.web.id^
-||think.web.id^
 ||aktiffkann-dana-paylattersx.tikme.web.id^
 ||tobrut.web.id^
 ||togelsgphk.web.id^
@@ -1754911,3 +1754890,26 @@
 ||seositesdesign.net^
 ||seotasarim.net^
 ||seoterpercaya.net^
+||seotest1.net^
+||seotest3.net^
+||seoul-anma.net^
+||seoulbeauty.net^
+||seoullottery.net^
+||seoulpools.net^
+||seozoo.net^
+||sepak123.net^
+||sepak4dslot.net^
+||sepak88.net^
+||sepak88slot.net^
+||sepakbola138.net^
+||sepakbola228.net^
+||sepakbola365.net^
+||sepakbola855.net^
+||sepakbola88.net^
+||sepakbolacc.net^
+||sepakbolacc10.net^
+||sepakbolacc2.net^
+||sepakbolacc3.net^
+||sepakbolacc4.net^
+||sepakbolacc5.net^
+||sepakbolacc6.net^

@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120103
+! Serial: 26120104
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||0gomovies.ac^
@@ -4340,7 +4340,6 @@
 ||0bd9.app^
 ||0k918.app^
 ||0kbet.app^
-||0ne.app^
 ||0xwash.app^
 ||1-xbet.app^
 ||1000xm4.app^
@@ -1426281,7 +1426280,6 @@
 ||adminpetani.com^
 ||adminpga.com^
 ||adminpick.com^
-||adminpintar.com^
 ||adminpkv.com^
 ||adminpkvgames.com^
 ||adminplanet88.com^

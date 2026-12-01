@@ -1,15 +1,7 @@
 ! Title: Trust Positif Kominfo part 03 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120103
+! Serial: 26120104
 ! Part: 03/06
-||rtplive-pendekar138.com^
-||rtplive-pompa138.com^
-||rtplive-pusat4d.com^
-||rtplive-putin138.com^
-||rtplive-pututogel.com^
-||rtplive-raya108.com^
-||rtplive-rtp8000.com^
-||rtplive-sam99.com^
 ||rtplive-sehati99.com^
 ||rtplive-skybet88.com^
 ||rtplive-slotbiru.com^
@@ -25606,7 +25598,6 @@
 ||rumahdidepok.com^
 ||rumahdinas88.com^
 ||rumahdinasortu.com^
-||rumahdiskon.com^
 ||rumahdiy.com^
 ||rumahdollar.com^
 ||rumahdominobet.com^
@@ -55572,7 +55563,6 @@
 ||saturnwoodworkshop.com^
 ||saturok.com^
 ||saturollingspin.com^
-||saturt.com^
 ||satusaldo4d.com^
 ||satusarjana.com^
 ||satusatucoffeecompany.com^
@@ -276013,7 +276003,6 @@
 ||smartloan4u.com^
 ||smartlogics.com^
 ||smartluck.com^
-||smartmandala.com^
 ||smartmature.com^
 ||smartmealcolorado.com^
 ||smartmeddevices.com^
@@ -503305,7 +503294,6 @@
 ||tukangwin4d.com^
 ||tukanporn.com^
 ||tukar-tambah.com^
-||tukaraset.com^
 ||tukarbalance.com^
 ||tukarbinary.com^
 ||tukarderiv.com^
@@ -782526,7 +782514,6 @@
 ||visitingtirana.com^
 ||visitjepangnow.com^
 ||visitkanchanaburi.com^
-||visitkarangsambung.com^
 ||visitkeenetx.com^
 ||explore.visitkeenetx.com^
 ||visitkemang01.com^
@@ -1734807,3 +1734794,16 @@
 ||prnsence.homes^
 ||pro33.homes^
 ||pro88pro.homes^
+||pro988slot.homes^
+||proasialive88zona.homes^
+||proayamjago4d.homes^
+||probaby.homes^
+||probet855wonder.homes^
+||probet888.homes^
+||procontractorsusa.homes^
+||produk303.homes^
+||produk303rtp.homes^
+||produk303vip.homes^
+||profit88-mago.homes^
+||programer-bet138.homes^
+||progres-suster.homes^
