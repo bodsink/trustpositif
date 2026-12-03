@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120301
+! Serial: 26120302
 ! Part: 04/06
 ||dewa1000move.guru^
 ||dewa212.guru^
