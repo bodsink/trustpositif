@@ -1,7 +1,9 @@
 ! Title: Trust Positif Kominfo part 05 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120303
+! Serial: 26120400
 ! Part: 05/06
+||uk.pornokaranje.net^
+||ur.pornokaranje.net^
 ||pornokarina.net^
 ||pornokasting.net^
 ||pornokatalog.net^
@@ -2067231,4 +2067233,3 @@
 ||cara-membuat-situs-slot-sendiri.gasengineerbirmingham.co.uk^
 ||cara-menghitung-parlay-draw.gasengineerbirmingham.co.uk^
 ||casino-slot-888.gasengineerbirmingham.co.uk^
-||castletoto-wap.gasengineerbirmingham.co.uk^

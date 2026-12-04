@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120303
+! Serial: 26120400
 ! Part: 02/06
 ||pemenangalfamart.blogspot.com^
 ||pemenangbankbri17.blogspot.com^
@@ -54605,6 +54605,7 @@
 ||viralterbaruuuuuuuuuuu.blogspot.com^
 ||viraltercyduk.blogspot.com^
 ||viralterki.blogspot.com^
+||viralterkini0026.blogspot.com^
 ||viralterkini78.blogspot.com^
 ||viralterupdates.blogspot.com^
 ||viralterupde.blogspot.com^
@@ -1264695,6 +1264696,7 @@
 ||makenewzealandhome.com^
 ||makeneyhallhotel.com^
 ||makennajohnston.com^
+||makensfw.com^
 ||makentaste.com^
 ||makenyaenak.com^
 ||makenyomeke.com^
@@ -1849612,5 +1849614,3 @@
 ||angkasa4205a.rtpkingsultan.com^
 ||angkasa4206.rtpkingsultan.com^
 ||angkasa4206a.rtpkingsultan.com^
-||angkasa4207.rtpkingsultan.com^
-||angkasa4207a.rtpkingsultan.com^

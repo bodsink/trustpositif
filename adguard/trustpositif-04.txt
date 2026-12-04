@@ -1,7 +1,9 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120303
+! Serial: 26120400
 ! Part: 04/06
+||please2.bestcahaya86-6.guru^
+||bestcasinos.guru^
 ||bestdealsok.guru^
 ||bestiality.guru^
 ||bestoto88.guru^
@@ -1756195,5 +1756197,3 @@
 ||mk.pornokaranje.net^
 ||mn.pornokaranje.net^
 ||ta.pornokaranje.net^
-||uk.pornokaranje.net^
-||ur.pornokaranje.net^
