@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120500
+! Serial: 26120502
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||0gomovies.ac^
@@ -48680,6 +48680,7 @@
 ||link53.rajajago.app^
 ||link55.rajajago.app^
 ||link56.rajajago.app^
+||link57.rajajago.app^
 ||link6.rajajago.app^
 ||link7.rajajago.app^
 ||link8.rajajago.app^
@@ -96381,6 +96382,7 @@
 ||xvodeos.app^
 ||xx80.app^
 ||xx99911.app^
+||xxgo18.app^
 ||xxgo3.app^
 ||xxgo5.app^
 ||xxgo7.app^
@@ -119401,6 +119403,7 @@
 ||paragon777maxwin.art^
 ||parajagoan.art^
 ||pararaja77.art^
+||pararaja77x.art^
 ||pargoy4dhoki.art^
 ||pargoy4dpray.art^
 ||pargoy88.art^
@@ -135178,6 +135181,7 @@
 ||08.yuantoto.art^
 ||09.yuantoto.art^
 ||10.yuantoto.art^
+||11.yuantoto.art^
 ||arti.yuantoto.art^
 ||daftar.yuantoto.art^
 ||sediaaku.yuantoto.art^
@@ -178082,6 +178086,7 @@
 ||khusumeongtoto.autos^
 ||khusus303ddd.autos^
 ||kiblatslot.autos^
+||like.kicaumania.autos^
 ||kicaupan4d.autos^
 ||kids77a.autos^
 ||kids77b.autos^
@@ -215954,6 +215959,7 @@
 ||sayang138.beer^
 ||sbet11.beer^
 ||sboslot99.beer^
+||had.seku.beer^
 ||sexhayho.beer^
 ||sga99b.beer^
 ||sikis.beer^
@@ -216593,6 +216599,7 @@
 ||animalzoosex.best^
 ||animeflv.best^
 ||animeporn.best^
+||animepornos.best^
 ||anjay4d.best^
 ||ankgame.best^
 ||anonist.best^
@@ -216943,6 +216950,7 @@
 ||big288.best^
 ||big365.best^
 ||big368.best^
+||bigasses.best^
 ||bigbos777.best^
 ||bigbrobet.best^
 ||bigceme.best^
@@ -217004,6 +217012,7 @@
 ||bokebhub.best^
 ||bokep.best^
 ||bokep-jepang.best^
+||bokepcina.best^
 ||bokepcrot.best^
 ||bokepin.best^
 ||bokepind.best^
@@ -217424,6 +217433,7 @@
 ||dewatogel.best^
 ||dewatogel138.best^
 ||jp.dewi191.best^
+||jp1.dewi191.best^
 ||dewiku88.best^
 ||dewiku888.best^
 ||dewiku888a.best^
@@ -218022,6 +218032,7 @@
 ||hdxxxtube.best^
 ||hebitop.best^
 ||hebohpkv.best^
+||hebtai20.best^
 ||hello88com.best^
 ||henslot.best^
 ||henslotlink.best^
@@ -218029,6 +218040,7 @@
 ||spin.henslotlink.best^
 ||hentaigameslist.best^
 ||hentaikkaa.best^
+||hentaistube.best^
 ||hentaivn.best^
 ||heovl.best^
 ||hepi-qq.best^
@@ -219523,6 +219535,7 @@
 ||masterdomino99.best^
 ||masterkiu.best^
 ||masterpoker88.best^
+||masturb.best^
 ||masturbation.best^
 ||masuk-pakbos.best^
 ||masukbigsloto.best^
@@ -220375,6 +220388,7 @@
 ||pormhub.best^
 ||porn-games-safe.best^
 ||porn-video.best^
+||porn00.best^
 ||porn1.best^
 ||porn300.best^
 ||porn365.best^
@@ -220393,6 +220407,7 @@
 ||porngaypinoy.best^
 ||pornh7b.best^
 ||pornhab.best^
+||pornhamster.best^
 ||pornhat24.best^
 ||pornhd.best^
 ||am.pornhd.best^
@@ -220425,6 +220440,7 @@
 ||ja.pornofilme.best^
 ||tante.pornofilme.best^
 ||pornofree.best^
+||pornographymovies.best^
 ||pornoh.best^
 ||pornoholly1.best^
 ||pornoholly2.best^
@@ -220952,6 +220968,7 @@
 ||ww1.roomprediksi.best^
 ||ropepullgames.best^
 ||roslot.best^
+||roughsex.best^
 ||royal168.best^
 ||royal928.best^
 ||royaleboss-vip.best^
@@ -221259,6 +221276,7 @@
 ||sexpics.best^
 ||sexporn.best^
 ||sexshows.best^
+||sexsub.best^
 ||sextchat.best^
 ||sextingchat.best^
 ||sextop1.best^
@@ -222136,6 +222154,7 @@
 ||xcxx.best^
 ||xdewa.best^
 ||xgo88.best^
+||xhams.best^
 ||xhamster.best^
 ||ara.xhamster.best^
 ||br.xhamster.best^
@@ -250334,6 +250353,7 @@
 ||pg99.bid^
 ||pgggk.bid^
 ||phcity.bid^
+||phimheo.bid^
 ||phimsex.bid^
 ||phimsexsub.bid^
 ||phmacao.bid^
@@ -275943,6 +275963,7 @@
 ||fesseln.biz^
 ||vieille-sexe.fesses-rondes.biz^
 ||festelle.biz^
+||amp.festivaldewa.biz^
 ||festivalqq.biz^
 ||fetichisme-des-pieds.biz^
 ||fetichisme-sexe.biz^
@@ -285471,6 +285492,7 @@
 ||kkslot.biz^
 ||kkslot77.biz^
 ||kkslot777.biz^
+||kktv9332.biz^
 ||kl993.biz^
 ||kladionica.biz^
 ||klasik.biz^
@@ -287159,6 +287181,7 @@
 ||letsmakeadeal.biz^
 ||letswin.biz^
 ||letterofcredit.biz^
+||leuleu.biz^
 ||level789.biz^
 ||level789-up.biz^
 ||level789official.biz^
@@ -287745,6 +287768,7 @@
 ||linksemutwin.biz^
 ||linkserverinternasional.biz^
 ||linkserverpetircuan.biz^
+||linksexvn.biz^
 ||linksgg.biz^
 ||linksitus303.biz^
 ||linksitustkt77s.biz^
@@ -291713,6 +291737,7 @@
 ||mobapoker.biz^
 ||mobatogel.biz^
 ||mobiblog.biz^
+||mobiblogtvz.biz^
 ||mobilbetting.biz^
 ||mobilcasino.biz^
 ||mobile-casinos.biz^
@@ -305682,6 +305707,7 @@
 ||piubetonline.biz^
 ||piubetrtp.biz^
 ||pixbet.biz^
+||pixel138-j.biz^
 ||pixelpusher.biz^
 ||piyiku.biz^
 ||acc.piyiku.biz^
@@ -340765,6 +340791,7 @@
 ||vierge-poilues.biz^
 ||sex.viet69.biz^
 ||viet69hay.biz^
+||viet69hayz.biz^
 ||vietdam.biz^
 ||vietnamsex.biz^
 ||vietsub3x.biz^
@@ -347699,6 +347726,7 @@
 ||cleogaming.blog^
 ||clinpsyeye.blog^
 ||clip-sex.blog^
+||clip66.blog^
 ||cliphot.blog^
 ||v1.cliphot.blog^
 ||cliphot1.blog^
@@ -350605,6 +350633,7 @@
 ||dewissinta3.home.blog^
 ||dewopoker88asia.home.blog^
 ||didriksencaspersen49.home.blog^
+||dienanh3x.home.blog^
 ||dilf.home.blog^
 ||dinartogel.home.blog^
 ||dingdongonline88.home.blog^
@@ -354342,6 +354371,7 @@
 ||x.javviet.blog^
 ||javvietsub18.blog^
 ||javvietsubx.blog^
+||javvip.blog^
 ||javxx.blog^
 ||javz.blog^
 ||jawa365.blog^
@@ -360180,6 +360210,7 @@
 ||x.sexgenz.blog^
 ||sexhay.blog^
 ||sexhay18.blog^
+||sexhay333.blog^
 ||s.sexhayvc1.blog^
 ||sexhayvl.blog^
 ||sexhayy.blog^
@@ -360237,6 +360268,7 @@
 ||sexsub.blog^
 ||sexsub1.blog^
 ||sexsub69.blog^
+||sexsubvn.blog^
 ||sextb.blog^
 ||sextoico.blog^
 ||sextop.blog^
@@ -363132,6 +363164,7 @@
 ||viet69vl.blog^
 ||viet69z.blog^
 ||v.viet69z.blog^
+||vietjav69.blog^
 ||vietlove.blog^
 ||vietnam303.blog^
 ||x.vietsex.blog^
@@ -394190,6 +394223,7 @@
 ||cj561u300.51mm.buzz^
 ||dm471e439.51mm.buzz^
 ||ei381l486.51mm.buzz^
+||frqz1g7.51mm.buzz^
 ||hhf6j01.51mm.buzz^
 ||hztal47.51mm.buzz^
 ||jg7keht.51mm.buzz^
@@ -402503,6 +402537,7 @@
 ||obmz.dfrtv.buzz^
 ||p5f.dfrtv.buzz^
 ||p6s.dfrtv.buzz^
+||s9h.dfrtv.buzz^
 ||ssg3.dfrtv.buzz^
 ||tj5.dfrtv.buzz^
 ||tsf2.dfrtv.buzz^
@@ -407112,6 +407147,7 @@
 ||hentai20.buzz^
 ||hentaicaptions.buzz^
 ||hentaivn.buzz^
+||heosex.buzz^
 ||heraldbrewerarcherpastry.buzz^
 ||heropawn.buzz^
 ||herototo.buzz^
@@ -412526,6 +412562,7 @@
 ||kedan77.buzz^
 ||kedaton88.buzz^
 ||38d.kedou.buzz^
+||4jx.kedou.buzz^
 ||eh2.kedou.buzz^
 ||gr3.kedou.buzz^
 ||gv2.kedou.buzz^
@@ -413866,6 +413903,7 @@
 ||7g8.lichunyuan2.buzz^
 ||ele.lichunyuan2.buzz^
 ||fkx.lichunyuan2.buzz^
+||gak.lichunyuan2.buzz^
 ||gle.lichunyuan2.buzz^
 ||ocgrn.lichunyuan2.buzz^
 ||liehandzk.buzz^
@@ -415466,6 +415504,7 @@
 ||clca.luoliai.buzz^
 ||df1v.luoliai.buzz^
 ||e3ar.luoliai.buzz^
+||ersb.luoliai.buzz^
 ||g0p9.luoliai.buzz^
 ||hji7.luoliai.buzz^
 ||krzy.luoliai.buzz^
@@ -417771,6 +417810,7 @@
 ||mimeiwang39796351.buzz^
 ||8p1.mimicm.buzz^
 ||a5y.mimicm.buzz^
+||c06.mimicm.buzz^
 ||cfl.mimicm.buzz^
 ||s9g.mimicm.buzz^
 ||mimigirl8.buzz^
@@ -420385,6 +420425,7 @@
 ||s5t6u7v8.nnqqkk212.buzz^
 ||nnqqkk213.buzz^
 ||u3v4w5x6.nnqqkk214.buzz^
+||042.nnssqq.buzz^
 ||0bj3.nnssqq.buzz^
 ||0ncq.nnssqq.buzz^
 ||0x8.nnssqq.buzz^
@@ -420782,6 +420823,7 @@
 ||okthai88.buzz^
 ||amp.okto88.buzz^
 ||game.okto88.buzz^
+||indonesia.okto88.buzz^
 ||oktogel.buzz^
 ||ww0.oktogel.buzz^
 ||okvip86.buzz^
@@ -422719,6 +422761,7 @@
 ||pragmatic777striker.buzz^
 ||pragmatic777top.buzz^
 ||pragmatic88-asli.buzz^
+||pragmatic88-resmi.buzz^
 ||pragmatic88legit.buzz^
 ||pragmatic88official.buzz^
 ||pragmatic88terbaik.buzz^
@@ -426004,6 +426047,7 @@
 ||sexvideo45.buzz^
 ||sexvideos.buzz^
 ||sexvidxxxx.buzz^
+||sexvietnew.buzz^
 ||sexvl69.buzz^
 ||sexvn.buzz^
 ||sexxme.buzz^
@@ -432341,6 +432385,7 @@
 ||oia0.taosyy.buzz^
 ||olqm.taosyy.buzz^
 ||onlysexxx1027.taosyy.buzz^
+||op3.taosyy.buzz^
 ||opok.taosyy.buzz^
 ||oqs9.taosyy.buzz^
 ||oqzv.taosyy.buzz^
@@ -434517,6 +434562,7 @@
 ||q3yyhe.wenrx.buzz^
 ||v6a.wenrx.buzz^
 ||xhf.wenrx.buzz^
+||zye.wenrx.buzz^
 ||werich88x1.buzz^
 ||adik.werty.buzz^
 ||amateri.werty.buzz^
@@ -435840,6 +435886,7 @@
 ||xiaocaozx.buzz^
 ||xiaoduckdh9.buzz^
 ||xiaoguidh1.buzz^
+||oj0.xiaohua.buzz^
 ||ruj.xiaohua.buzz^
 ||y1q.xiaohua.buzz^
 ||xiaohuli1.buzz^
@@ -436757,6 +436804,7 @@
 ||u7i.xxggcc.buzz^
 ||ubdnbr.xxggcc.buzz^
 ||uh46yg.xxggcc.buzz^
+||v4e.xxggcc.buzz^
 ||w3kp1f.xxggcc.buzz^
 ||x2r.xxggcc.buzz^
 ||yk0c.xxggcc.buzz^
@@ -439340,6 +439388,7 @@
 ||u2zx.yybbcm.buzz^
 ||u8hw.yybbcm.buzz^
 ||utmwbr7214rmp.yybbcm.buzz^
+||v57.yybbcm.buzz^
 ||vci.yybbcm.buzz^
 ||vs536z554.yybbcm.buzz^
 ||w77b.yybbcm.buzz^
@@ -593382,6 +593431,7 @@
 ||curry.cafe^
 ||d9bet.cafe^
 ||daftarpremiumbola.cafe^
+||damconuong.cafe^
 ||daybreak.cafe^
 ||desi49.cafe^
 ||dewavegaszonacuan.cafe^
@@ -603179,6 +603229,7 @@
 ||i9bett.care^
 ||indoslots.care^
 ||indovegas.care^
+||interwin.care^
 ||j88.care^
 ||java138.care^
 ||jiliko.care^
@@ -614363,6 +614414,7 @@
 ||4sbog.cc^
 ||4slihoki289.cc^
 ||4slotvip.cc^
+||4u1hq1.cc^
 ||4uba.cc^
 ||hziy.4umjwu4.cc^
 ||2cze.4v6e77e.cc^
@@ -628789,6 +628841,7 @@
 ||answer.brrupy.cc^
 ||appoint.brrupy.cc^
 ||back.brrupy.cc^
+||become.brrupy.cc^
 ||bird.brrupy.cc^
 ||capture.brrupy.cc^
 ||brtk.cc^
@@ -631775,6 +631828,7 @@
 ||candutoto4d.cc^
 ||candy96.cc^
 ||rtp.candy99.cc^
+||candyai07.cc^
 ||candygirls.cc^
 ||canelapix.cc^
 ||cantik123.cc^
@@ -640692,6 +640746,11 @@
 ||shopee.ec.cc^
 ||ec711.cc^
 ||ec777a33.cc^
+||ace.ecbitfqq.cc^
+||app.ecbitfqq.cc^
+||box.ecbitfqq.cc^
+||city.ecbitfqq.cc^
+||valley.ecbitfqq.cc^
 ||ecc0011.cc^
 ||ecchi.cc^
 ||ti8njj1x68.ecet8yhdyd.cc^
@@ -641561,6 +641620,7 @@
 ||erigo4d.cc^
 ||xn--s1-sb3cs92g.eriitdame.cc^
 ||239.erjbvwzsd.cc^
+||badly.erjbvwzsd.cc^
 ||beyond.erjbvwzsd.cc^
 ||ooozo.erjbvwzsd.cc^
 ||erlinghaaland.cc^
@@ -643551,6 +643611,7 @@
 ||belong.fexqavi.cc^
 ||benefit.fexqavi.cc^
 ||brain.fexqavi.cc^
+||chair.fexqavi.cc^
 ||feyhyt9.cc^
 ||assist.feyxqwcyy.cc^
 ||ball.feyxqwcyy.cc^
@@ -656319,6 +656380,7 @@
 ||web.guazi2395947.cc^
 ||web.guazi241689.cc^
 ||web.guazi252224.cc^
+||web.guazi25369271912.cc^
 ||web.guazi254723.cc^
 ||web.guazi25868.cc^
 ||web.guazi2731584.cc^
@@ -658115,6 +658177,7 @@
 ||hdasianpornmovies.cc^
 ||hdasianpornvideos.cc^
 ||hdasianxxx.cc^
+||tju.hdbhllvr.cc^
 ||hdbokep.cc^
 ||hdcams.cc^
 ||hddgames.cc^
@@ -729647,6 +729710,7 @@
 ||laleva.cc^
 ||laliga188.cc^
 ||chaniago.lamakwd.cc^
+||cirik.lamakwd.cc^
 ||samo.lamakwd.cc^
 ||lambangbet.cc^
 ||lambdachi.cc^
@@ -737848,6 +737912,7 @@
 ||mn777.cc^
 ||mn7777.cc^
 ||mn88tiaornh02.cc^
+||fffqdrsaf.mnbuhvkigbbb.cc^
 ||mniihs.cc^
 ||yzz8.mnjmg7w.cc^
 ||mnl168.cc^
@@ -738222,6 +738287,8 @@
 ||mpo8080cold.cc^
 ||mpo88.cc^
 ||mpo8888.cc^
+||mpo888id.cc^
+||mpo888official.cc^
 ||mpo88lc.cc^
 ||mpo.mpo88spektakuler.cc^
 ||mpo88tr.cc^
@@ -756426,6 +756493,7 @@
 ||rylaces.cc^
 ||edjusr435.rylzo8n.cc^
 ||3303c.rynjxgbw.cc^
+||ago.rynwnwbpq.cc^
 ||burn.rynwnwbpq.cc^
 ||62e.rytzsomfb.cc^
 ||ryu789.cc^
@@ -762971,6 +763039,7 @@
 ||sologta.cc^
 ||soloph.cc^
 ||solotogel.cc^
+||wqw.solowin88.cc^
 ||solp99.cc^
 ||solplay99.cc^
 ||solusiwin.cc^
@@ -764360,6 +764429,8 @@
 ||tazmori.cc^
 ||dmqkm.tazmori.cc^
 ||hfwmqp.tazmori.cc^
+||jbgfwo.tazmori.cc^
+||kwkdb.tazmori.cc^
 ||paxuv.tazmori.cc^
 ||uogs.tazmori.cc^
 ||tb77-gcr.cc^
@@ -764885,6 +764956,7 @@
 ||thexmale.cc^
 ||thexvideos.cc^
 ||theync.cc^
+||thiendia8.cc^
 ||thinner.cc^
 ||thisvidgayporn.cc^
 ||e57d.thkunzu.cc^
@@ -863237,6 +863309,8 @@
 ||ww999.cc^
 ||wwb9.cc^
 ||wwk4j11.cc^
+||abroad.wwkkirvns.cc^
+||album.wwkkirvns.cc^
 ||815.wwlklcz.cc^
 ||f612.wwqcvaryd.cc^
 ||www-456win.cc^
@@ -883275,6 +883349,11 @@
 ||cake.zsykpyml.cc^
 ||zsyy02.cc^
 ||zt0zt.cc^
+||apply.ztjhfgfi.cc^
+||appoint.ztjhfgfi.cc^
+||aside.ztjhfgfi.cc^
+||bnu.ztjhfgfi.cc^
+||sjtu.ztjhfgfi.cc^
 ||bcssy.ztjurmypkb.cc^
 ||bxusem.ztjurmypkb.cc^
 ||cmnfl.ztjurmypkb.cc^
@@ -889887,6 +889966,7 @@
 ||bbe.akcmxcz.cfd^
 ||cjv.akcmxcz.cfd^
 ||du.akcmxcz.cfd^
+||ea.akcmxcz.cfd^
 ||f.akcmxcz.cfd^
 ||f7.akcmxcz.cfd^
 ||fm.akcmxcz.cfd^
@@ -1033094,6 +1033174,7 @@
 ||fezvitebskcom.cfd^
 ||ff-dmn.cfd^
 ||ff8bet.cfd^
+||ifw76.ffnmm22.cfd^
 ||qfysy.ffnmm22.cfd^
 ||ffs-amp.cfd^
 ||fg666.cfd^
@@ -1037343,6 +1037424,7 @@
 ||hlkj6.cfd^
 ||hllsj56.cfd^
 ||hllsj80.cfd^
+||l7mko.hllsj80.cfd^
 ||hllsp5.cfd^
 ||hm280giantqc9lmthroat.cfd^
 ||dantewkz7.hm280giantqc9lmthroat.cfd^
@@ -1055231,6 +1055313,7 @@
 ||x41gj90ubzy9.ramalan.cfd^
 ||yk85hvlz5l36.ramalan.cfd^
 ||zyn5df.ramalan.cfd^
+||ramalanhoki.cfd^
 ||ramalanijp.cfd^
 ||ramatogel.cfd^
 ||ramatogeldragon.cfd^
@@ -1058968,6 +1059051,7 @@
 ||s-dc9q.secangku1.cfd^
 ||secangku1225f44j4v925487ha15bwn.cfd^
 ||secangku1325f44j4v925487ha15bwn.cfd^
+||bqu6fr-e7t.secangku2.cfd^
 ||secangku225f44j4v925487ha15bwn.cfd^
 ||ia-uyx7-2-mv-1.secangku3.cfd^
 ||s-h-8-t-r-y.secangku3.cfd^
@@ -1061676,6 +1061760,7 @@
 ||smakso.cfd^
 ||smartmaxwin77.cfd^
 ||smarttradingmentor.cfd^
+||xw9tb.smcsm.cfd^
 ||xn--dby.smklw.cfd^
 ||xn--ew1a.smklw.cfd^
 ||xn--uds.smklw.cfd^
@@ -1065648,6 +1065733,7 @@
 ||ty303.cfd^
 ||ty88ku.cfd^
 ||tyav12.cfd^
+||tyav13.cfd^
 ||tyav2.cfd^
 ||tyav3.cfd^
 ||tyav4.cfd^
@@ -1068092,6 +1068178,7 @@
 ||xfinty.cfd^
 ||xg88slotter.cfd^
 ||xggdn111.cfd^
+||0iif5.xggdn111.cfd^
 ||5t1ar.xggdn111.cfd^
 ||gyblq.xggdn111.cfd^
 ||4wu8y.xggdn97.cfd^
@@ -1068166,6 +1068253,7 @@
 ||xhamster6.cfd^
 ||xhamsters.cfd^
 ||xhamsterz.cfd^
+||xheovl.cfd^
 ||mmm.xhp002.cfd^
 ||xiangouma.cfd^
 ||xianyunt.cfd^
@@ -1069727,6 +1069815,8 @@
 ||fhsfl.yuuhc120.cfd^
 ||xf4jp.yuuhc120.cfd^
 ||zj1a4.yuuhc120.cfd^
+||c3795.yuuhc129.cfd^
+||o98nz.yuuhc129.cfd^
 ||xu9uy.yuuhc129.cfd^
 ||cajsu.yuuhc80.cfd^
 ||38ta6.yuuhc90.cfd^
@@ -1073552,6 +1073642,7 @@
 ||ustreia-orta.ch^
 ||uthink.ch^
 ||uuy.ch^
+||uvmwealthmanagement.ch^
 ||valeria.ch^
 ||valericcione.ch^
 ||vandervaat.ch^
@@ -1078477,6 +1078568,7 @@
 ||kemar.cl^
 ||bong.kemar.cl^
 ||kikicosmeticos.cl^
+||kilat77.cl^
 ||kisskh.cl^
 ||klappcosmetics.cl^
 ||kovasaludocupacional.cl^
@@ -1105741,6 +1105833,7 @@
 ||gaharu4dhkg.click^
 ||gaharu4drsa.click^
 ||support.gaharwisnu123.click^
+||gaigoicantho.click^
 ||gaigoicaocap.click^
 ||gaigoidalat.click^
 ||gaigoionline.click^
@@ -1105752,6 +1105845,7 @@
 ||gaiporn.click^
 ||gairah77.click^
 ||gaixinh.click^
+||gaixinhvietnam.click^
 ||gajah10x.click^
 ||gajah138.click^
 ||gajah138lagi.click^
@@ -1108922,6 +1109016,7 @@
 ||hadiahsenja.click^
 ||hadiahspesial.click^
 ||hadiahterkasih.click^
+||hadiahternak.click^
 ||hadiahtos.click^
 ||hadiahtour.click^
 ||hadiahutama.click^
@@ -1110918,6 +1111013,7 @@
 ||hotmobileporn.click^
 ||wap.hotmobileporn.click^
 ||hotmoms.click^
+||hotmovies.click^
 ||hotmovs.click^
 ||hotporn.click^
 ||hotpornclips.click^
@@ -1161582,6 +1161678,7 @@
 ||vivopoker.click^
 ||vivoroket.click^
 ||vivototo.click^
+||vjav.click^
 ||vjopu.click^
 ||vk777.click^
 ||vladcazinocasifreespins.click^
@@ -1168556,6 +1168653,7 @@
 ||ebola88.cloud^
 ||ebonisuper.cloud^
 ||ebonitoto.cloud^
+||ebonitotogear.cloud^
 ||ec777.cloud^
 ||ecl138.cloud^
 ||eco879.cloud^
@@ -1183548,6 +1183646,7 @@
 ||angsaslotnew.club^
 ||angsuranpinjamanzhongan.club^
 ||angtoto.club^
+||anhsex.club^
 ||anhsexdep.club^
 ||anidub.club^
 ||anifap.club^
@@ -1190861,6 +1190960,7 @@
 ||cliphot.club^
 ||cliphotmoi.club^
 ||cliphotviet.club^
+||cliphotvietnam.club^
 ||clipnong.club^
 ||clipsage.club^
 ||clipsex.club^
@@ -1209678,6 +1209778,7 @@
 ||lomitos.club^
 ||lomtoe.club^
 ||lona88.club^
+||londep.club^
 ||london168.club^
 ||london500.club^
 ||london69jp.club^
@@ -1210019,6 +1210120,7 @@
 ||ludopkv.club^
 ||ludoqq.club^
 ||ludoqqq.club^
+||lujj1.club^
 ||luk-4d.club^
 ||luk4d.club^
 ||luk4diddy.club^
@@ -1218581,6 +1218683,7 @@
 ||phimsexvl.club^
 ||phimsexvungtrom.club^
 ||phimsexz.club^
+||phimviet69.club^
 ||phimxes.club^
 ||phimxx.club^
 ||phimxxx.club^
@@ -1249800,6 +1249903,7 @@
 ||cinasipitasli.co^
 ||cinasipitwow.co^
 ||cinatoto.co^
+||cinaxlme.co^
 ||cincai4dreal.co^
 ||cincaislot.co^
 ||cincin188.co^
@@ -1252570,6 +1252674,7 @@
 ||drinkx.com.co^
 ||drmartinezocupacionales.com.co^
 ||dropmms.com.co^
+||dualeotruyen.com.co^
 ||duatoto.com.co^
 ||dunia77.com.co^
 ||duniabokep.com.co^
@@ -1258019,6 +1258124,7 @@
 ||visualgraf.com.co^
 ||vivabrasil.com.co^
 ||vivecoaching.com.co^
+||vivicomi.com.co^
 ||vivirbien.com.co^
 ||vivirsano.com.co^
 ||vivo-slot.com.co^
@@ -1312729,6 +1312835,7 @@
 ||sexvid.co^
 ||sexvideobokep.co^
 ||sexvids.co^
+||sexvietnam.co^
 ||sexvietsub.co^
 ||sexvietz.co^
 ||sexvines.co^
@@ -1320547,6 +1320654,8 @@
 ||viet69.co^
 ||vietlot.co^
 ||vietnam303.co^
+||vietnam69.co^
+||vietsex.co^
 ||viewasian.co^
 ||linkcx-ld-gofrom.viewbe.co^
 ||viewbet24.co^
@@ -1360606,6 +1360715,7 @@
 ||19rupiah777.com^
 ||19salbozi.com^
 ||19saldo777.com^
+||19salju777.com^
 ||19sandibet.com^
 ||19sayur.com^
 ||19sd020.com^
@@ -1376273,6 +1376383,7 @@
 ||30sgp777.com^
 ||30simplesystems.com^
 ||30sjo777.com^
+||30slotbangjago.com^
 ||30sma777.com^
 ||30sni777.com^
 ||30sob99.com^
@@ -1378900,6 +1379011,7 @@
 ||37taman777.com^
 ||37tas4d.com^
 ||37tembus777.com^
+||37titikbet.com^
 ||37toto5000.com^
 ||37ultimaslot.com^
 ||37unik777.com^
@@ -1387003,6 +1387115,7 @@
 ||4diskon138.com^
 ||4divx.com^
 ||4djaman.com^
+||fsc.4djelop.com^
 ||4djuara.com^
 ||4dkaya.com^
 ||4dkayatogel.com^
@@ -1389437,6 +1389550,7 @@
 ||4yyyww.com^
 ||4yz.com^
 ||4z4kkhwi4j.com^
+||xrn.4z82j6.com^
 ||4zane.com^
 ||peb.4zb8oep.com^
 ||4zbvip.com^
@@ -1389758,6 +1389872,7 @@
 ||50mos777.com^
 ||50mos777vip.com^
 ||50msislot.com^
+||50naga.com^
 ||50naga508.com^
 ||50nakedwomen.com^
 ||50nikmat777.com^
@@ -1393174,6 +1393289,7 @@
 ||5u4slot.com^
 ||5u4vip.com^
 ||5u71.com^
+||st7.5u83z9.com^
 ||5u9ej.com^
 ||5udua.com^
 ||5uduaslot.com^
@@ -1408554,6 +1408670,7 @@
 ||88x88pics.com^
 ||88x9s.com^
 ||88xdkiplay.com^
+||88xff.com^
 ||game4d.88xgames.com^
 ||06z60em.88xiaoji.com^
 ||0ige77m.88xiaoji.com^
@@ -1409241,6 +1409358,7 @@
 ||8hhdd.com^
 ||8hhh.com^
 ||8hhh-a.com^
+||8hhh5.com^
 ||8him.com^
 ||8hiu777.com^
 ||8hkh.com^
@@ -1410827,6 +1410945,7 @@
 ||8xxxxxxxx.com^
 ||8xyzklub.com^
 ||8xzj.com^
+||tm9.8y27k5.com^
 ||8y9ui.com^
 ||8yakin777.com^
 ||8yearolds.com^
@@ -1428943,6 +1429062,7 @@
 ||abutogelvaganza.com^
 ||abutogelvip.com^
 ||abutogelvivo.com^
+||fresh-ampv2.abutogelvmobile.com^
 ||abutogelvulkanik.com^
 ||abutogelwd.com^
 ||abutogelwin.com^
@@ -1470569,6 +1470689,7 @@
 ||ajaibbanget.com^
 ||ajaibbet.com^
 ||ajaibbetsoft.com^
+||ajaibcerdas.com^
 ||ajaibcola.com^
 ||ajaibdisini.com^
 ||ajaibdompet.com^
@@ -1478551,6 +1478672,7 @@
 ||alas138slot.com^
 ||alas2017.com^
 ||alas4d.com^
+||alas83.com^
 ||alas8et.com^
 ||alasaigon.com^
 ||alasansekolah.com^
@@ -1482187,6 +1482309,7 @@
 ||alexisqubit.com^
 ||alexisquequi.com^
 ||alexisquero.com^
+||alexisquill.com^
 ||alexisqulix.com^
 ||alexisquoin.com^
 ||alexisquora.com^
@@ -1500253,6 +1500376,7 @@
 ||alt-om-sex.com^
 ||alt-pakbos.com^
 ||alt-pandora88.com^
+||alt-pandora88run1.com^
 ||alt-pandora88super.com^
 ||alt-pandora88super1.com^
 ||alt-pandora88super2.com^
@@ -1504073,6 +1504197,7 @@
 ||amandaszoophilia.com^
 ||amandatoto.com^
 ||amandatotoemas.com^
+||amandatotojitu.com^
 ||amandatotojp.com^
 ||1.amandatotojp.com^
 ||amandatotorich.com^
@@ -1519164,6 +1519289,7 @@
 ||amppandawa4d.com^
 ||amppandora88-premium.com^
 ||amppandora88-premium1.com^
+||amppandora88-premium10.com^
 ||amppandora88-premium2.com^
 ||amppandora88-premium3.com^
 ||amppandora88-premium4.com^
@@ -1535075,6 +1535201,7 @@
 ||angzva.com^
 ||anhacaix.com^
 ||anhaltersex.com^
+||anhanimedep.com^
 ||anhcuongbakery.com^
 ||anhdaotam.com^
 ||anhdeponline.com^
@@ -1545369,6 +1545496,7 @@
 ||api66-play.com^
 ||api66-super.com^
 ||api66alternatif.com^
+||api66arena.com^
 ||bara.api66b.com^
 ||dewa.api66b.com^
 ||kobar.api66b.com^
@@ -1545581,6 +1545709,7 @@
 ||apiabadi.com^
 ||apiabet.com^
 ||apiacapulcoport.com^
+||akses.apiajah66.com^
 ||mampir.apiajah66.com^
 ||apiamavi5d.com^
 ||apianurl.com^
@@ -1545743,6 +1545872,7 @@
 ||apigacor88se.com^
 ||apigacor88skw.com^
 ||apigacor88sport.com^
+||sikat.apigacor88succes.com^
 ||apigacor88vc.com^
 ||apigacor88vip.com^
 ||apigacor88word.com^
@@ -1552761,6 +1552891,8 @@
 ||arektotokl.com^
 ||arektotosuper.com^
 ||arekunfc.com^
+||arel606.com^
+||site.arel606.com^
 ||arelectricalconsultants.com^
 ||warga88.arelectricalconsultants.com^
 ||arelisitalianmenu.com^
@@ -1574663,6 +1574795,7 @@
 ||asiatoto77.com^
 ||asiatoto88.com^
 ||asiatotoamp.com^
+||asiatotobre.com^
 ||asiatotogaming.com^
 ||asiatotogembira.com^
 ||asiatotojaya.com^
@@ -1584514,6 +1584647,7 @@
 ||qapo5qwd5n.atom108vip.com^
 ||qg4nmihfim.atom108vip.com^
 ||r3hx9hag2m.atom108vip.com^
+||rrqsfsn0ys.atom108vip.com^
 ||ryvwl80g7r.atom108vip.com^
 ||sfke9qfdiu.atom108vip.com^
 ||sgxe6v75bf.atom108vip.com^
@@ -1584589,6 +1584723,7 @@
 ||atom4dpro.com^
 ||atom4drtp.com^
 ||atom4dstar.com^
+||atom60.com^
 ||atom66.com^
 ||atom88slot.com^
 ||atomagetattoo.com^
@@ -1602724,6 +1602859,7 @@
 ||y5k7.b1x1q3m8.com^
 ||b2000m.com^
 ||b200m-login.com^
+||b200mbig.com^
 ||b200mclub.com^
 ||b200mhits.com^
 ||b200mhoki.com^
@@ -1609234,6 +1609370,7 @@
 ||bijinews.bacamanfaat.com^
 ||bacamangaku.com^
 ||bacamedi.com^
+||bacan-4d.com^
 ||bacan-poker.com^
 ||bacan303.com^
 ||bacan4d.com^
@@ -1635857,6 +1635994,7 @@
 ||bandar80-amp125.com^
 ||bandar80-amp127.com^
 ||bandar80-amp129.com^
+||bandar80-amp160.com^
 ||bandar80-amp21.com^
 ||bandar80-amp24.com^
 ||bandar80-amp26.com^
@@ -1639542,6 +1639680,7 @@
 ||bandit189.com^
 ||bandit2022.com^
 ||bandit2727.com^
+||bandit31.com^
 ||bandit4.com^
 ||bandit4d.com^
 ||bandit4d-event.com^
@@ -1654234,6 +1654373,7 @@
 ||bayadesigns.com^
 ||bayafaya.com^
 ||bayajp.com^
+||bayam11.com^
 ||bayam12.com^
 ||bayam123.com^
 ||bayam123-pro.com^
@@ -1657375,6 +1657515,7 @@
 ||kgt.bbjiav.com^
 ||ljx.bbjiav.com^
 ||ou5.bbjiav.com^
+||pgc.bbjiav.com^
 ||pie.bbjiav.com^
 ||qwc.bbjiav.com^
 ||tdv.bbjiav.com^
@@ -1669684,6 +1669825,7 @@
 ||beiyong900.com^
 ||beizhengsh.com^
 ||bejaiainfo.com^
+||bejamax.com^
 ||bejat.com^
 ||bejatsekali.com^
 ||bejav.com^
@@ -1673944,6 +1674086,7 @@
 ||benihmanjur.com^
 ||benihrumput.com^
 ||benihtoge123.com^
+||benihtotobaru.com^
 ||benihtotogcr.com^
 ||benihtotoidola.com^
 ||benihtotoindo.com^
@@ -1675378,6 +1675521,7 @@
 ||bentuk4dgo.com^
 ||bentuk4dgogo.com^
 ||bentuk4didr.com^
+||bentuk4digital.com^
 ||bentuk4dindo.com^
 ||bentuk4disko02.com^
 ||bentuk4djpwd.com^
@@ -1687448,6 +1687592,7 @@
 ||betcasgirisi.com^
 ||betcash168slot.com^
 ||betcash303ace.com^
+||betcash303adro.com^
 ||betcash303biru.com^
 ||betcash303black.com^
 ||betcash303burgundy.com^
@@ -1702681,6 +1702826,7 @@
 ||nh88-deposit.bigbitesushi.com^
 ||bigbitung4d.com^
 ||bigbizkit.com^
+||bigbizyou.com^
 ||bigblack.com^
 ||bigblackafricanwomen.com^
 ||bigblackamazons.com^
@@ -1855751,96 +1855897,3 @@
 ||okeptop.blogspot.com^
 ||okeqiu.blogspot.com^
 ||okerat.blogspot.com^
-||okesahabatpk.blogspot.com^
-||okeslahyaa50.blogspot.com^
-||okeslot.blogspot.com^
-||okeslot-login.blogspot.com^
-||okeslot-login11.blogspot.com^
-||okeslot88.blogspot.com^
-||okeslotlogin.blogspot.com^
-||okeslots.blogspot.com^
-||oketoto44.blogspot.com^
-||oketotologin.blogspot.com^
-||oketotooketogel.blogspot.com^
-||oketototerbaik.blogspot.com^
-||oketototerpercaya.blogspot.com^
-||oketotoweb.blogspot.com^
-||okeukses.blogspot.com^
-||okewelalogin.blogspot.com^
-||okewincasino.blogspot.com^
-||okeypoker.blogspot.com^
-||okezone-games.blogspot.com^
-||okezone-keris4d2-bola.blogspot.com^
-||okezone-post.blogspot.com^
-||okezonepokeronline.blogspot.com^
-||okgas21slot.blogspot.com^
-||okgas88resmicom.blogspot.com^
-||okgas88site.blogspot.com^
-||okgas88slotterpopuler.blogspot.com^
-||okgas88sport.blogspot.com^
-||okgas88sportcom.blogspot.com^
-||okgas88vipcom.blogspot.com^
-||oki-ni.blogspot.com^
-||okiemspectry.blogspot.com^
-||okin-cool.blogspot.com^
-||okinahanberak.blogspot.com^
-||okinamey.blogspot.com^
-||okitoto.blogspot.com^
-||okkulon.blogspot.com^
-||okkykreasik.blogspot.com^
-||oklyn.blogspot.com^
-||okplay777.blogspot.com^
-||okroauf.blogspot.com^
-||oksabenii.blogspot.com^
-||oksakongonlinehbq.blogspot.com^
-||oksanatusokes.blogspot.com^
-||oksigen88slotdepogopay5ribu.blogspot.com^
-||oksigen88slotdepositpulsa.blogspot.com^
-||oksigen88slotviaovo.blogspot.com^
-||oktangentd.blogspot.com^
-||oktavitaamesum.blogspot.com^
-||okto88alternatiflink2020.blogspot.com^
-||okto88bacarrat.blogspot.com^
-||okto88bandar.blogspot.com^
-||okto88bandarjudibola.blogspot.com^
-||okto88bermaintogelonline.blogspot.com^
-||okto88bola.blogspot.com^
-||okto88capsa.blogspot.com^
-||okto88judi7upbaccarat.blogspot.com^
-||okto88judibaccarat.blogspot.com^
-||okto88judibolaterpercaya.blogspot.com^
-||okto88judipoker.blogspot.com^
-||okto88linkalternatif.blogspot.com^
-||okto88linkalternatifterbaru.blogspot.com^
-||okto88mobile.blogspot.com^
-||okto88pokerceme.blogspot.com^
-||okto88pokeronline.blogspot.com^
-||okto88pokerstar.blogspot.com^
-||okto88pulsa.blogspot.com^
-||okto88roulette.blogspot.com^
-||okto88situsbola.blogspot.com^
-||okto88situsjudi.blogspot.com^
-||okto88slotgacor.blogspot.com^
-||okto88tipsbola.blogspot.com^
-||okto88trikbola.blogspot.com^
-||oktogel.blogspot.com^
-||oktogel-link.blogspot.com^
-||oktogel-oktogel.blogspot.com^
-||oktogeloktogel.blogspot.com^
-||oktogelsporclup.blogspot.com^
-||oktogelweb.blogspot.com^
-||oktost.blogspot.com^
-||oktoto37.blogspot.com^
-||oktyabrinanit.blogspot.com^
-||okuchandarknessjav.blogspot.com^
-||okuldasikis.blogspot.com^
-||okwin55.blogspot.com^
-||okwin88.blogspot.com^
-||okwkowokwokw.blogspot.com^
-||okxmen.blogspot.com^
-||okyonline.blogspot.com^
-||olabysegarca1.blogspot.com^
-||oladelima.blogspot.com^
-||olahraga-limajari.blogspot.com^
-||olahragadulu.blogspot.com^
-||olahragasepakbolaa99.blogspot.com^
