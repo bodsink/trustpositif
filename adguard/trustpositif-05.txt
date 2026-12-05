@@ -1,7 +1,52 @@
 ! Title: Trust Positif Kominfo part 05 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120502
+! Serial: 26120505
 ! Part: 05/06
+||romawibet.obiavo.net^
+||room-gacor.obiavo.net^
+||royalbet.obiavo.net^
+||royalking4d.obiavo.net^
+||royaltoto-0810.obiavo.net^
+||royaltoto-0908-login.obiavo.net^
+||royaltoto-2024.obiavo.net^
+||royaltoto-biz.obiavo.net^
+||royaltoto-official.obiavo.net^
+||royaltoto-web-togeltaruhan-com.obiavo.net^
+||rp-vo777.obiavo.net^
+||rpt-betogel.obiavo.net^
+||rr-777-99.obiavo.net^
+||rr-togel-888.obiavo.net^
+||rr777-1.obiavo.net^
+||rr777-bet.obiavo.net^
+||rr777-bet-slot.obiavo.net^
+||rr777-link-terbaru.obiavo.net^
+||rr777-lucky.obiavo.net^
+||rr777-slot.obiavo.net^
+||rr777-slot-rtp.obiavo.net^
+||rr777bet.obiavo.net^
+||rr777slot-thailand.obiavo.net^
+||rtp-agusbet.obiavo.net^
+||rtp-asia-hoki.obiavo.net^
+||rtp-asustoto.obiavo.net^
+||rtp-ciutoto.obiavo.net^
+||rtp-dultogel.obiavo.net^
+||rtp-idncash.obiavo.net^
+||rtp-inatogel.obiavo.net^
+||rtp-jco-slot88.obiavo.net^
+||rtp-jujur4d.obiavo.net^
+||rtp-live-abcslot.obiavo.net^
+||rtp-live-kamustoto.obiavo.net^
+||rtp-mantratoto.obiavo.net^
+||rtp-megasensa.obiavo.net^
+||rtp-midasplay-hari-ini.obiavo.net^
+||rtp-naga-508.obiavo.net^
+||rtp-petatoto.obiavo.net^
+||rtp-raja89.obiavo.net^
+||rtp-rajatogel-777.obiavo.net^
+||rtp-rekening-777.obiavo.net^
+||rtp-sensa138-hari-ini.obiavo.net^
+||rtp-slot-abowin88.obiavo.net^
+||rtp-slot-dingdongtogel.obiavo.net^
 ||rtp-slot-kpk-toto.obiavo.net^
 ||rtp-slot-live-tangan-judi.obiavo.net^
 ||rtp-sobatgaming.obiavo.net^
@@ -201120,6 +201165,7 @@
 ||cinahoki.onl^
 ||cinasipit.onl^
 ||cincinbet.onl^
+||cineby.onl^
 ||cinemaapk.onl^
 ||cintatogel.onl^
 ||cleogamingslot.onl^
@@ -449099,6 +449145,7 @@
 ||cinegames.org^
 ||cinegayonline.org^
 ||cinehidalgo.org^
+||cinejoymovies.org^
 ||cinema-777.org^
 ||cinema-inc.org^
 ||cinema-poker.org^
@@ -510498,6 +510545,7 @@
 ||fbni.org^
 ||fbo303.org^
 ||fbola.org^
+||fboxtv.org^
 ||fbpro78.org^
 ||fbpur.org^
 ||fbsasian.org^
@@ -513289,6 +513337,7 @@
 ||fmontesdemaria.org^
 ||fmovies2.org^
 ||fmoviesc.org^
+||ww.fmoviess.org^
 ||fmoviez.org^
 ||fmpartnership.org^
 ||fmpsc.org^
@@ -563675,6 +563724,7 @@
 ||hydra-site.org^
 ||hydra2w3b.org^
 ||hydraecosystem.org^
+||hydrahd.org^
 ||hydrahead.org^
 ||hydranencephalyfoundation.org^
 ||hydrasummerschool.org^
@@ -581862,6 +581912,7 @@
 ||jvdi.org^
 ||jvmeonline.org^
 ||jvmgrr.org^
+||jvplayer.org^
 ||jvs88.org^
 ||jvsjobs.org^
 ||jvueb53dz.org^
@@ -648618,6 +648669,7 @@
 ||pafibangkinang.org^
 ||pafibangkinangkab.org^
 ||pafibangkokpinang.org^
+||pafibangkunat.org^
 ||pafibangli.org^
 ||pafibanglikota.org^
 ||pafibangorejo.org^
@@ -688352,6 +688404,7 @@
 ||rushfoundation.org^
 ||rushhospice.org^
 ||rushmoreaaham.org^
+||rushstreams.org^
 ||rushvilleanimalshelter.org^
 ||rusia28.org^
 ||rusia777.org^
@@ -779516,6 +779569,7 @@
 ||chickenroadgame.pk^
 ||chiropractor.pk^
 ||cims.pk^
+||cinejoy.pk^
 ||clubpkgame.pk^
 ||codeweek.pk^
 ||coioed.pk^
@@ -779785,6 +779839,7 @@
 ||jeetbuzz.pk^
 ||juglo.pk^
 ||karachijobshub.pk^
+||katmoviehd.pk^
 ||ak-lattice.kibf.pk^
 ||no2.kibf.pk^
 ||toto4d.kibf.pk^
@@ -970297,6 +970352,7 @@
 ||dewi.pw^
 ||dewi88.pw^
 ||dewisex.pw^
+||dexter.pw^
 ||m.dfjzjh.pw^
 ||m.dhjius.pw^
 ||nonstop4d.digitalpedia.pw^
@@ -996201,6 +996257,8 @@
 ||cindohoki.rest^
 ||cindotogel.rest^
 ||cindototoku.rest^
+||cineby4u.rest^
+||cinebygd.rest^
 ||cinta55-1.rest^
 ||cinta55-2.rest^
 ||cinta55a.rest^
@@ -1634474,6 +1634532,7 @@
 ||videoviral2026.site^
 ||videoxbokep.site^
 ||videsex.site^
+||videydesign.site^
 ||videylink.site^
 ||videylist.site^
 ||videystream.site^
@@ -1709077,6 +1709136,7 @@
 ||videoy.space^
 ||videyindo.space^
 ||videysalinan.space^
+||videystream.space^
 ||vidhot.space^
 ||vidjo.space^
 ||tv.vidood.space^
@@ -1712619,6 +1712679,7 @@
 ||fatgirls.st^
 ||fisting.st^
 ||flashca.st^
+||flixtaffy.st^
 ||fmovies.st^
 ||sex.fo.st^
 ||foothubhd.st^
@@ -1845245,6 +1845306,7 @@
 ||cinasipitvip.tech^
 ||cinasipitwow.tech^
 ||cincinbet.tech^
+||cineby.tech^
 ||cinema21xxi.tech^
 ||cinta777b.tech^
 ||cintapoker.tech^
@@ -1858783,6 +1858845,7 @@
 ||cn.redwap.to^
 ||replay88.to^
 ||cheb.return.to^
+||ridomovie.to^
 ||rk77.to^
 ||rp99.to^
 ||rr777.to^
@@ -2076586,39 +2076649,3 @@
 ||pengeluaran-sidney-hari-ini.alondontourguide.co.uk^
 ||pengeluaran-togel-hk-siang.alondontourguide.co.uk^
 ||pengeluaran-togel-hongkong.alondontourguide.co.uk^
-||pengeluaran-togel-jepang.alondontourguide.co.uk^
-||pengeluaran-toto-macau-5d-2023.alondontourguide.co.uk^
-||pengeluaran-virginia.alondontourguide.co.uk^
-||pengertian-offers.alondontourguide.co.uk^
-||penipu.alondontourguide.co.uk^
-||penipu-togel.alondontourguide.co.uk^
-||penolong-erek-erek.alondontourguide.co.uk^
-||pentol-bet.alondontourguide.co.uk^
-||pentol-logo.alondontourguide.co.uk^
-||penyanyi-2d-togel.alondontourguide.co.uk^
-||penyanyi-togel.alondontourguide.co.uk^
-||pepaya-2d-togel.alondontourguide.co.uk^
-||perak-138.alondontourguide.co.uk^
-||perampok-togel.alondontourguide.co.uk^
-||perang-777.alondontourguide.co.uk^
-||perang-jitu-togel-login.alondontourguide.co.uk^
-||perang-mataram.alondontourguide.co.uk^
-||perihoki-rtp.alondontourguide.co.uk^
-||perihoki-slot.alondontourguide.co.uk^
-||perkalian-2-sampai-100.alondontourguide.co.uk^
-||perkalian-7.alondontourguide.co.uk^
-||perkalian-7-sampai-10.alondontourguide.co.uk^
-||perkalian-susun.alondontourguide.co.uk^
-||permainan-demo-slot.alondontourguide.co.uk^
-||permainan-halilintar.alondontourguide.co.uk^
-||permainan-hiu.alondontourguide.co.uk^
-||permainan-jackpot.alondontourguide.co.uk^
-||permainan-mafia.alondontourguide.co.uk^
-||permainan-slot-yang-menghasilkan-uang.alondontourguide.co.uk^
-||permainan-togel-gengtoto.alondontourguide.co.uk^
-||permata-4d-login.alondontourguide.co.uk^
-||permata-mobile-x-error-hari-ini.alondontourguide.co.uk^
-||permata-web.alondontourguide.co.uk^
-||permen-angka-8.alondontourguide.co.uk^
-||permen-di-indonesia.alondontourguide.co.uk^
-||permen-golden.alondontourguide.co.uk^

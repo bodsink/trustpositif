@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120502
+! Serial: 26120505
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||0gomovies.ac^
@@ -3297,6 +3297,7 @@
 ||zeus168slot.framer.ai^
 ||zeusparfume-online-pengharum.framer.ai^
 ||freebet.ai^
+||freedrama.ai^
 ||rahul.frnd.ai^
 ||fuckd.ai^
 ||fufu4d.ai^
@@ -140838,6 +140839,7 @@
 ||cindohoki.asia^
 ||cindosdy.asia^
 ||cindotogel.asia^
+||cinejoy.asia^
 ||cinemaindo.asia^
 ||tv1.cinemakaca21.asia^
 ||cinta303.asia^
@@ -189217,8 +189219,13 @@
 ||drakor.kita.baby^
 ||drakor44.kita.baby^
 ||drakor68.kita.baby^
+||drakorindo42.kita.baby^
 ||drakorindo74.kita.baby^
 ||drakorkita74.kita.baby^
+||web20_drama.kita.baby^
+||web23_on_drakor.kita.baby^
+||web71_nonton-drakor.kita.baby^
+||web8_drakor.kita.baby^
 ||kita-iklan4d.baby^
 ||kitaarah4d.baby^
 ||kitabisa99.baby^
@@ -376699,6 +376706,7 @@
 ||cindosdy.bond^
 ||cindotogel.bond^
 ||cindototo.bond^
+||cinejoy.bond^
 ||cinta55.bond^
 ||cinta55b.bond^
 ||cinta55c.bond^
@@ -440312,6 +440320,7 @@
 ||casinocity.by^
 ||casinozeus.by^
 ||cekc.by^
+||cineby.by^
 ||citylook.by^
 ||elmedamlek.blogspot.com.by^
 ||freebet.com.by^
@@ -593310,6 +593319,7 @@
 ||bosplay77.cab^
 ||btv.cab^
 ||cakhiatv.cab^
+||cineby.cab^
 ||datukplay77.cab^
 ||dood.cab^
 ||doodstream.cab^
@@ -650188,6 +650198,7 @@
 ||26e06.fqpupqdxo.cc^
 ||44596554.fqpupqdxo.cc^
 ||fractal.cc^
+||framextv.cc^
 ||bouken.francopiccoadventures.cc^
 ||frankreyesbarbecue.cc^
 ||uye.frasesdecumpleanos10.cc^
@@ -656076,6 +656087,7 @@
 ||web.goutouav33.cc^
 ||govivoslot.cc^
 ||govkh.cc^
+||cinezinn.govoet.cc^
 ||govvip.cc^
 ||gowin123pal.cc^
 ||gowinbd.cc^
@@ -659317,6 +659329,7 @@
 ||hoktoto.cc^
 ||hoky77.cc^
 ||hokybos.cc^
+||holaflix.cc^
 ||holang.cc^
 ||holang88.cc^
 ||holdtg88.cc^
@@ -1038662,6 +1038675,7 @@
 ||indofatikah.cfd^
 ||indofifi.cfd^
 ||indofilm.cfd^
+||indofilmlk21.cfd^
 ||indofiona.cfd^
 ||indofioralyn.cfd^
 ||indofitri.cfd^
@@ -1041917,6 +1041931,7 @@
 ||kearab777.cfd^
 ||kebayatoto.cfd^
 ||kebiasaanenak.cfd^
+||kebioskop21.cfd^
 ||kebo888k.cfd^
 ||kebokepanku.cfd^
 ||kebunhijau.cfd^
@@ -1073619,6 +1073634,7 @@
 ||tudorlegends.ch^
 ||tudorsessions.ch^
 ||tv-liebe.ch^
+||tvhub.ch^
 ||twens.ch^
 ||tylekeo.ch^
 ||live.tzampata.ch^
@@ -1077352,6 +1077368,7 @@
 ||chernihiv.city^
 ||chira.city^
 ||chubby.city^
+||cineby.city^
 ||cipit88.city^
 ||circularinnovation.city^
 ||citra77.city^
@@ -1541740,6 +1541757,7 @@
 ||antrian88.com^
 ||antrianomset4d.com^
 ||antriansedap.com^
+||antributiksetiabudi.com^
 ||antrigrahadipta.com^
 ||antrimcarpets.com^
 ||antrimhousebooks.com^
@@ -1672044,6 +1672062,7 @@
 ||belmar-fitness.com^
 ||belmareristorante.com^
 ||belmatch.com^
+||belmbutiklogammulia.com^
 ||belmkt.com^
 ||belmondocompanions.com^
 ||belmont-bay.com^
@@ -1855884,16 +1855903,3 @@
 ||okekiuu.blogspot.com^
 ||okeoke77.blogspot.com^
 ||okep69.blogspot.com^
-||okepbro20199.blogspot.com^
-||okeplay77.blogspot.com^
-||okeplay777gacor.blogspot.com^
-||okeplay777gacor1245.blogspot.com^
-||okeplay777gacortealur.blogspot.com^
-||okeplay777rtpgacoruye.blogspot.com^
-||okeplay777slot.blogspot.com^
-||okeplay777slotserverkamboja.blogspot.com^
-||okepoker.blogspot.com^
-||okepoker88.blogspot.com^
-||okeptop.blogspot.com^
-||okeqiu.blogspot.com^
-||okerat.blogspot.com^

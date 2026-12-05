@@ -1,7 +1,20 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120502
+! Serial: 26120505
 ! Part: 02/06
+||okepbro20199.blogspot.com^
+||okeplay77.blogspot.com^
+||okeplay777gacor.blogspot.com^
+||okeplay777gacor1245.blogspot.com^
+||okeplay777gacortealur.blogspot.com^
+||okeplay777rtpgacoruye.blogspot.com^
+||okeplay777slot.blogspot.com^
+||okeplay777slotserverkamboja.blogspot.com^
+||okepoker.blogspot.com^
+||okepoker88.blogspot.com^
+||okeptop.blogspot.com^
+||okeqiu.blogspot.com^
+||okerat.blogspot.com^
 ||okesahabatpk.blogspot.com^
 ||okeslahyaa50.blogspot.com^
 ||okeslot.blogspot.com^
@@ -136414,6 +136427,7 @@
 ||butikdadahunyai.com^
 ||butikemas.com^
 ||butikemasantam.com^
+||butikemasantamlogammulia.com^
 ||butikemasantammulia.com^
 ||butikemasbandaaceh.com^
 ||butikemasbandung.com^
@@ -136474,8 +136488,10 @@
 ||butiklm.com^
 ||butiklogammulia.com^
 ||butiklogammuliaantam.com^
+||butiklogammuliastore.com^
 ||butikmadrid718.com^
 ||butikmasajterapisti.com^
+||butikmaslmtbk.com^
 ||butikqq.com^
 ||butiksex.com^
 ||butikteknoloji.com^
@@ -476200,6 +476216,7 @@
 ||emaslapak777.com^
 ||emaslexgcr.com^
 ||emasliga.com^
+||emaslogammuliatbk.com^
 ||emaslokal.com^
 ||emasmadrid.com^
 ||emasmaju.com^
@@ -559352,6 +559369,7 @@
 ||flixhqs.com^
 ||flixinterdental.com^
 ||flixjav.com^
+||flixkiss.com^
 ||flixku.com^
 ||flixlime.com^
 ||flixone.com^
@@ -869323,6 +869341,7 @@
 ||hydracore.com^
 ||hydraems.com^
 ||tautan.hydrafacialjacksonville-florida.com^
+||hydrahd.com^
 ||hydrahdr.com^
 ||hydraleto.com^
 ||hydramendoza.com^
@@ -1114537,6 +1114556,7 @@
 ||komikbeat2.com^
 ||komikbeat4d.com^
 ||komikbeat6d.com^
+||komikbl.com^
 ||komikbokep.com^
 ||komikcast.com^
 ||komikcast01.com^
@@ -1218388,6 +1218408,7 @@
 ||new.logadvisor.com^
 ||logam-88.com^
 ||logam-emashitam.com^
+||logam-mulia-antam.com^
 ||logam-toto.com^
 ||logam-win.com^
 ||logam123.com^
@@ -1218554,6 +1218575,7 @@
 ||logammuliaantam.com^
 ||logammuliabutikantam.com^
 ||logammuliaemasantam.com^
+||logammuliagrahadipta.com^
 ||logammuliaids.com^
 ||logammuliaids388.com^
 ||logammuliaindonesia.com^
@@ -1503140,6 +1503162,7 @@
 ||ojoltotoslot.com^
 ||ojoltq.com^
 ||ojoltujuhtujuh.com^
+||video.ojolviral.com^
 ||ojonawala.com^
 ||ojonyerahyo.com^
 ||api.ojoo.com^
@@ -1850043,21 +1850066,3 @@
 ||angkasa11490a.rtpkingsultan.com^
 ||angkasa11491a.rtpkingsultan.com^
 ||angkasa11492a.rtpkingsultan.com^
-||angkasa11493a.rtpkingsultan.com^
-||angkasa11494a.rtpkingsultan.com^
-||angkasa11495a.rtpkingsultan.com^
-||angkasa11496a.rtpkingsultan.com^
-||angkasa11497a.rtpkingsultan.com^
-||angkasa11498a.rtpkingsultan.com^
-||angkasa11499a.rtpkingsultan.com^
-||angkasa1149a.rtpkingsultan.com^
-||angkasa114a.rtpkingsultan.com^
-||angkasa1150.rtpkingsultan.com^
-||angkasa11500a.rtpkingsultan.com^
-||angkasa11501a.rtpkingsultan.com^
-||angkasa11502a.rtpkingsultan.com^
-||angkasa11503a.rtpkingsultan.com^
-||angkasa11504a.rtpkingsultan.com^
-||angkasa11505a.rtpkingsultan.com^
-||angkasa11506a.rtpkingsultan.com^
-||angkasa11507a.rtpkingsultan.com^
