@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120505
+! Serial: 26120600
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||0gomovies.ac^
@@ -316224,6 +316224,7 @@
 ||snatches.biz^
 ||sndag.biz^
 ||xn--c5w45a.sndag141.biz^
+||xn--fjqz24b.sndag141.biz^
 ||sndigitech.biz^
 ||sneperguci.biz^
 ||snicasino.biz^
@@ -397253,6 +397254,7 @@
 ||wam.avnvy.buzz^
 ||wxl.avnvy.buzz^
 ||wzjv4j.avnvy.buzz^
+||wzx.avnvy.buzz^
 ||x65is3.avnvy.buzz^
 ||xsj.avnvy.buzz^
 ||zaz.avnvy.buzz^
@@ -402765,6 +402767,7 @@
 ||n5vkzpa.djmmav.buzz^
 ||n8k.djmmav.buzz^
 ||nggv.djmmav.buzz^
+||ppj.djmmav.buzz^
 ||q1a.djmmav.buzz^
 ||q8s.djmmav.buzz^
 ||qa52.djmmav.buzz^
@@ -616835,6 +616838,7 @@
 ||7mvip.cc^
 ||7nagatoto.cc^
 ||7nqii7u.cc^
+||18je0k4qg3.7nykj4ts32.cc^
 ||hh88ddxx4.7o6xuy9.cc^
 ||vh7b.7o6xuy9.cc^
 ||99qq.7pfps.cc^
@@ -643617,7 +643621,9 @@
 ||6802f.fewsfkxd.cc^
 ||jdqaz1.fexklmcv.cc^
 ||fexqavi.cc^
+||actual.fexqavi.cc^
 ||address.fexqavi.cc^
+||affair.fexqavi.cc^
 ||belong.fexqavi.cc^
 ||benefit.fexqavi.cc^
 ||brain.fexqavi.cc^
@@ -656434,6 +656440,7 @@
 ||web.guazi946694.cc^
 ||web.guazi9538739.cc^
 ||web.guazi96352.cc^
+||web.guazi98656147826.cc^
 ||web.guazi9872671.cc^
 ||web.guazi991355.cc^
 ||web.guazi99144541187.cc^
@@ -721509,6 +721516,7 @@
 ||jlm21.cc^
 ||jlm29.cc^
 ||jlm3.cc^
+||jlm30.cc^
 ||jlm4.cc^
 ||jlm5.cc^
 ||jlm7.cc^
@@ -735201,6 +735209,7 @@
 ||answer.mcnaeiqj.cc^
 ||arrival.mcnaeiqj.cc^
 ||bar.mcnaeiqj.cc^
+||battle.mcnaeiqj.cc^
 ||boot.mcnaeiqj.cc^
 ||mcnplay.cc^
 ||astaga-bercanda.mcnsp.cc^
@@ -764446,6 +764455,7 @@
 ||kwkdb.tazmori.cc^
 ||paxuv.tazmori.cc^
 ||uogs.tazmori.cc^
+||wpb.tazmori.cc^
 ||tb77-gcr.cc^
 ||am.tbbuosgk.cc^
 ||d4gtmyjuwmoiu.tberfwewc.cc^
@@ -860076,6 +860086,7 @@
 ||pajak.veugo.cc^
 ||9970.vexir.cc^
 ||car.vexoria.cc^
+||vexorlamtunqirpa.cc^
 ||vez777.cc^
 ||vf01.cc^
 ||vf238.cc^
@@ -862692,6 +862703,7 @@
 ||wnitoto.cc^
 ||1z1z.wnodigsuv1zd.cc^
 ||galrn.wnrcwzsn.cc^
+||iatb8.wnrcwzsn.cc^
 ||wns695.cc^
 ||h5.wnsyl11.cc^
 ||f973.wnwqawfu.cc^
@@ -863324,6 +863336,8 @@
 ||wwk4j11.cc^
 ||abroad.wwkkirvns.cc^
 ||album.wwkkirvns.cc^
+||anxiety.wwkkirvns.cc^
+||d2l6fc4s7txsb.wwkkirvns.cc^
 ||815.wwlklcz.cc^
 ||f612.wwqcvaryd.cc^
 ||www-456win.cc^
@@ -867605,6 +867619,7 @@
 ||between.yfewttb.cc^
 ||boot.yfewttb.cc^
 ||bright.yfewttb.cc^
+||adviser.yfgzzowz.cc^
 ||beat.yfivxnpo.cc^
 ||border.yfivxnpo.cc^
 ||bother.yfivxnpo.cc^
@@ -886169,6 +886184,7 @@
 ||04belo4d.cfd^
 ||04bui365.cfd^
 ||04ongwin.cfd^
+||3w3ya.056vip.cfd^
 ||bqajj.056vip.cfd^
 ||j3wzh.056vip.cfd^
 ||jvd46.056vip.cfd^
@@ -1040551,6 +1040567,7 @@
 ||1.jiysppo.cfd^
 ||13avxx17.jiysppo.cfd^
 ||28.jiysppo.cfd^
+||3m.jiysppo.cfd^
 ||3p.jiysppo.cfd^
 ||4738vpgdy.jiysppo.cfd^
 ||5.jiysppo.cfd^
@@ -1047824,6 +1047841,7 @@
 ||xq71l.mnnrj80.cfd^
 ||z6fdk.mnnrj80.cfd^
 ||mnnrj83.cfd^
+||vxmpu.mnnrj83.cfd^
 ||mns77.cfd^
 ||mntp89ku.cfd^
 ||mntr69.cfd^
@@ -1054461,6 +1054479,7 @@
 ||pbfgw.qians.cfd^
 ||pjs65.qians.cfd^
 ||qxp29.qians.cfd^
+||wuu7q.qians.cfd^
 ||x3zuw.qians.cfd^
 ||yq6n4.qians.cfd^
 ||qingaini.cfd^
@@ -1069831,7 +1069850,9 @@
 ||xf4jp.yuuhc120.cfd^
 ||zj1a4.yuuhc120.cfd^
 ||c3795.yuuhc129.cfd^
+||fmt6z.yuuhc129.cfd^
 ||o98nz.yuuhc129.cfd^
+||vpcba.yuuhc129.cfd^
 ||xu9uy.yuuhc129.cfd^
 ||cajsu.yuuhc80.cfd^
 ||38ta6.yuuhc90.cfd^
@@ -1070595,6 +1070616,7 @@
 ||zoros.cfd^
 ||zorua.cfd^
 ||zovirax.cfd^
+||oweuwq5m5-zptv.zpgood.cfd^
 ||p8oaiyl-zptv.zpgood.cfd^
 ||b7jrl1h.zpzpzp.cfd^
 ||fqyp0s.zpzpzp.cfd^
@@ -1377753,6 +1377775,7 @@
 ||34gaott.com^
 ||34gesit77.com^
 ||34ggmilf.com^
+||34gmhw.com^
 ||34goldensensa.com^
 ||34gopay777.com^
 ||34gsc11.com^
@@ -1405138,6 +1405161,7 @@
 ||85centphonesex.com^
 ||85coinmaster.com^
 ||85dewawin365.com^
+||85dhxn.com^
 ||85ego777.com^
 ||85erabet88.com^
 ||85favorisen.com^
@@ -1411922,6 +1411946,7 @@
 ||pornhub.91pornjav.com^
 ||wap.91pornjav.com^
 ||xxx.91pornjav.com^
+||o4bjq.91pornmax.com^
 ||riqim.91pornmax.com^
 ||91pornmilf.com^
 ||2oy.91pornnew.com^
@@ -1413354,6 +1413379,7 @@
 ||992kp21.992kp673.com^
 ||fp6.992kp673.com^
 ||fp9.992kp704.com^
+||fp2.992kp708.com^
 ||992wm.com^
 ||992xxoo.com^
 ||993311.com^
@@ -1414882,6 +1414908,7 @@
 ||99jj21.com^
 ||99jj22.com^
 ||99jj25.com^
+||99jj26.com^
 ||99jj28.com^
 ||99jj30.com^
 ||99jj31.com^
@@ -1594663,6 +1594690,7 @@
 ||avp-es.com^
 ||ab.avp002.com^
 ||ab.avp007.com^
+||ab.avp011.com^
 ||avpapago.com^
 ||avparadox.com^
 ||avpeep.com^
@@ -1855880,26 +1855908,3 @@
 ||oke168slot.blogspot.com^
 ||oke303.blogspot.com^
 ||oke365online.blogspot.com^
-||oke4dagacor.blogspot.com^
-||okebekarya.blogspot.com^
-||okeberita88.blogspot.com^
-||okebet3.blogspot.com^
-||okebetonline2.blogspot.com^
-||okebett.blogspot.com^
-||okecash99.blogspot.com^
-||okecroot.blogspot.com^
-||okecrot.blogspot.com^
-||okedomino.blogspot.com^
-||okefilezz.blogspot.com^
-||okegirls-china.blogspot.com^
-||okehpoker.blogspot.com^
-||okekaka48.blogspot.com^
-||okekiu-99.blogspot.com^
-||okekiu88.blogspot.com^
-||okekiu99.blogspot.com^
-||okekiukiu99.blogspot.com^
-||okekiuq.blogspot.com^
-||okekiuqq.blogspot.com^
-||okekiuu.blogspot.com^
-||okeoke77.blogspot.com^
-||okep69.blogspot.com^

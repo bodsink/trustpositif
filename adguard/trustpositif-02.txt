@@ -1,7 +1,30 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120505
+! Serial: 26120600
 ! Part: 02/06
+||oke4dagacor.blogspot.com^
+||okebekarya.blogspot.com^
+||okeberita88.blogspot.com^
+||okebet3.blogspot.com^
+||okebetonline2.blogspot.com^
+||okebett.blogspot.com^
+||okecash99.blogspot.com^
+||okecroot.blogspot.com^
+||okecrot.blogspot.com^
+||okedomino.blogspot.com^
+||okefilezz.blogspot.com^
+||okegirls-china.blogspot.com^
+||okehpoker.blogspot.com^
+||okekaka48.blogspot.com^
+||okekiu-99.blogspot.com^
+||okekiu88.blogspot.com^
+||okekiu99.blogspot.com^
+||okekiukiu99.blogspot.com^
+||okekiuq.blogspot.com^
+||okekiuqq.blogspot.com^
+||okekiuu.blogspot.com^
+||okeoke77.blogspot.com^
+||okep69.blogspot.com^
 ||okepbro20199.blogspot.com^
 ||okeplay77.blogspot.com^
 ||okeplay777gacor.blogspot.com^
@@ -1002481,6 +1002504,7 @@
 ||jkk035.com^
 ||jkk044.com^
 ||jkk051.com^
+||jkk054.com^
 ||jkk056.com^
 ||jkk057.com^
 ||jkk063.com^
@@ -1130117,6 +1130141,7 @@
 ||kucasinohub.com^
 ||aa512.kuccmmdd.com^
 ||aaa13.kuccmmdd.com^
+||bbaa15.kuccmmdd.com^
 ||bbkk322.kuccmmdd.com^
 ||mb22.kuccmmdd.com^
 ||kuceriakan.com^
@@ -1850047,22 +1850072,3 @@
 ||angkasa11475a.rtpkingsultan.com^
 ||angkasa11476a.rtpkingsultan.com^
 ||angkasa11477a.rtpkingsultan.com^
-||angkasa11478a.rtpkingsultan.com^
-||angkasa11479a.rtpkingsultan.com^
-||angkasa1147a.rtpkingsultan.com^
-||angkasa1148.rtpkingsultan.com^
-||angkasa11480a.rtpkingsultan.com^
-||angkasa11481a.rtpkingsultan.com^
-||angkasa11482a.rtpkingsultan.com^
-||angkasa11483a.rtpkingsultan.com^
-||angkasa11484a.rtpkingsultan.com^
-||angkasa11485a.rtpkingsultan.com^
-||angkasa11486a.rtpkingsultan.com^
-||angkasa11487a.rtpkingsultan.com^
-||angkasa11488a.rtpkingsultan.com^
-||angkasa11489a.rtpkingsultan.com^
-||angkasa1148a.rtpkingsultan.com^
-||angkasa1149.rtpkingsultan.com^
-||angkasa11490a.rtpkingsultan.com^
-||angkasa11491a.rtpkingsultan.com^
-||angkasa11492a.rtpkingsultan.com^
