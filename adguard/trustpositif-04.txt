@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120803
+! Serial: 26120804
 ! Part: 04/06
 ||javmax.fun^
 ||javoppai.fun^
@@ -139861,6 +139861,7 @@
 ||immtoyota.co.id^
 ||winwin4d.immtoyota.co.id^
 ||in138.co.id^
+||inacash.co.id^
 ||inalum.co.id^
 ||inapex.co.id^
 ||inaport1.co.id^
@@ -1763720,4 +1763721,3 @@
 ||moba4d22.net^
 ||moba4d23.net^
 ||moba4d24.net^
-||moba4d25.net^
