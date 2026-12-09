@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120902
+! Serial: 26120904
 ! Part: 02/06
 ||memekabglegit.blogspot.com^
 ||memekabgmanis.blogspot.com^
@@ -96293,6 +96293,7 @@
 ||bokepcrotin.com^
 ||bokepcrt.com^
 ||bokepcrut.com^
+||bokepcuan.com^
 ||bokepcun.com^
 ||bokepcuy.com^
 ||bokepcyber.com^

@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120902
+! Serial: 26120904
 ! Part: 04/06
 ||erek-erek-bunga-mawar-4d.cintaairasia.fun^
 ||erek-erek-cepot.cintaairasia.fun^
@@ -149554,6 +149554,14 @@
 ||immtoyota.co.id^
 ||winwin4d.immtoyota.co.id^
 ||in138.co.id^
+||backoffice.inacash.co.id^
+||core.inacash.co.id^
+||core-cashout.inacash.co.id^
+||doc-api.inacash.co.id^
+||doc-snap.inacash.co.id^
+||staging-backoffice.inacash.co.id^
+||staging-core.inacash.co.id^
+||staging-core-cashout.inacash.co.id^
 ||inalum.co.id^
 ||inapex.co.id^
 ||inaport1.co.id^
@@ -1764021,16 +1764029,3 @@
 ||maniajp.net^
 ||maniak123.net^
 ||maniak138.net^
-||maniak4d.net^
-||maniak88.net^
-||maniakbet69.net^
-||maniakdomino.net^
-||maniakgoal.net^
-||maniakjp.net^
-||maniakplay.net^
-||maniakqq.net^
-||maniakqq1.net^
-||maniakqq2.net^
-||maniaksex21.net^
-||maniaktoto8.net^
-||maniakudel.net^
