@@ -1,7 +1,10 @@
 ! Title: Trust Positif Kominfo part 03 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120904
+! Serial: 26121000
 ! Part: 03/06
+||izin.rtp-jin33sir.com^
+||makmur.rtp-jin33sir.com^
+||rtp1.rtp-jin33sir.com^
 ||rtp-jipan288.com^
 ||rtp-jipan288a.com^
 ||rtp-jipan288c.com^
@@ -1709291,5 +1709294,3 @@
 ||erek-erek-bakar-ikan.cintaairasia.fun^
 ||erek-erek-batu-3d.cintaairasia.fun^
 ||erek-erek-bh-4d.cintaairasia.fun^
-||erek-erek-buah-jambu.cintaairasia.fun^
-||erek-erek-buku-2d.cintaairasia.fun^

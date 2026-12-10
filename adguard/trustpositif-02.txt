@@ -1,7 +1,8 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120904
+! Serial: 26121000
 ! Part: 02/06
+||memekabgindonesia.blogspot.com^
 ||memekabglegit.blogspot.com^
 ||memekabgmanis.blogspot.com^
 ||memekadek.blogspot.com^
@@ -528639,6 +528640,7 @@
 ||fake-celebrity-pic.com^
 ||fake-celebs-nude.com^
 ||fake-doll.com^
+||fake-games.com^
 ||fake-hospital.com^
 ||fake-leather.com^
 ||fake-link.com^
@@ -1593841,6 +1593843,7 @@
 ||pbbkeren.com^
 ||pbbkita.com^
 ||pbblackscatter.com^
+||pbblaze.com^
 ||pbbrgg88969458277rg.com^
 ||pbbro.com^
 ||pbbsejati.com^
@@ -1845597,6 +1845600,3 @@
 ||rtp-jet4d.com^
 ||rtp-jgk99.com^
 ||rtp-jin33.com^
-||izin.rtp-jin33sir.com^
-||makmur.rtp-jin33sir.com^
-||rtp1.rtp-jin33sir.com^

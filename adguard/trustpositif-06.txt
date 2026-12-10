@@ -1,7 +1,15 @@
 ! Title: Trust Positif Kominfo part 06 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120904
+! Serial: 26121000
 ! Part: 06/06
+||javphe.tv^
+||javphim.tv^
+||javplay.tv^
+||javporn.tv^
+||javpreteen.tv^
+||javpro.tv^
+||javpub.tv^
+||javqd.tv^
 ||javseen.tv^
 ||javseenz.tv^
 ||pics.javseenz.tv^

@@ -1,7 +1,13 @@
 ! Title: Trust Positif Kominfo part 05 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120904
+! Serial: 26121000
 ! Part: 05/06
+||maniactoto.net^
+||maniacuan.net^
+||maniacvegas6d.net^
+||maniajp.net^
+||maniak123.net^
+||maniak138.net^
 ||maniak4d.net^
 ||maniak88.net^
 ||maniakbet69.net^
@@ -2085610,11 +2085616,3 @@
 ||javnhe.tv^
 ||javon.tv^
 ||javonline.tv^
-||javphe.tv^
-||javphim.tv^
-||javplay.tv^
-||javporn.tv^
-||javpreteen.tv^
-||javpro.tv^
-||javpub.tv^
-||javqd.tv^

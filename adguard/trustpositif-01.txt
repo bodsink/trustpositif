@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26120904
+! Serial: 26121000
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||91.250.248.56^
@@ -47565,6 +47565,8 @@
 ||payserv.app^
 ||payslot88l.app^
 ||payung57.app^
+||pbmobile.app^
+||play.pbneo.app^
 ||pd11.app^
 ||pd5555.app^
 ||pd7777.app^
@@ -1856820,4 +1856822,3 @@
 ||memek77.blogspot.com^
 ||memekabg-sempit.blogspot.com^
 ||memekabg1.blogspot.com^
-||memekabgindonesia.blogspot.com^
