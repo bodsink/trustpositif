@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121401
+! Serial: 26121403
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||91.250.248.56^
@@ -5650,6 +5650,7 @@
 ||887799.app^
 ||8887c777.app^
 ||8888star.app^
+||vip.8889999.app^
 ||888baji.app^
 ||888bcom.app^
 ||888bvn.app^
@@ -5663,6 +5664,7 @@
 ||888naga.app^
 ||888php.app^
 ||888pub.app^
+||888rgames.app^
 ||888slot-original.app^
 ||888slotapk.app^
 ||888sports.app^
@@ -7000,7 +7002,11 @@
 ||bca-co.app^
 ||bca-id.app^
 ||bca-idn.app^
+||bca123.app^
+||bca777.app^
 ||bcaplay.app^
+||bcaslot.app^
+||bcawin.app^
 ||bcb888.app^
 ||bce444.app^
 ||bcg333.app^
@@ -7464,8 +7470,15 @@
 ||blu89.app^
 ||bluechain.app^
 ||blueskyes.app^
+||bmw188.app^
+||bmw22.app^
+||bmw4d.app^
+||bmw55.app^
 ||bmw5533.app^
+||bmw77.app^
 ||micro.bmw777emas.app^
+||bmw88.app^
+||bmw888.app^
 ||bmwbet.app^
 ||bmy88.app^
 ||bn55.app^
@@ -16974,6 +16987,9 @@
 ||bbtoto.netlify.app^
 ||bbtoto-bb-toto-antiochfc.netlify.app^
 ||bbws-brantas-situs-game-slot.netlify.app^
+||bca123-apk.netlify.app^
+||bca168-homelander.netlify.app^
+||bca365-obsidia.netlify.app^
 ||bccseminars.netlify.app^
 ||bcdnipro.netlify.app^
 ||bcglocations-rm777.netlify.app^
@@ -17854,6 +17870,9 @@
 ||bmp-s777-sagarh.netlify.app^
 ||bmssvestibular-panen77.netlify.app^
 ||bmw-bet.netlify.app^
+||bmw138-men.netlify.app^
+||bmw138main.netlify.app^
+||bmw188-men.netlify.app^
 ||bmw77-compressionv8.netlify.app^
 ||bmw777-gas.netlify.app^
 ||bmw777-tablecollective.netlify.app^
@@ -87217,6 +87236,7 @@
 ||amp-arjowilangun-desa-id.web.app^
 ||amp-armarioescobero.web.app^
 ||amp-armasmedievales.web.app^
+||amp-asdmidland.web.app^
 ||amp-asia918seokudanil.web.app^
 ||amp-asia99.web.app^
 ||amp-asia99ku.web.app^
@@ -103889,6 +103909,7 @@
 ||basic4d.art^
 ||basik4d.art^
 ||baskara89b.art^
+||akses.basket168slot1.art^
 ||basorebus.art^
 ||basswin.art^
 ||batakpoker.art^
@@ -140125,6 +140146,7 @@
 ||bca-id.asia^
 ||bca-qq.asia^
 ||bca368.asia^
+||bca777.asia^
 ||bcabank.asia^
 ||bcadomino.asia^
 ||bcapoker.asia^
@@ -140898,6 +140920,9 @@
 ||bmplus.asia^
 ||bmqkgo.asia^
 ||bmtico.asia^
+||bmw4d.asia^
+||bmw77.asia^
+||bmw777.asia^
 ||bmwbet.asia^
 ||bmwclub.asia^
 ||bmwo.asia^
@@ -173556,6 +173581,7 @@
 ||7xbet.autos^
 ||80proof.autos^
 ||84win.autos^
+||888999.autos^
 ||888b.autos^
 ||888satria.autos^
 ||888slot.autos^
@@ -195330,6 +195356,10 @@
 ||bloomyday.bar^
 ||bluewin77.bar^
 ||bmk88.bar^
+||bmw55.bar^
+||bmw77.bar^
+||bmw777.bar^
+||bmw88.bar^
 ||bmwpoker.bar^
 ||bmxpoker.bar^
 ||bn77a.bar^
@@ -229995,6 +230025,7 @@
 ||bc99.bet^
 ||bcabank.bet^
 ||bcash.bet^
+||bcawin.bet^
 ||bcbrl.bet^
 ||bcci.bet^
 ||bccoin.bet^
@@ -231264,11 +231295,15 @@
 ||bmk99.bet^
 ||bmm.bet^
 ||bmplay.bet^
+||bmw22.bet^
 ||bmw3.bet^
+||bmw33.bet^
+||bmw4d.bet^
 ||bmw4dplay.bet^
 ||bmw55.bet^
 ||bmw77.bet^
 ||bmw777.bet^
+||bmw88.bet^
 ||bmwbet88.bet^
 ||bmwclub4.bet^
 ||bmwmk7.bet^
@@ -272303,6 +272338,9 @@
 ||bmpa.biz^
 ||bmplus.biz^
 ||bms88.biz^
+||bmw188.biz^
+||bmw288.biz^
+||bmw33.biz^
 ||bmw55.biz^
 ||bmw555.biz^
 ||bmw777.biz^
@@ -272311,6 +272349,7 @@
 ||link3.bmw777.biz^
 ||link4.bmw777.biz^
 ||store.bmw777jaya.biz^
+||bmw888.biz^
 ||bmwcuan.biz^
 ||bmwpoker.biz^
 ||bmx4d.biz^
@@ -287345,6 +287384,7 @@
 ||juara228m.biz^
 ||juara228ok.biz^
 ||juara288.biz^
+||amp.juara288.biz^
 ||juara303.biz^
 ||juara33.biz^
 ||juara43.biz^
@@ -403760,6 +403800,7 @@
 ||bm8.buzz^
 ||bmw-pencetwin.buzz^
 ||bmw4d.buzz^
+||bmw777.buzz^
 ||bmw777like.buzz^
 ||bmw777me.buzz^
 ||bmwslot88.buzz^
@@ -599230,6 +599271,7 @@
 ||338slot.cam^
 ||339bed.cam^
 ||33l.cam^
+||358win.cam^
 ||35m9.cam^
 ||35tt.cam^
 ||365jili.cam^
@@ -609981,6 +610023,7 @@
 ||hewankita.casa^
 ||hi88.casa^
 ||hijautoto.casa^
+||bca4d.hiumacan-sgp.casa^
 ||hk6d.casa^
 ||hkb288.casa^
 ||hobiqq.casa^
@@ -612858,6 +612901,7 @@
 ||24vip.casino^
 ||285.casino^
 ||285bet.casino^
+||28bets.casino^
 ||299-beat.casino^
 ||299win.casino^
 ||3.casino^
@@ -623743,6 +623787,7 @@
 ||99mt.cc^
 ||99nowjili.cc^
 ||99ok.cc^
+||99okcom.cc^
 ||99oke.cc^
 ||99okvip.cc^
 ||99onlineslot.cc^
@@ -630603,6 +630648,7 @@
 ||website.bms-lcesmartr.cc^
 ||bmw0.cc^
 ||bmw555.cc^
+||bmw777.cc^
 ||bmwpoker.cc^
 ||bmwpoker77.cc^
 ||bmwqq.cc^
@@ -899485,6 +899531,7 @@
 ||34mgo55.cfd^
 ||34pagoda.cfd^
 ||34pagodawin.cfd^
+||358win.cfd^
 ||35belo4d.cfd^
 ||35joker.cfd^
 ||35mgo55.cfd^
@@ -906936,9 +906983,11 @@
 ||bmvirgo88.cfd^
 ||bmw108.cfd^
 ||bmw108pasti.cfd^
+||bmw777.cfd^
 ||main1.bmw777.cfd^
 ||main2.bmw777.cfd^
 ||main3.bmw777.cfd^
+||main5.bmw777.cfd^
 ||bmwtogelk.cfd^
 ||m.bmwwlb.cfd^
 ||bmx4d.cfd^
@@ -1099809,6 +1099858,7 @@
 ||asmarabet.click^
 ||asmarabetvip.click^
 ||asmarabetvvip.click^
+||asmarat77.click^
 ||asmr1.click^
 ||asmr10.click^
 ||asmr2.click^
@@ -1104179,8 +1104229,10 @@
 ||bmw108max.click^
 ||bmw108squad.click^
 ||bmw108well.click^
+||bmw33.click^
 ||bmw4djp.click^
 ||bmw4dx.click^
+||bmw77.click^
 ||bmw777ayo.click^
 ||bmw777bray.click^
 ||bmw777go.click^
@@ -1104190,6 +1104242,7 @@
 ||win.bmw777maju.click^
 ||bmw777masuk.click^
 ||bmw777sini.click^
+||bmw88.click^
 ||bmwshow.click^
 ||bmwslot.click^
 ||bmx4dgacor.click^
@@ -1196685,6 +1196738,7 @@
 ||4dprizeterang.club^
 ||4dprizewlatoto.club^
 ||4dpvip.club^
+||4dresults.club^
 ||4dryu4d.club^
 ||4dsetan.club^
 ||4dsingapura.club^
@@ -1196820,6 +1196874,7 @@
 ||5699009.club^
 ||56phfun.club^
 ||56vipph.club^
+||56win.club^
 ||575bet.club^
 ||577771.club^
 ||5777app.club^
@@ -1197950,6 +1198005,7 @@
 ||99mm.club^
 ||99mykad.club^
 ||99nikmat.club^
+||99okcom.club^
 ||99okk.club^
 ||99online.club^
 ||99onlinepoker.club^
@@ -1197977,6 +1198033,7 @@
 ||99togelsgp.club^
 ||99transqq.club^
 ||99unibet99.club^
+||99win.club^
 ||99wp.club^
 ||99x99.club^
 ||9agodatoto.club^
@@ -1204374,6 +1204431,7 @@
 ||betrupees4.club^
 ||betrupiah365.club^
 ||ec.bets365.club^
+||bets777.club^
 ||betsaga.club^
 ||betsalvador.club^
 ||betsandi.club^
@@ -1204928,6 +1204986,7 @@
 ||bintangqq.club^
 ||bintangslot77.club^
 ||bintangsumo.club^
+||bintangtogel.club^
 ||bintangtogel88.club^
 ||bintangtoto.club^
 ||bintaro88.club^
@@ -1205211,13 +1205270,19 @@
 ||bmk88.club^
 ||bmw-casino.club^
 ||bmw108max.club^
+||bmw33.club^
+||bmw365.club^
 ||bmw4d.club^
 ||fuji.bmw4d-s.club^
 ||aftur.bmw4dslotmax.club^
 ||apk.bmw4dwap.club^
 ||agen.bmw4dwin4.club^
 ||bmw55-casino.club^
+||bmw777.club^
+||vip1.bmw777.club^
 ||bmw778.club^
+||bmw88.club^
+||bmw888.club^
 ||bmw99.club^
 ||bmwcosc.club^
 ||bmwcuan.club^
@@ -1256403,6 +1256468,7 @@
 ||1121shib.co^
 ||1121slotbet.co^
 ||1121slotgass.co^
+||1122slot.co^
 ||1131gg.co^
 ||1131ggpro.co^
 ||1131sport.co^
@@ -1263709,11 +1263775,16 @@
 ||bmslot.co^
 ||bmw138login.co^
 ||bmw168.co^
+||bmw303.co^
+||bmw365.co^
 ||bmw368.co^
 ||bmw4d.co^
 ||bmw4dslot.co^
+||bmw55.co^
 ||bmw77.co^
 ||bmw777.co^
+||bmw88.co^
+||bmw888.co^
 ||bmw99login.co^
 ||bmwbet.co^
 ||bmwpoker.co^
@@ -1344468,6 +1344539,7 @@
 ||01boobsexcite.com^
 ||01bosliga.com^
 ||01boy303.com^
+||01bwbamp.com^
 ||01casinos.com^
 ||01cog777.com^
 ||01coze.com^
@@ -1370579,6 +1370651,7 @@
 ||w9.112233planet.com^
 ||1122hub.com^
 ||1122omu.com^
+||1122slot.com^
 ||1123.com^
 ||112320.com^
 ||11234.com^
@@ -1373802,6 +1373875,7 @@
 ||12xamateur.com^
 ||12xanal.com^
 ||12xasian.com^
+||12xbet-bet.com^
 ||12xbigboobs.com^
 ||12xbigcocks.com^
 ||12xbigtits.com^
@@ -1386820,6 +1386894,7 @@
 ||21-hardcore-sex.com^
 ||21-i2.com^
 ||21-i3.com^
+||21-i4.com^
 ||21-juegos-de-azar-en-linea.com^
 ||21-online-casinos.com^
 ||21-porn.com^
@@ -1391060,6 +1391135,7 @@
 ||288phoenix.com^
 ||288poker.com^
 ||clover.288qris.com^
+||288rp.com^
 ||members.288sb.com^
 ||288slotgacor.com^
 ||288slothoki.com^
@@ -1395411,6 +1395487,7 @@
 ||303vipace.com^
 ||303vipai.com^
 ||303vipaja.com^
+||303vipasia.com^
 ||303vipbest.com^
 ||303vipbola.com^
 ||303vipclub.com^
@@ -1396804,6 +1396881,7 @@
 ||33sgo777.com^
 ||33sgp777.com^
 ||33slot365.com^
+||33slotbangjago.com^
 ||33slotdadu.com^
 ||33sma777.com^
 ||33smiley.com^
@@ -1397161,6 +1397239,7 @@
 ||358lxeyf.com^
 ||358poker.com^
 ||358slot.com^
+||358win.com^
 ||359932.com^
 ||3599n.com^
 ||359gd.com^
@@ -1400757,6 +1400836,7 @@
 ||3pendekar.com^
 ||3pendekar138.com^
 ||3perak777.com^
+||3perak777amp.com^
 ||3peritt.com^
 ||3peta777.com^
 ||3petir777.com^
@@ -1411030,6 +1411110,7 @@
 ||56unik777.com^
 ||56warisan138.com^
 ||56warna777.com^
+||56win.com^
 ||56win555.com^
 ||56wso138.com^
 ||56xbet-login.com^
@@ -1411417,6 +1411498,7 @@
 ||58warisan138.com^
 ||58warna777.com^
 ||58web.com^
+||58win.com^
 ||58win11224.com^
 ||58win555.com^
 ||58win79.com^
@@ -1418670,6 +1418752,7 @@
 ||77-toto.com^
 ||77-vip.com^
 ||77-wg.com^
+||77-winv.com^
 ||77-winvn.com^
 ||poker.770.com^
 ||770017.com^
@@ -1419975,6 +1420058,7 @@
 ||77rp.com^
 ||77rp-info.com^
 ||77rp-nav.com^
+||77rp1q4.com^
 ||77rp2d.com^
 ||77rp2e.com^
 ||77rp3ec.com^
@@ -1420431,6 +1420515,7 @@
 ||789winn01.com^
 ||789winntop.com^
 ||789winok.com^
+||789winpc.com^
 ||789winpoker.com^
 ||789winred.com^
 ||789wint1.com^
@@ -1424212,6 +1424297,7 @@
 ||838win.com^
 ||838winb.com^
 ||838winn.com^
+||838winofficial.com^
 ||838winresmi.com^
 ||83900.com^
 ||839275.com^
@@ -1425374,6 +1425460,7 @@
 ||888dewagacor.com^
 ||888dewapoker.com^
 ||888dewi.com^
+||888dewiofficial.com^
 ||888dg888.com^
 ||888dkiplay.com^
 ||888east.com^
@@ -1425383,6 +1425470,7 @@
 ||888exxcite.com^
 ||888fgh.com^
 ||888forums.com^
+||888ftb.com^
 ||888fuq.com^
 ||888fw.com^
 ||888fw-a.com^
@@ -1425392,6 +1425480,7 @@
 ||888fw7k.com^
 ||888fw7k2.com^
 ||888fw9t.com^
+||888fwaq.com^
 ||888fwnavi.com^
 ||888game.com^
 ||888games.com^
@@ -1425508,6 +1425597,7 @@
 ||888raja.com^
 ||888reviews.com^
 ||888rh6.com^
+||888rlink.com^
 ||888rnavi.com^
 ||888rnol.com^
 ||888royalcasino.com^
@@ -1426182,6 +1426272,7 @@
 ||888xh.com^
 ||888xh-navi.com^
 ||888xh13p.com^
+||888xh1a7.com^
 ||888xh5g.com^
 ||888xhak.com^
 ||888xhcs.com^
@@ -1428396,6 +1428487,7 @@
 ||89slotxo.com^
 ||89sob99.com^
 ||89spin1.com^
+||89sukses777.com^
 ||89sumo.com^
 ||89superhoki.com^
 ||89t1.com^
@@ -1432004,6 +1432096,7 @@
 ||969aneka.com^
 ||969bobfm.com^
 ||969horses.com^
+||yht.969id148.com^
 ||yht.969idfqe.com^
 ||yht.969idoo1.com^
 ||game01.969kaisar.com^
@@ -1434444,6 +1434537,7 @@
 ||99okbang4d.com^
 ||99okjl.com^
 ||99okkk.com^
+||99okv.com^
 ||99ombaik.com^
 ||99ong.com^
 ||99onlinebandarq.com^
@@ -1434973,6 +1435067,7 @@
 ||zamanpoker.99wats.com^
 ||99webpage.com^
 ||99wede.com^
+||99win.com^
 ||99winbet.com^
 ||99wingg.com^
 ||99winreal.com^
@@ -1435163,6 +1435258,8 @@
 ||9bir77.com^
 ||9bisaqq.com^
 ||9blwclub.com^
+||9bm9v.com^
+||9bmkv.com^
 ||9bola168.com^
 ||9bolaslot88.com^
 ||9bome777.com^
@@ -1436808,18 +1436905,22 @@
 ||a1515.com^
 ||a15ribu.com^
 ||a16-virgin.com^
+||a1644.com^
 ||a16ai.com^
 ||a16apk.com^
 ||a16apks.com^
 ||a16bca.com^
 ||a16best.com^
 ||a16com.com^
+||a16coms.com^
+||a16j.com^
 ||a16nav.com^
 ||a16pg.com^
 ||a16pp.com^
 ||a16rtp.com^
 ||a16top.com^
 ||a16xd.com^
+||a16yy.com^
 ||a17zi8ktc3je8qsmst.com^
 ||a18ans.com^
 ||a18gacor.com^
@@ -1443922,6 +1444023,7 @@
 ||abadi-55-smile.com^
 ||abadi-poker.com^
 ||abadi-slot.com^
+||abadi-top.com^
 ||abadi1.com^
 ||abadi123.com^
 ||abadi123naga.com^
@@ -1451307,6 +1451409,7 @@
 ||acgwin-aa.com^
 ||acgwin-ab.com^
 ||acgwin-ac.com^
+||acgwinag.acgwin-idn.com^
 ||acgwin-v2.com^
 ||acgwin1.com^
 ||acgwin2.com^
@@ -1452394,6 +1452497,7 @@
 ||actividadpulsera.com^
 ||activideo.com^
 ||activiorbullterriers.com^
+||activiscope.com^
 ||activisionvideo.com^
 ||activissuster123.com^
 ||activity-fetishes.com^
@@ -1453071,6 +1453175,7 @@
 ||ad4x.com^
 ||ad4xcams.com^
 ||ad69.com^
+||ad88v3.com^
 ||djugiss2.ad8my20.com^
 ||ad9t.com^
 ||ada-aero.com^
@@ -1478581,6 +1478686,7 @@
 ||agenpkvqq.com^
 ||agenpkvterpercaya.com^
 ||agenplay.com^
+||agenplay-88.com^
 ||agenplay1628.com^
 ||agenplay88.com^
 ||agenplay88daftar.com^
@@ -1492086,6 +1492192,8 @@
 ||akartoto777.com^
 ||akartoto7878.com^
 ||akartoto88.com^
+||akartoto99.com^
+||akartotoab.com^
 ||akartotobet.com^
 ||akartotobig.com^
 ||akartotodp.com^
@@ -1535602,6 +1535710,7 @@
 ||amp-master77.com^
 ||amp-masterjp.com^
 ||amp-masukslot.com^
+||amp-masukslot1.com^
 ||mobile.amp-mawartoto.com^
 ||amp-maxbet88.com^
 ||amp-mds88.com^
@@ -1538610,6 +1538719,7 @@
 ||ampmixonline.com^
 ||ampmixresmi.com^
 ||ampmixslotbaru.com^
+||ampmj138-sparepairdenver.com^
 ||ampmlbb.com^
 ||ampmlbb4d.com^
 ||ampmms.com^
@@ -1544314,6 +1544424,7 @@
 ||analytic-endodontics.com^
 ||analyticalcomparisonessay.com^
 ||analyticpower.com^
+||analyticsforfun.com^
 ||analyticsindiasummit.com^
 ||analyticsinsport.com^
 ||analyticsmadeskeezy.com^
@@ -1552278,6 +1552389,7 @@
 ||angkabet84545.com^
 ||angkabet84679.com^
 ||angkabet84929.com^
+||angkabet85350.com^
 ||angkabet85569.com^
 ||angkabet86257.com^
 ||angkabet87126.com^
@@ -1554525,6 +1554637,7 @@
 ||angsa4.com^
 ||angsa4a.com^
 ||angsa4d.com^
+||amp.angsa4d-blue.com^
 ||login.angsa4d-blue.com^
 ||login1.angsa4d-blue.com^
 ||login2.angsa4d-blue.com^
@@ -1571241,6 +1571354,7 @@
 ||araptr.com^
 ||araraautowreckers.com^
 ||araratalliance.com^
+||araratinternational.com^
 ||araratinternationalsupermarket.com^
 ||arareruby.com^
 ||ara.ararizando.com^
@@ -1572707,6 +1572821,7 @@
 ||arena212.com^
 ||arena212-dikfjdfiudfdhfndjrfhhdrrhf.com^
 ||arena212aea.com^
+||arena212air.com^
 ||arena212gue.com^
 ||arena212hoki.com^
 ||arena212jp.com^
@@ -1581050,6 +1581165,7 @@
 ||arushokimantap.com^
 ||arushokimasuk.com^
 ||arushokimiaw.com^
+||arushokimulty.com^
 ||arushokinam.com^
 ||arushokiofficial.com^
 ||arushokionline.com^
@@ -1595560,6 +1595676,7 @@
 ||askbahiss.com^
 ||askbahisx.com^
 ||askbdnow.com^
+||m.askbettercontact.com^
 ||askbettor.com^
 ||askbettors.com^
 ||askbirds.com^
@@ -1614553,6 +1614670,7 @@
 ||avrupabahisburolari3.com^
 ||avrupabahisburolari4.com^
 ||avrupabet153.com^
+||m.avrupabet415.com^
 ||avrupabetkayit.com^
 ||avrupabetkayit1.com^
 ||avrupabetr.com^
@@ -1621189,6 +1621307,7 @@
 ||azcrazy.com^
 ||azcul.com^
 ||azdekorasyon.com^
+||azdentalc.com^
 ||azdepaus.com^
 ||azdieseldepot.com^
 ||azdump.com^
@@ -1623273,6 +1623392,7 @@
 ||b77ad2jitu.com^
 ||b77admiin8a.com^
 ||b77admin1jitu.com^
+||b77admin4jitu.com^
 ||b77admine3jitu.com^
 ||b77adminnn6.com^
 ||b77alternatif.com^
@@ -1623283,11 +1623403,13 @@
 ||b77dkiqxa5.com^
 ||b77eliteforce.com^
 ||b77hoki.com^
+||b77kaikaixinxin.com^
 ||b77kdqfwrt9.com^
 ||b77maxwin.com^
 ||b77naga.com^
 ||b77naga77.com^
 ||b77oidnqhk7.com^
+||b77okgas.com^
 ||b77powers.com^
 ||b77ssihreb.com^
 ||b77z.com^
@@ -1668474,6 +1668596,7 @@
 ||basket168if.com^
 ||basket168ii.com^
 ||basket168jakarta.com^
+||basket168jj.com^
 ||basket168joss.com^
 ||basket168kk.com^
 ||basket168mantap.com^
@@ -1668488,12 +1668611,14 @@
 ||basket168sby.com^
 ||basket168senayan.com^
 ||basket168sg.com^
+||basket168slot.com^
 ||basket168suwir.com^
 ||basket168sv.com^
 ||basket168tiga.com^
 ||basket168tim.com^
 ||basket168top.com^
 ||basket168tq.com^
+||basket168u.com^
 ||basket168up.com^
 ||basket168us.com^
 ||basket168we.com^
@@ -1671919,6 +1672044,7 @@
 ||batmantotogacorvip.com^
 ||batmantotogacorvip1.com^
 ||batmantotogacorvip2.com^
+||batmantotogelonline.com^
 ||batmantotogokill.com^
 ||batmantotogota.com^
 ||batmantotohoki.com^
@@ -1673745,6 +1673871,7 @@
 ||zeus77-login.bavaropuntacanahotels.com^
 ||zom555.bavaropuntacanahotels.com^
 ||zonafilm-india.bavaropuntacanahotels.com^
+||bavelsummit.com^
 ||bavet198.com^
 ||bavetline.com^
 ||bavetline88.com^
@@ -1680137,13 +1680264,16 @@
 ||bca118.com^
 ||bca168.com^
 ||bca168slot.com^
+||bca178.com^
 ||bca18.com^
 ||bca188.com^
 ||bca23.com^
+||bca288.com^
 ||bca2play.com^
 ||bca2u.com^
 ||bca2win.com^
 ||bca303.com^
+||bca33.com^
 ||bca365.com^
 ||bca368.com^
 ||bca368bets.com^
@@ -1686011,6 +1686141,7 @@
 ||beauculs.com^
 ||beaucycled.com^
 ||beaufordbuddy.com^
+||beaufortbar.com^
 ||beaufortcoffeeroaster.com^
 ||beaufridge.com^
 ||beaulaneforaz.com^
@@ -1707266,6 +1707397,7 @@
 ||betasus450.com^
 ||betasus470.com^
 ||betasus476.com^
+||m.betasus583.com^
 ||betasus612.com^
 ||betasus613.com^
 ||betasus617.com^
@@ -1708836,6 +1708968,7 @@
 ||betgamut.com^
 ||betgar9.com^
 ||betgaradresi.com^
+||m.betgaranti288.com^
 ||betgaranti576.com^
 ||betgaranti67.com^
 ||betgaranti77.com^
@@ -1715669,6 +1715802,7 @@
 ||bets503.com^
 ||bets60giris.com^
 ||bets724.com^
+||bets777.com^
 ||bets78.com^
 ||bets78online.com^
 ||bets9ja.com^
@@ -1733305,6 +1733439,7 @@
 ||bioskop777core.com^
 ||bioskop777gacor.com^
 ||bioskop777gg.com^
+||bioskop777hub.com^
 ||bioskop777ku.com^
 ||bioskop777lah.com^
 ||bioskop777mpo.com^
@@ -1755252,6 +1755387,7 @@
 ||bitsofrock.com^
 ||bitsofsex.com^
 ||bitsofsoftware.com^
+||bitsofthewilliamsblog.com^
 ||bitsofumami.com^
 ||bitsofvideo.com^
 ||bitsoscrap.com^
@@ -1860332,76 +1860468,3 @@
 ||latina-cum-shot-3.blogspot.com^
 ||latina-porn-journey.blogspot.com^
 ||latina-porn-wallpapers.blogspot.com^
-||latinababepics.blogspot.com^
-||latinabootytherapy.blogspot.com^
-||latinacameltoe.blogspot.com^
-||latinacoochie.blogspot.com^
-||latinacum.blogspot.com^
-||latinacutegirls.blogspot.com^
-||latinagirls-sexy.blogspot.com^
-||latinamateur21.blogspot.com^
-||latinapicsblog.blogspot.com^
-||latinapornorg.blogspot.com^
-||latinapornpics.blogspot.com^
-||latinapornvideos.blogspot.com^
-||latinapussy-am.blogspot.com^
-||latinas001.blogspot.com^
-||latinasbellass.blogspot.com^
-||latinasblowjob.blogspot.com^
-||latinascalientesporn.blogspot.com^
-||latinasculonasxxx.blogspot.com^
-||latinasexmovies.blogspot.com^
-||latinasgatinasxxx.blogspot.com^
-||latinashot18.blogspot.com^
-||latinasluts.blogspot.com^
-||latinasputasas.blogspot.com^
-||latinasquemadas.blogspot.com^
-||latinassexypics.blogspot.com^
-||latinassmexxx.blogspot.com^
-||latinasvzlauncensored.blogspot.com^
-||latinasx.blogspot.com^
-||latinasxxxculonastetonas.blogspot.com^
-||latinasxxxsd.blogspot.com^
-||latinateenhardcoreanalpussyfuck.blogspot.com^
-||latinateeninbedforahotchampagne.blogspot.com^
-||latinbigtitsx.blogspot.com^
-||latindesiresxx.blogspot.com^
-||latindvdsreviews.blogspot.com^
-||latinki-z.blogspot.com^
-||latinmennaked.blogspot.com^
-||latinmodels.blogspot.com^
-||latino-casero-ft.blogspot.com^
-||latino-gay-sexbletasbblv.blogspot.com^
-||latino-muscle-hunkrohtpx.blogspot.com^
-||latino-ppv.blogspot.com^
-||latinoppv.blogspot.com^
-||latinosxvideos.blogspot.com^
-||latinpapis.blogspot.com^
-||latinpornstarblog.blogspot.com^
-||latinsexy456-456.blogspot.com^
-||latinsikisvideo.blogspot.com^
-||latintubex.blogspot.com^
-||latintwinks.blogspot.com^
-||latinusmix.blogspot.com^
-||lationosgirlpicxxx.blogspot.com^
-||latmudoji1977.blogspot.com^
-||latnateencutiesandtheirperkytits.blogspot.com^
-||latormentalatinasexy.blogspot.com^
-||latoslalu.blogspot.com^
-||latoslot.blogspot.com^
-||latsexvideo.blogspot.com^
-||latteisland.blogspot.com^
-||lattinas1.blogspot.com^
-||lattitudepositivelecole.blogspot.com^
-||laughingbuddhaslothabanero.blogspot.com^
-||laughinggassexy-stories.blogspot.com^
-||laughterlovesex.blogspot.com^
-||laulametart.blogspot.com^
-||launcuingz.blogspot.com^
-||launiherleig.blogspot.com^
-||laura-graham-pussy.blogspot.com^
-||laura-lion.blogspot.com^
-||laura-poesia.blogspot.com^
-||laura-squareone.blogspot.com^
-||lauraandmidge.blogspot.com^
-||lauraharringnaked.blogspot.com^
