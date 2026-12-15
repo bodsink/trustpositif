@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121403
+! Serial: 26121500
 ! Part: 04/06
 ||demo-slot-pragmatic-lion.restaurant-l-o-a-la-bouche.fr^
 ||demo-slot-pragmatic-maxwin-anti-lag.restaurant-l-o-a-la-bouche.fr^

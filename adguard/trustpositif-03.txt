@@ -1,7 +1,8 @@
 ! Title: Trust Positif Kominfo part 03 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121403
+! Serial: 26121500
 ! Part: 03/06
+||roketbet2025.com^
 ||roketbet227.com^
 ||roketbet291.com^
 ||roketbetadresi.com^

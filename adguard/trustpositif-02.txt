@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121403
+! Serial: 26121500
 ! Part: 02/06
 ||latinababepics.blogspot.com^
 ||latinabootytherapy.blogspot.com^
@@ -1489985,6 +1489985,7 @@
 ||natuna4d.com^
 ||natuna787.com^
 ||natuna98.com^
+||natunafiles.com^
 ||natunatoto.com^
 ||natunatotolink.com^
 ||natungsten.com^
@@ -1843150,4 +1843151,3 @@
 ||roketbahisgirisi.com^
 ||roketbahisguncel.com^
 ||roketbet123.com^
-||roketbet2025.com^
