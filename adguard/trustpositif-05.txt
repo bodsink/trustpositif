@@ -1,27 +1,7 @@
 ! Title: Trust Positif Kominfo part 05 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121603
+! Serial: 26121605
 ! Part: 05/06
-||infogoals.net^
-||infohaji.net^
-||infohasil.net^
-||infohealth.net^
-||infohoki777.net^
-||chat.infohoki777.net^
-||lc.infohoki777.net^
-||infohokibet.net^
-||infohokidewa.net^
-||infohow.net^
-||infoidks.net^
-||infoimei.net^
-||infoindobola.net^
-||infoindratogel.net^
-||infointerbola.net^
-||infoiogsport.net^
-||infoistana.net^
-||infojakarta.net^
-||infojamgacor.net^
-||infojekpot.net^
 ||infojitu.net^
 ||infojpdewa1.net^
 ||infojpslot99.net^
@@ -54766,6 +54746,7 @@
 ||madeapp.net^
 ||madefordi.net^
 ||madeinankara.net^
+||serv.madeinqingdao.net^
 ||madeinsydney.net^
 ||madeiraspotters.net^
 ||madelainesignatureflowers.net^
@@ -652852,7 +652833,6 @@
 ||ubcpoker.id-pro88.org^
 ||id-rajabambu88.org^
 ||id-sgpslot.org^
-||id-sre.org^
 ||id-sydneycuan.org^
 ||id-tokekwin88.org^
 ||id-win.org^
@@ -2069415,3 +2069395,16 @@
 ||xxx--porn1158.jsgldy2.top^
 ||xxx--porn1159.jsgldy2.top^
 ||xxx--porn116.jsgldy2.top^
+||xxx--porn1160.jsgldy2.top^
+||xxx--porn1161.jsgldy2.top^
+||xxx--porn1162.jsgldy2.top^
+||xxx--porn1163.jsgldy2.top^
+||xxx--porn1164.jsgldy2.top^
+||xxx--porn1165.jsgldy2.top^
+||xxx--porn1166.jsgldy2.top^
+||xxx--porn1167.jsgldy2.top^
+||xxx--porn1168.jsgldy2.top^
+||xxx--porn1169.jsgldy2.top^
+||xxx--porn117.jsgldy2.top^
+||xxx--porn1170.jsgldy2.top^
+||xxx--porn1171.jsgldy2.top^

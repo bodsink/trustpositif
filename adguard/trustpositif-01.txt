@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121603
+! Serial: 26121605
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||91.250.248.56^
@@ -18014,6 +18014,7 @@
 ||bnheadlines.netlify.app^
 ||bni.netlify.app^
 ||bnidirect-co-id.netlify.app^
+||bnidirectbisnis.netlify.app^
 ||bniidirectt-bni.netlify.app^
 ||bnomio-en.netlify.app^
 ||bnomio-estudio-proyectos-esquina.netlify.app^
@@ -1742912,7 +1742913,6 @@
 ||bisaganti.com^
 ||bisagaruda55.com^
 ||bisagenz168.com^
-||bisagitu.com^
 ||bisagp303.com^
 ||bisahajar.com^
 ||cuki.bisahebat.com^

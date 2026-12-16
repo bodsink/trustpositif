@@ -1,12 +1,7 @@
 ! Title: Trust Positif Kominfo part 03 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121603
+! Serial: 26121605
 ! Part: 03/06
-||batik4d.revistaproyectate.com^
-||batman-888-slot.revistaproyectate.com^
-||bbo330.revistaproyectate.com^
-||bebas-888-slot-login.revistaproyectate.com^
-||bejo365.revistaproyectate.com^
 ||bejo88-888-slot.revistaproyectate.com^
 ||belanja-4d.revistaproyectate.com^
 ||belatung-tikus-mati.revistaproyectate.com^
@@ -888527,7 +888522,6 @@
 ||wangsadewa.com^
 ||wangsadjaya.com^
 ||wangsafc.com^
-||wangsagames.com^
 ||wangsagaming.com^
 ||wangsago.com^
 ||wangsagod.com^
@@ -1721248,3 +1721242,11 @@
 ||veronique.genest.online.fr^
 ||gicm.online.fr^
 ||girl.online.fr^
+||glamourmodel.online.fr^
+||how.my.god.online.fr^
+||goldpussy.online.fr^
+||total.gonzo.online.fr^
+||porno.gratis.online.fr^
+||sesso.gratis.online.fr^
+||sexe.gratis.online.fr^
+||sexe.gratos.online.fr^

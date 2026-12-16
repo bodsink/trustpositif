@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121603
+! Serial: 26121605
 ! Part: 02/06
 ||judiqqpulsa.blogspot.com^
 ||judiqqratupkv.blogspot.com^
@@ -158981,7 +158981,6 @@
 ||bumihokiyz.com^
 ||bumihokizox.com^
 ||bumihore.com^
-||bumiindah.com^
 ||bumiivg.com^
 ||bumijackpot168.com^
 ||bumijago.com^
@@ -949156,7 +949155,6 @@
 ||inspirasimakassar.com^
 ||inspirasinusantara.com^
 ||inspirasisemangat.com^
-||inspirasiterkini.com^
 ||inspiration-is.com^
 ||inspirationalchristiansfortoday.com^
 ||inspirationalfestival.com^
@@ -1025392,7 +1025390,6 @@
 ||jejakindolottery88.com^
 ||jejakjabar.com^
 ||jejakjalanrtp.com^
-||jejakjari.com^
 ||jejakjelata.com^
 ||jejakjuli.com^
 ||jejakkata.com^
@@ -1083047,7 +1083044,6 @@
 ||app.kampusdunia.com^
 ||kampuse.com^
 ||kampuselit.com^
-||eytho.kampuselizabeth.com^
 ||kampusen.com^
 ||kampusenak.com^
 ||kampuseru.com^
@@ -1195734,7 +1195730,6 @@
 ||lapakligajp2.com^
 ||lapakligakita.com^
 ||lapakligaxx.com^
-||lapaklive.com^
 ||lapaklunabet78.com^
 ||lapaklunas.com^
 ||lapakmadu.com^
@@ -1195842,7 +1195837,6 @@
 ||lapakpusatpragma.com^
 ||lapakpusatslot.com^
 ||lapakpusatzeus.com^
-||lapakq.com^
 ||lapakqq.com^
 ||lapakqq1.com^
 ||lapakqq2.com^
@@ -1570881,7 +1570875,6 @@
 ||onlineterbaikterpercaya.com^
 ||onlineterbaikterpercaya1.com^
 ||onlineterpercayaagen.com^
-||onlineterus.com^
 ||onlineteruslara.com^
 ||onlinetgl.com^
 ||onlinetgmandiri.com^
@@ -1666672,7 +1666665,6 @@
 ||lato2.pinturtp.com^
 ||lato3.pinturtp.com^
 ||pintusakti.com^
-||pintusamping.com^
 ||pintusangraja.com^
 ||pintuscatter.com^
 ||pintusd.com^
@@ -1768092,7 +1768084,6 @@
 ||putralangit88daftar.com^
 ||putralaskarmerdeka.com^
 ||putralink.com^
-||putralombok.com^
 ||putralotre.com^
 ||putralotre112.com^
 ||putralotre12.com^
@@ -1841648,3 +1841639,8 @@
 ||basic4d.revistaproyectate.com^
 ||batara-888-slot.revistaproyectate.com^
 ||bath88-slot-login171767162268809.revistaproyectate.com^
+||batik4d.revistaproyectate.com^
+||batman-888-slot.revistaproyectate.com^
+||bbo330.revistaproyectate.com^
+||bebas-888-slot-login.revistaproyectate.com^
+||bejo365.revistaproyectate.com^

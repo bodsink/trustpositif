@@ -1,15 +1,7 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121603
+! Serial: 26121605
 ! Part: 04/06
-||glamourmodel.online.fr^
-||how.my.god.online.fr^
-||goldpussy.online.fr^
-||total.gonzo.online.fr^
-||porno.gratis.online.fr^
-||sesso.gratis.online.fr^
-||sexe.gratis.online.fr^
-||sexe.gratos.online.fr^
 ||sexe.gratuit.online.fr^
 ||gsxxx.online.fr^
 ||sexshop.guide.online.fr^
@@ -157709,7 +157701,6 @@
 ||informasi777.ac.id^
 ||renaoktriyani.blog.institutpendidikan.ac.id^
 ||inzah.ac.id^
-||press.isnjbengkalis.ac.id^
 ||istekmulia.ac.id^
 ||ppm.itekesmukalbar.ac.id^
 ||rifan.student.ittelkom-pwt.ac.id^
@@ -186243,7 +186234,6 @@
 ||hotwin88.co.id^
 ||hsu.co.id^
 ||huadi.co.id^
-||hunian.co.id^
 ||hyundaibekasi.co.id^
 ||invent.ib-synergy.co.id^
 ||obcbet.ibnusina.co.id^
@@ -191901,7 +191891,6 @@
 ||jagonih.gengtoto124-2.id^
 ||sleep.gengtoto127-1.id^
 ||timbulitu.gengtototogel-3.id^
-||genial.id^
 ||genit.id^
 ||geniusgaming.id^
 ||genk88.id^
@@ -192260,7 +192249,6 @@
 ||dharmawanita.kemenpora.go.id^
 ||sitamu.kemenpora.go.id^
 ||slot-luar-negeri.jdihdprd.kepahiangkab.go.id^
-||jdih.ketapangkab.go.id^
 ||bkpsdm.klungkungkab.go.id^
 ||csirt.klungkungkab.go.id^
 ||situs-slot-pulsa.klungkungtourism.klungkungkab.go.id^
@@ -192439,7 +192427,6 @@
 ||simpeg.serdangbedagaikab.go.id^
 ||srigala.serdangbedagaikab.go.id^
 ||sekolah.disdikbud.sidrapkab.go.id^
-||bkpsdm.sijunjung.go.id^
 ||mahkota188as.bapelitbang.sikkakab.go.id^
 ||slot-raffi-ahmad-77.bapelitbang.sikkakab.go.id^
 ||pangmilang.singkawangkota.go.id^
@@ -193829,7 +193816,6 @@
 ||huntersmithnusantara.id^
 ||download.huntersmithnusantara.id^
 ||finance.huntersmithnusantara.id^
-||huntjersey.id^
 ||hunuth.id^
 ||hurcent.id^
 ||hutadigital.id^
@@ -210001,7 +209987,6 @@
 ||nirwanapoker.id^
 ||niscayaarsitek.id^
 ||nissanindonesia.id^
-||niteni.id^
 ||niteria.id^
 ||niutoto77.id^
 ||cdqgz.nkdkfx.id^
@@ -211133,7 +211118,6 @@
 ||login.fbs.or.id^
 ||fdep.or.id^
 ||fkppi.or.id^
-||fnksda.or.id^
 ||fpmi.or.id^
 ||conference.fppti.or.id^
 ||eventspace.fppti.or.id^
@@ -213934,7 +213918,6 @@
 ||yasfi.ponpes.id^
 ||66kbet.yayasanzaenabannasir.ponpes.id^
 ||cbtsmp.zamzam.ponpes.id^
-||ponpesgasek.id^
 ||ponpesnurulilmi.id^
 ||ponti.id^
 ||pookpow.id^
@@ -219723,7 +219706,6 @@
 ||tarunaakademia.id^
 ||tarunabola.id^
 ||tarunadesa.id^
-||tarung.id^
 ||tarung89.id^
 ||tarungahh.id^
 ||tarungair.id^
@@ -223129,6 +223111,7 @@
 ||yana.web.id^
 ||joingroup-privatvvipalp.yf2xz.web.id^
 ||yukino.web.id^
+||update-website-kominfo.zaoa.web.id^
 ||zeusbola3.web.id^
 ||zeustoto2.web.id^
 ||konflrmasi-wlthdraw.zfr-co.web.id^
@@ -223444,7 +223427,6 @@
 ||wonosegoro.id^
 ||woodniqueofficialstore.id^
 ||woolenka.id^
-||woolspace.id^
 ||wordindonesia.id^
 ||wordly.id^
 ||gb777.wordpers.id^
@@ -1749627,3 +1749609,23 @@
 ||infogeh.net^
 ||infogftoto.net^
 ||infoglobus.net^
+||infogoals.net^
+||infohaji.net^
+||infohasil.net^
+||infohealth.net^
+||infohoki777.net^
+||chat.infohoki777.net^
+||lc.infohoki777.net^
+||infohokibet.net^
+||infohokidewa.net^
+||infohow.net^
+||infoidks.net^
+||infoimei.net^
+||infoindobola.net^
+||infoindratogel.net^
+||infointerbola.net^
+||infoiogsport.net^
+||infoistana.net^
+||infojakarta.net^
+||infojamgacor.net^
+||infojekpot.net^
