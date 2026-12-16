@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26121605
+! Serial: 26121606
 ! Part: 02/06
 ||judiqqpulsa.blogspot.com^
 ||judiqqratupkv.blogspot.com^
@@ -1399048,7 +1399048,6 @@
 ||mgame888.com^
 ||mgaming138.com^
 ||mgamingcasino.com^
-||mganiknutrition.com^
 ||mganstanly.com^
 ||mgapuwang.com^
 ||mgaruda188.com^
