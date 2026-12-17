@@ -1,7 +1,7 @@
 # Trust Positif
 
 Daftar blokir AdGuard Home dari zona RPZ `trustpositifkominfo`.
-Serial: `26121606`.
+Serial: `26121700`.
 
 Data zona `trustpositifkominfo` dan daftar di repo ini di-update otomatis jika ada perubahan dari master zona.
 
