@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122104
+! Serial: 26122105
 ! Part: 02/06
 ||joker123daftarslotonlineindonesia.blogspot.com^
 ||joker123dariasia.blogspot.com^
@@ -714898,7 +714898,6 @@
 ||googirlspreview.com^
 ||googlayp.com^
 ||googld.com^
-||google.com^
 ||kilat77.google-amp.com^
 ||google-atom138.com^
 ||google-chrome-browser.com^
