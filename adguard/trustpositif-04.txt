@@ -1,7 +1,17 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122500
+! Serial: 26122503
 ! Part: 04/06
+||gocap123.lesrocktambules.fr^
+||gocengqq-pkv.lesrocktambules.fr^
+||god-of-wealth-slot-png.lesrocktambules.fr^
+||gods-of-asgard-megaways-slot-play-free.lesrocktambules.fr^
+||gogame88.lesrocktambules.fr^
+||gogo-99-slot.lesrocktambules.fr^
+||gogo4d.lesrocktambules.fr^
+||gogoal.lesrocktambules.fr^
+||gokil-777.lesrocktambules.fr^
+||goku-drawing.lesrocktambules.fr^
 ||goku-vegeta-fusion.lesrocktambules.fr^
 ||gokut27.lesrocktambules.fr^
 ||gol-slot89.lesrocktambules.fr^
@@ -227850,6 +227860,8 @@
 ||veloursartist.my.id^
 ||veloz77.my.id^
 ||ventsmarkets.my.id^
+||daftarsekarangonline.vercele.my.id^
+||mypendaftaranonline.vercele.my.id^
 ||klik-link.verifikasi-dana-indonesia.my.id^
 ||penerimabansos.verifstatus.my.id^
 ||vertical1st.my.id^
@@ -412099,6 +412111,7 @@
 ||chandigarhescorts.org.in^
 ||chatrooms.org.in^
 ||chaturbate.org.in^
+||cipe.org.in^
 ||cityhospital.org.in^
 ||clcc.org.in^
 ||site.coinco.org.in^
@@ -1734742,21 +1734755,3 @@
 ||free-adultmovies.net^
 ||adult.mp3.free-albums.net^
 ||japanese-porn.mp3.free-albums.net^
-||naked.mp3.free-albums.net^
-||porn.mp3.free-albums.net^
-||free-all.net^
-||free-amateur.net^
-||free-amateur-nude.net^
-||free-amateur-page.net^
-||free-amateur-photo.net^
-||free-amateur-pic.net^
-||free-amateur-pics.net^
-||free-amateur-pictures.net^
-||free-amateur-porn.net^
-||free-amateur-porn-pictures.net^
-||free-amateur-porno.net^
-||free-amateur-sex.net^
-||free-amateur-sex-pictures.net^
-||free-amateur-videos.net^
-||free-amateurs.net^
-||free-amateursex.net^

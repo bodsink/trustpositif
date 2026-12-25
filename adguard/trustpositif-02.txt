@@ -1,7 +1,9 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122500
+! Serial: 26122503
 ! Part: 02/06
+||infokawantogel.blogspot.com^
+||infokds-2021.blogspot.com^
 ||infokedas77.blogspot.com^
 ||infokedasid.blogspot.com^
 ||infokedassbeauty2021.blogspot.com^
@@ -153213,6 +153215,7 @@
 ||brevdezz.com^
 ||brevilletech.com^
 ||testo.brevitypitch.com^
+||brevondalecapital.com^
 ||brew-cafe.com^
 ||brew-cheese.com^
 ||brewabilities.com^
@@ -604082,6 +604085,7 @@
 ||flowthefilm.com^
 ||flowtownyoga.com^
 ||training.flowtownyoga.com^
+||web.flowuang.com^
 ||flowviral4dp.com^
 ||junggle3.flowwerit.com^
 ||floxxx.com^
@@ -954607,6 +954611,8 @@
 ||infitptv.com^
 ||infixnode.com^
 ||cek10.infkita.com^
+||cek11.infkita.com^
+||cek3.infkita.com^
 ||inflablescover.com^
 ||inflagranti.com^
 ||inflagrantipornos.com^
@@ -996677,6 +996683,7 @@
 ||iyidilek.com^
 ||iyiev.com^
 ||iyii.com^
+||daftarrasekarangjuga.iyilini.com^
 ||img.jalurlaba.iyims.com^
 ||iying6.com^
 ||iyingxing.com^
@@ -1551134,7 +1551141,10 @@
 ||nowhitesex.com^
 ||nowhottube.com^
 ||nowinfoflare.com^
+||register10.nowinfori.com^
 ||register2.nowinfori.com^
+||register3.nowinfori.com^
+||register4.nowinfori.com^
 ||register5.nowinfori.com^
 ||register7.nowinfori.com^
 ||nowinforover.com^
@@ -1841013,9 +1841023,3 @@
 ||demo-slot-pg-gacor-anti-lag.rebakes.com^
 ||demo-slot-pg-hotpot.rebakes.com^
 ||demo-slot-pg-mahjong-3-demo.rebakes.com^
-||demo-slot-pg-mahjong-rupiah.rebakes.com^
-||demo-slot-pg-ninja-vs-samurai.rebakes.com^
-||demo-slot-pg-queen-of-bounty.rebakes.com^
-||demo-slot-pg-soft-anti-lelet.rebakes.com^
-||demo-slot-pg-soft-mahjong-ways-2172162033360381.rebakes.com^
-||demo-slot-pg-soft-majestic.rebakes.com^

@@ -1,7 +1,13 @@
 ! Title: Trust Positif Kominfo part 03 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122500
+! Serial: 26122503
 ! Part: 03/06
+||demo-slot-pg-mahjong-rupiah.rebakes.com^
+||demo-slot-pg-ninja-vs-samurai.rebakes.com^
+||demo-slot-pg-queen-of-bounty.rebakes.com^
+||demo-slot-pg-soft-anti-lelet.rebakes.com^
+||demo-slot-pg-soft-mahjong-ways-2172162033360381.rebakes.com^
+||demo-slot-pg-soft-majestic.rebakes.com^
 ||demo-slot-pg-soft-medusa-2.rebakes.com^
 ||demo-slot-pg-soft-scatter-hitam.rebakes.com^
 ||demo-slot-pg-wild-bounty-buy-spin.rebakes.com^
@@ -1640404,6 +1640410,8 @@
 ||experiences.renpek0003.workers.dev^
 ||pinus88.renpek0003.workers.dev^
 ||cuan328.resmi.workers.dev^
+||daftarkansegeravnv.resmi01.workers.dev^
+||segeradaftar-xinfo.resmi01.workers.dev^
 ||putra123.rezapratama3008.workers.dev^
 ||soft-bar-0117.rezapratama3008.workers.dev^
 ||link.rgocash.workers.dev^
@@ -1727165,13 +1727173,3 @@
 ||goat-getter-slot-demo.lesrocktambules.fr^
 ||gober-toto-slot-login.lesrocktambules.fr^
 ||gocap-777-slot.lesrocktambules.fr^
-||gocap123.lesrocktambules.fr^
-||gocengqq-pkv.lesrocktambules.fr^
-||god-of-wealth-slot-png.lesrocktambules.fr^
-||gods-of-asgard-megaways-slot-play-free.lesrocktambules.fr^
-||gogame88.lesrocktambules.fr^
-||gogo-99-slot.lesrocktambules.fr^
-||gogo4d.lesrocktambules.fr^
-||gogoal.lesrocktambules.fr^
-||gokil-777.lesrocktambules.fr^
-||goku-drawing.lesrocktambules.fr^

@@ -1,7 +1,25 @@
 ! Title: Trust Positif Kominfo part 05 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122500
+! Serial: 26122503
 ! Part: 05/06
+||naked.mp3.free-albums.net^
+||porn.mp3.free-albums.net^
+||free-all.net^
+||free-amateur.net^
+||free-amateur-nude.net^
+||free-amateur-page.net^
+||free-amateur-photo.net^
+||free-amateur-pic.net^
+||free-amateur-pics.net^
+||free-amateur-pictures.net^
+||free-amateur-porn.net^
+||free-amateur-porn-pictures.net^
+||free-amateur-porno.net^
+||free-amateur-sex.net^
+||free-amateur-sex-pictures.net^
+||free-amateur-videos.net^
+||free-amateurs.net^
+||free-amateursex.net^
 ||free-anal.net^
 ||free-anal-pics.net^
 ||free-anal-porn.net^
@@ -2072572,19 +2072590,3 @@
 ||aiaisexx101.d8ggka58.top^
 ||aiaisexx102.d8ggka58.top^
 ||aiaisexx103.d8ggka58.top^
-||aiaisexx104.d8ggka58.top^
-||aiaisexx105.d8ggka58.top^
-||aiaisexx106.d8ggka58.top^
-||aiaisexx107.d8ggka58.top^
-||aiaisexx108.d8ggka58.top^
-||aiaisexx109.d8ggka58.top^
-||aiaisexx11.d8ggka58.top^
-||aiaisexx110.d8ggka58.top^
-||aiaisexx111.d8ggka58.top^
-||aiaisexx112.d8ggka58.top^
-||aiaisexx113.d8ggka58.top^
-||aiaisexx114.d8ggka58.top^
-||aiaisexx115.d8ggka58.top^
-||aiaisexx116.d8ggka58.top^
-||aiaisexx117.d8ggka58.top^
-||aiaisexx118.d8ggka58.top^

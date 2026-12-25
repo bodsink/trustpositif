@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122500
+! Serial: 26122503
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||91.250.248.56^
@@ -61959,6 +61959,7 @@
 ||daftarubud4d.vercel.app^
 ||daftassekarangjugaklikdisini.vercel.app^
 ||daftra-terima-kupon.vercel.app^
+||daftrsekrgjuga.vercel.app^
 ||dagelan303-vip.vercel.app^
 ||dagelan88-virid.vercel.app^
 ||daget-4d.vercel.app^
@@ -764262,6 +764263,7 @@
 ||cope.o1opinkyy.cc^
 ||giie.o2akcnt.cc^
 ||hy6576.o2akcnt.cc^
+||o38ss5.cc^
 ||1oke.o3zm6dg.cc^
 ||fnfmhq.o3zm6dg.cc^
 ||wmhq.o40f9wz.cc^
@@ -1739406,6 +1739408,7 @@
 ||bhg-011.com^
 ||bhgalleries.com^
 ||bhgayporn.com^
+||bhgbrevcapxka.com^
 ||bhgcostapacifica.com^
 ||bhglassinc.com^
 ||qa8.listsync.bhgrealestate.com^
@@ -1866212,5 +1866215,3 @@
 ||infokasku.blogspot.com^
 ||infokaskuscash.blogspot.com^
 ||infokasqq.blogspot.com^
-||infokawantogel.blogspot.com^
-||infokds-2021.blogspot.com^
