@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122404
+! Serial: 26122500
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||91.250.248.56^
@@ -12313,6 +12313,8 @@
 ||madu4d.app^
 ||madu777.app^
 ||madu88.app^
+||madura888.app^
+||maduraslot.app^
 ||madutoto.app^
 ||mae444.app^
 ||mafia-casino.app^
@@ -12474,6 +12476,7 @@
 ||makmur388.app^
 ||makmur888.app^
 ||malang4d.app^
+||malangbet.app^
 ||malayalamsexvideo.app^
 ||malaysialottery.app^
 ||malaysiaonlinecasino.app^
@@ -12505,6 +12508,7 @@
 ||mancity1894.app^
 ||mancity88.app^
 ||manclubvn.app^
+||mandala777.app^
 ||mandala89.app^
 ||mandalatoto.app^
 ||mandiri4d.app^
@@ -12526,7 +12530,11 @@
 ||manhwadesu.app^
 ||maniaslot.app^
 ||maniatogel.app^
+||manila365.app^
+||manila55.app^
+||manilabet.app^
 ||manilaqq.app^
+||manilawin.app^
 ||manis69.app^
 ||manis77.app^
 ||manis88.app^
@@ -12687,6 +12695,8 @@
 ||maybank88.app^
 ||mayong77.app^
 ||mayora.app^
+||mayora4d.app^
+||mayora88.app^
 ||mazdabet.app^
 ||mb2bet.app^
 ||mb8i.app^
@@ -14085,6 +14095,7 @@
 ||agam29-coeymaey.netlify.app^
 ||agam303-bo.netlify.app^
 ||agam303-swo.netlify.app^
+||agam67amp.netlify.app^
 ||agamazone-mesin606.netlify.app^
 ||agamkab.netlify.app^
 ||agan-jupiter.netlify.app^
@@ -14144,10 +14155,12 @@
 ||agen133-golden.netlify.app^
 ||agen135-gaming.netlify.app^
 ||agen136-games.netlify.app^
+||agen137-official.netlify.app^
 ||agen1388-coc.netlify.app^
 ||agen138login.netlify.app^
 ||agen138slot.netlify.app^
 ||agen139.netlify.app^
+||agen148-promax.netlify.app^
 ||agen16-game.netlify.app^
 ||agen169-darkside.netlify.app^
 ||agen178.netlify.app^
@@ -14181,6 +14194,7 @@
 ||agenbandarbola.netlify.app^
 ||agenbandarpokeronline.netlify.app^
 ||agenbandarqq.netlify.app^
+||agenbola188-gaming.netlify.app^
 ||agenbola88.netlify.app^
 ||agencasino.netlify.app^
 ||agencasinoonline.netlify.app^
@@ -14202,6 +14216,7 @@
 ||agenjp58.netlify.app^
 ||agenjudislotdepositpulsa.netlify.app^
 ||agenliga777-foxxz.netlify.app^
+||agenliga88-nona.netlify.app^
 ||agenlive22-coc.netlify.app^
 ||agenmataslot777.netlify.app^
 ||agenmaxwin.netlify.app^
@@ -14302,6 +14317,7 @@
 ||agung21-ganass.netlify.app^
 ||agung28.netlify.app^
 ||agung711link.netlify.app^
+||agung99-homelander.netlify.app^
 ||agus-rtp.netlify.app^
 ||agus88-game.netlify.app^
 ||agusnihbos.netlify.app^
@@ -14347,6 +14363,7 @@
 ||airani-pome.netlify.app^
 ||airasiabetbosku.netlify.app^
 ||airasiabett.netlify.app^
+||airbet99-nona.netlify.app^
 ||airccelerate.netlify.app^
 ||aire-europe.netlify.app^
 ||airgunsindia-shop.netlify.app^
@@ -14420,6 +14437,7 @@
 ||akiroconstruction.netlify.app^
 ||akmj-kembali-beraksi.netlify.app^
 ||akong072-amp.netlify.app^
+||akong4d-yiwayiwa.netlify.app^
 ||akongadsss.netlify.app^
 ||akongdaftar.netlify.app^
 ||akongepiccc.netlify.app^
@@ -14445,6 +14463,7 @@
 ||akses-apj-geesa.netlify.app^
 ||akses-cepat-lemnaik.netlify.app^
 ||akses-cepat-pakjpzambh.netlify.app^
+||akses-dbl123.netlify.app^
 ||akses-dewi88-pg.netlify.app^
 ||akses-dnaslot.netlify.app^
 ||akses-hinototo014.netlify.app^
@@ -14457,6 +14476,7 @@
 ||akses-link-alternatif-resmi-shinemsg.netlify.app^
 ||akses-login.netlify.app^
 ||akses-login-bayitoto-incatrekperu.netlify.app^
+||akses-login-via-vercel-yang-gampang-d.netlify.app^
 ||akses-masuk.netlify.app^
 ||akses-masuk-jp368-review.netlify.app^
 ||akses-masuktritoto.netlify.app^
@@ -14472,6 +14492,7 @@
 ||akses-pragmabet-2026.netlify.app^
 ||akses-premium-hadiah138.netlify.app^
 ||akses-ratugacor-maxwin.netlify.app^
+||akses-situsslotjp.netlify.app^
 ||akses-southbendinternationalfestival.netlify.app^
 ||akses-tautan.netlify.app^
 ||akses-terbaru-sekali.netlify.app^
@@ -14602,6 +14623,7 @@
 ||alahedo-rank1-hoki138.netlify.app^
 ||alahlidubai-riary1.netlify.app^
 ||alam88-kiw.netlify.app^
+||alam89-olraik.netlify.app^
 ||alamak-jang-ee.netlify.app^
 ||alamak-puciang-nich.netlify.app^
 ||alamakkjan-gangguboy.netlify.app^
@@ -14755,6 +14777,7 @@
 ||alphard4d.netlify.app^
 ||alphatax-kj.netlify.app^
 ||alpine-prensa.netlify.app^
+||alpinetechnologies1.netlify.app^
 ||alpinetrainingcentre.netlify.app^
 ||alpinetrainingcentre-pro.netlify.app^
 ||alpro-prod.netlify.app^
@@ -14769,6 +14792,7 @@
 ||altar92.netlify.app^
 ||altenatif-slot.netlify.app^
 ||alter-hoki108web.netlify.app^
+||alter88.netlify.app^
 ||alterbet138.netlify.app^
 ||alterluxury345.netlify.app^
 ||alternate-refrigeracionmc.netlify.app^
@@ -14920,6 +14944,7 @@
 ||amiktegalacid-29.netlify.app^
 ||amiktegalacid-30.netlify.app^
 ||amin4d.netlify.app^
+||aminbet-super.netlify.app^
 ||aminobfriguler.netlify.app^
 ||amit-ya-nek-amit-ya-kek.netlify.app^
 ||amity-manise.netlify.app^
@@ -15741,6 +15766,7 @@
 ||anehinn-koo.netlify.app^
 ||aneka138-gamer.netlify.app^
 ||aneka138-wba.netlify.app^
+||aneka606-foxxz.netlify.app^
 ||anekaslot99.netlify.app^
 ||anekuankinnn.netlify.app^
 ||anfieldstay-rooms.netlify.app^
@@ -15781,6 +15807,7 @@
 ||angkajitu-sgp-hk.netlify.app^
 ||angkajituhk-doa69.netlify.app^
 ||angkajituhk-soda69.netlify.app^
+||angkajitumacau.netlify.app^
 ||angkajitusgp-soda69.netlify.app^
 ||angkajitusgppools.netlify.app^
 ||angkakembar-meme4d.netlify.app^
@@ -15821,6 +15848,7 @@
 ||angkasa38-dolpin.netlify.app^
 ||angkasa4d-game.netlify.app^
 ||angkasa4dmain.netlify.app^
+||angkasa777-gnr.netlify.app^
 ||angkasa888-login.netlify.app^
 ||angkasuper.netlify.app^
 ||angkat-dulu.netlify.app^
@@ -15894,6 +15922,7 @@
 ||ansleyatparkcentral.netlify.app^
 ||antalyawebtasarimlar.netlify.app^
 ||antam138-com.netlify.app^
+||antambet-olraik.netlify.app^
 ||antamslot-official.netlify.app^
 ||antara-aku-dan-dia.netlify.app^
 ||antaranews-zombie.netlify.app^
@@ -15941,6 +15970,7 @@
 ||aos365-foxxz.netlify.app^
 ||aoshcoah-0advia.netlify.app^
 ||aoshimabooks.netlify.app^
+||aot88-nina.netlify.app^
 ||aot88-sonkit.netlify.app^
 ||aothers.netlify.app^
 ||aourajewellers.netlify.app^
@@ -16015,6 +16045,7 @@
 ||apicuan87.netlify.app^
 ||apijayaselalu-com.netlify.app^
 ||apijp.netlify.app^
+||apik123-nina.netlify.app^
 ||apik123-sonkit.netlify.app^
 ||apikuda.netlify.app^
 ||apintoto-aman-omm.netlify.app^
@@ -16065,6 +16096,7 @@
 ||aplikasi-togel-jitu-online.netlify.app^
 ||aplikasi-trycultivate.netlify.app^
 ||aplikasi4d.netlify.app^
+||aplikasi55-rankone.netlify.app^
 ||aplikasi88.netlify.app^
 ||aplikasigame-miko69.netlify.app^
 ||aplikasipasarliga.netlify.app^
@@ -16291,12 +16323,14 @@
 ||articlering.netlify.app^
 ||artimimpihoki.netlify.app^
 ||artis777.netlify.app^
+||artis99.netlify.app^
 ||artisgede.netlify.app^
 ||artislive.netlify.app^
 ||artisometv.netlify.app^
 ||artpedispa.netlify.app^
 ||artradeinternational-wp.netlify.app^
 ||artschool3.netlify.app^
+||artschool4.netlify.app^
 ||artsong-bios-macan33.netlify.app^
 ||arttoyculture.netlify.app^
 ||artxolatoto288.netlify.app^
@@ -16381,6 +16415,7 @@
 ||asia200-apa-yang-tak-bisa.netlify.app^
 ||asia200-harus-nya-naik.netlify.app^
 ||asia200-trusted-digital.netlify.app^
+||asia22-str.netlify.app^
 ||asia222-leppa.netlify.app^
 ||asia228-lexs.netlify.app^
 ||asia28-sawoo.netlify.app^
@@ -16446,6 +16481,7 @@
 ||asiagentingnogambar.netlify.app^
 ||asiagentingplay-biz.netlify.app^
 ||asiahoki.netlify.app^
+||asiahoki4d-nona.netlify.app^
 ||asiahoki77shakira.netlify.app^
 ||asiahokilink.netlify.app^
 ||asiajakartabetting69.netlify.app^
@@ -16518,6 +16554,7 @@
 ||aslidomino-eu-com.netlify.app^
 ||aslimomo99.netlify.app^
 ||aslinya-gue-cio.netlify.app^
+||asliqq-game.netlify.app^
 ||asliqqbermain.netlify.app^
 ||aslivip88.netlify.app^
 ||aslivip88-hi-mawari.netlify.app^
@@ -16644,9 +16681,11 @@
 ||audifonos-lyonet-pt98nawabot.netlify.app^
 ||audio-danamax777.netlify.app^
 ||audioclub-limburg.netlify.app^
+||audy77.netlify.app^
 ||aujs-adelekeuniversity-edu-ng.netlify.app^
 ||aula138-cuanbos.netlify.app^
 ||auli-pilgrimtourplanner-wdkilatnawabot.netlify.app^
+||aurabet88-gnr.netlify.app^
 ||aurahiphop.netlify.app^
 ||auraslot.netlify.app^
 ||aurora56-ganass.netlify.app^
@@ -17144,6 +17183,7 @@
 ||bandarbolads88.netlify.app^
 ||bandarcapsanet.netlify.app^
 ||bandardominoqq.netlify.app^
+||bandargaming-apexenterprises.netlify.app^
 ||bandarjp33.netlify.app^
 ||bandarjudi888.netlify.app^
 ||bandarjudiresmi.netlify.app^
@@ -17387,6 +17427,7 @@
 ||batas78.netlify.app^
 ||bataslangitsenjaluxury.netlify.app^
 ||bataslotmain.netlify.app^
+||batavia77-huntersss.netlify.app^
 ||batavia999-kerenkau.netlify.app^
 ||bateau-ecole.netlify.app^
 ||batik-herooo.netlify.app^
@@ -17789,9 +17830,11 @@
 ||bersama-saya-sukses.netlify.app^
 ||bersama-seo-gokuu-comeback.netlify.app^
 ||bersama-seo-medankia.netlify.app^
+||bersama303.netlify.app^
 ||bersama4d-it-blood.netlify.app^
 ||bersama4d-it-cloud.netlify.app^
 ||bersama4dweb.netlify.app^
+||bersama77.netlify.app^
 ||bersamacidukjp.netlify.app^
 ||bersamahgoslotaman.netlify.app^
 ||bersatu-kita-teguh.netlify.app^
@@ -18212,6 +18255,7 @@
 ||biru77slot-net.netlify.app^
 ||birutoto.netlify.app^
 ||birutoto4d.netlify.app^
+||birutotoo-mobile.netlify.app^
 ||biryanihousega-gujrati-cuisine.netlify.app^
 ||biryanihousega-north.netlify.app^
 ||bisa-aku-minta-tolong.netlify.app^
@@ -18839,6 +18883,7 @@
 ||brani888solo.netlify.app^
 ||brasiltravel-curitiba.netlify.app^
 ||bravian.netlify.app^
+||bravo123-plenger.netlify.app^
 ||bravompo.netlify.app^
 ||brazil77.netlify.app^
 ||brazosfoundation.netlify.app^
@@ -18929,6 +18974,7 @@
 ||browede33.netlify.app^
 ||browin777.netlify.app^
 ||browin88.netlify.app^
+||brown-altmandileo.netlify.app^
 ||brownis88-aliang.netlify.app^
 ||brownsugar-com.netlify.app^
 ||brpg7tournament.netlify.app^
@@ -18952,6 +18998,7 @@
 ||btc88.netlify.app^
 ||btcollege.netlify.app^
 ||btfhumla.netlify.app^
+||bts98-game.netlify.app^
 ||btv189-swo.netlify.app^
 ||buah-jeruk-kabanjahe.netlify.app^
 ||buah-melon-kheotay.netlify.app^
@@ -19254,6 +19301,7 @@
 ||cafedemoe.netlify.app^
 ||cafeteria-vacoea-wdgemoynawabot.netlify.app^
 ||caffe-soda69.netlify.app^
+||cagar99-aw2.netlify.app^
 ||cagayanvalleykawasan.netlify.app^
 ||cagr-tu.netlify.app^
 ||cagurbet.netlify.app^
@@ -19397,6 +19445,7 @@
 ||cape-kena-sapu-mulu.netlify.app^
 ||cape-sama-google.netlify.app^
 ||capecoralsafetysurfacing.netlify.app^
+||capecoralsafetysurfacing-mangkit.netlify.app^
 ||capek-aku-dah.netlify.app^
 ||capek-aku-kau-buat-pichai-ngntd.netlify.app^
 ||capek-bang-liat-nya.netlify.app^
@@ -19846,6 +19895,7 @@
 ||chapterandcake.netlify.app^
 ||characterssingle.netlify.app^
 ||charizardz.netlify.app^
+||charlestaylor.netlify.app^
 ||charlie-light.netlify.app^
 ||charming-marigold-bdbc9f.netlify.app^
 ||charming-stardust-e08109.netlify.app^
@@ -19956,6 +20006,7 @@
 ||chocolate-couture.netlify.app^
 ||chocolate-flavor-prostomatras.netlify.app^
 ||chocolate-frape.netlify.app^
+||choicemg-contact-us.netlify.app^
 ||choise-jakartabetting69.netlify.app^
 ||choperxtanuki.netlify.app^
 ||choresidence.netlify.app^
@@ -20225,6 +20276,7 @@
 ||club-bandar-swartplastering.netlify.app^
 ||club189.netlify.app^
 ||club388.netlify.app^
+||club89-jpg.netlify.app^
 ||clubdelasamigas.netlify.app^
 ||clubdelasamigas-cit.netlify.app^
 ||clubfoxterrier.netlify.app^
@@ -20349,6 +20401,7 @@
 ||colegiomarcadagua-edu.netlify.app^
 ||colegionsgloria.netlify.app^
 ||colek138.netlify.app^
+||colek4d-nona.netlify.app^
 ||colganrealestate.netlify.app^
 ||colibriairhvac.netlify.app^
 ||colinaaron.netlify.app^
@@ -20597,6 +20650,7 @@
 ||cosminamakeupartist.netlify.app^
 ||cosmo-hairstyling-com.netlify.app^
 ||cosmologyeducation.netlify.app^
+||costuraperfeita2.netlify.app^
 ||cots-pandanawabot.netlify.app^
 ||counter-strike-servers-net-admin.netlify.app^
 ||counter-strike-servers-net-register.netlify.app^
@@ -20619,6 +20673,7 @@
 ||coursejet1.netlify.app^
 ||coursejet5.netlify.app^
 ||courses-vacoea-wdkilat1nawabot.netlify.app^
+||covadongah-btm.netlify.app^
 ||covidhtech-bdslot88.netlify.app^
 ||covidhtechnologies-bdslot88.netlify.app^
 ||covidoscope.netlify.app^
@@ -20827,6 +20882,7 @@
 ||cumi123-vvip.netlify.app^
 ||cumi189-login.netlify.app^
 ||cumi46.netlify.app^
+||cumislot-game.netlify.app^
 ||cun-ganteng-banget.netlify.app^
 ||cunclitioquotoma.netlify.app^
 ||cunkalilawe-7.netlify.app^
@@ -20888,6 +20944,7 @@
 ||cvtogel-selalu-ada.netlify.app^
 ||cx-jackwin77.netlify.app^
 ||cyber-cse-iitk.netlify.app^
+||cyber188-dolpin.netlify.app^
 ||cybercitymodel.netlify.app^
 ||cyberslotmain.netlify.app^
 ||cyberx8store.netlify.app^
@@ -21592,6 +21649,7 @@
 ||design-sido89nawabot.netlify.app^
 ||designanalytics-hokiwin77.netlify.app^
 ||designateddrinker.netlify.app^
+||designbyfreedom.netlify.app^
 ||designpassword.netlify.app^
 ||desiq.netlify.app^
 ||desivillage79.netlify.app^
@@ -22448,6 +22506,7 @@
 ||dragon77slot.netlify.app^
 ||dragon77star.netlify.app^
 ||dragon77starlinkalternatif.netlify.app^
+||dragon989-game.netlify.app^
 ||dragonmiko69tiger.netlify.app^
 ||dragonwin88.netlify.app^
 ||draja777.netlify.app^
@@ -22548,6 +22607,7 @@
 ||duesseldorfpalermoduesseldorfpalermo1.netlify.app^
 ||duesseldorfpram.netlify.app^
 ||dufflyusa.netlify.app^
+||dugem88-chauwnimale.netlify.app^
 ||dugong99.netlify.app^
 ||duit12-coc.netlify.app^
 ||duit23-coc.netlify.app^
@@ -23436,6 +23496,7 @@
 ||fantastissoda88slot.netlify.app^
 ||fantasy777.netlify.app^
 ||fantasy88-apk.netlify.app^
+||fantasyrugbyworld.netlify.app^
 ||fantasyslot77.netlify.app^
 ||fantasyx-gunungwinxnawabot.netlify.app^
 ||faq-agenplay88.netlify.app^
@@ -23601,6 +23662,7 @@
 ||filmyzillahq.netlify.app^
 ||filosofi-bandar-toto-macau-edatoto.netlify.app^
 ||filosofiwarnahitam07-elegan.netlify.app^
+||filtendance.netlify.app^
 ||filter138.netlify.app^
 ||filter303.netlify.app^
 ||filterbet33.netlify.app^
@@ -23797,6 +23859,7 @@
 ||forumbet.netlify.app^
 ||forumdaunemas.netlify.app^
 ||forumsensa138.netlify.app^
+||forza888-gaming.netlify.app^
 ||forzamilan-html-nawabot.netlify.app^
 ||fosil888.netlify.app^
 ||fostersignaturehomes.netlify.app^
@@ -23900,6 +23963,7 @@
 ||fufu-gege.netlify.app^
 ||fufu-login.netlify.app^
 ||fufu-store.netlify.app^
+||fufu888-dolpin.netlify.app^
 ||fufus-promo.netlify.app^
 ||fufuslot-akses.netlify.app^
 ||fufuslot-biogestion.netlify.app^
@@ -24006,6 +24070,7 @@
 ||gacha888.netlify.app^
 ||gacmotor-modelos.netlify.app^
 ||gaco77.netlify.app^
+||gacoanbet-fyp.netlify.app^
 ||gacoankunih.netlify.app^
 ||gacor-138.netlify.app^
 ||gacor-200.netlify.app^
@@ -24041,10 +24106,12 @@
 ||gacor138.netlify.app^
 ||gacor138win-com.netlify.app^
 ||gacor168jp.netlify.app^
+||gacor17-olraik.netlify.app^
 ||gacor180-allhallowsschoollibra-fictio.netlify.app^
 ||gacor183.netlify.app^
 ||gacor189room.netlify.app^
 ||gacor1945.netlify.app^
+||gacor198-cuan.netlify.app^
 ||gacor200.netlify.app^
 ||gacor200-deadheading-hip-hop.netlify.app^
 ||gacor200-deadheading-killing-time.netlify.app^
@@ -24058,12 +24125,14 @@
 ||gacor234-pinoy.netlify.app^
 ||gacor25first.netlify.app^
 ||gacor25loginsbobet.netlify.app^
+||gacor286.netlify.app^
 ||gacor289.netlify.app^
 ||gacor305-marufcenter.netlify.app^
 ||gacor311-textogam.netlify.app^
 ||gacor337-link.netlify.app^
 ||gacor36.netlify.app^
 ||gacor444.netlify.app^
+||gacor456-hihuu.netlify.app^
 ||gacor500.netlify.app^
 ||gacor500e-kopanka.netlify.app^
 ||gacor558-hihuu.netlify.app^
@@ -24071,6 +24140,7 @@
 ||gacor567.netlify.app^
 ||gacor568-vip.netlify.app^
 ||gacor638.netlify.app^
+||gacor67-game.netlify.app^
 ||gacor678.netlify.app^
 ||gacor68.netlify.app^
 ||gacor77.netlify.app^
@@ -24479,6 +24549,7 @@
 ||ganteng188.netlify.app^
 ||ganti4d.netlify.app^
 ||gantioliasia99.netlify.app^
+||gaple138-cuan.netlify.app^
 ||gaple168.netlify.app^
 ||gaple188.netlify.app^
 ||gaptotostore.netlify.app^
@@ -24640,6 +24711,7 @@
 ||gatot303-official.netlify.app^
 ||gatot43.netlify.app^
 ||gatot55.netlify.app^
+||gatot88-onichan.netlify.app^
 ||gatotkaca123-eu-amp.netlify.app^
 ||gatotkaca123aa.netlify.app^
 ||gatotkaca123id.netlify.app^
@@ -25054,6 +25126,7 @@
 ||glorystarbetop.netlify.app^
 ||gloveswithspikes-tumi138.netlify.app^
 ||glow-raja89.netlify.app^
+||glowfillers-up.netlify.app^
 ||glowing-fenglisu-bom-bom.netlify.app^
 ||glowing-flan.netlify.app^
 ||glowing-interfreight.netlify.app^
@@ -25099,6 +25172,7 @@
 ||gobetasiabosku.netlify.app^
 ||goblin-orc.netlify.app^
 ||goblin138-hihuu.netlify.app^
+||goblin777-gaming.netlify.app^
 ||goccostore.netlify.app^
 ||goceng-dontoto.netlify.app^
 ||goceng-soda69.netlify.app^
@@ -25730,6 +25804,7 @@
 ||hanabi88-calm.netlify.app^
 ||hanabi88jp.netlify.app^
 ||hanabi88yosha.netlify.app^
+||hanabi99-obsidiaa.netlify.app^
 ||hanaexamamp.netlify.app^
 ||hanaphaco-com-cup.netlify.app^
 ||hanaphaco-com-gioi.netlify.app^
@@ -26845,6 +26920,7 @@
 ||ifglbm.netlify.app^
 ||ifutura.netlify.app^
 ||ifzabusinesssetup.netlify.app^
+||ifzabusinesssetup-mangkit.netlify.app^
 ||igamble247-daftar.netlify.app^
 ||igamble247bosku.netlify.app^
 ||igamingjagoan.netlify.app^
@@ -27167,7 +27243,9 @@
 ||infokejadianmakassar.netlify.app^
 ||infomaxwin.netlify.app^
 ||infopembagiannomortogel.netlify.app^
+||informasi-akses-login-layanan-member.netlify.app^
 ||informasi-dewi88.netlify.app^
+||informasi-lengkap-mengenai-karakteris.netlify.app^
 ||informasi-leshippocampesamoureux.netlify.app^
 ||informasi-member-login-terbaru-2026.netlify.app^
 ||informasi-slot-gacor.netlify.app^
@@ -27286,6 +27364,7 @@
 ||inquisitive-bublanina-bd91dc.netlify.app^
 ||inquisitive-moonbeam-75866c.netlify.app^
 ||inquisitive-pony-735c33.netlify.app^
+||inquisitive-pudding-4254f5.netlify.app^
 ||inquisitive-sherbet-ee5ca3.netlify.app^
 ||inquisitive-vacherin-4d55db.netlify.app^
 ||insanity.netlify.app^
@@ -27976,6 +28055,7 @@
 ||jatim99-svip.netlify.app^
 ||jatimax.netlify.app^
 ||jatimtoto-swo.netlify.app^
+||jauhdekat-pro.netlify.app^
 ||jauhkan-dari-orang-jahat.netlify.app^
 ||java189super.netlify.app^
 ||java303idnslot.netlify.app^
@@ -28262,6 +28342,7 @@
 ||jiwamax.netlify.app^
 ||jiwaslot.netlify.app^
 ||jjanjaykelaz-king.netlify.app^
+||jjoilcompany-informasi.netlify.app^
 ||jkdn.netlify.app^
 ||jkjepe88.netlify.app^
 ||jktaz.netlify.app^
@@ -28830,6 +28911,7 @@
 ||kacanggaruda-taruhan77.netlify.app^
 ||kacau-kicau.netlify.app^
 ||kadal73.netlify.app^
+||kadal99-gaming.netlify.app^
 ||kadang-kawan-kadang-keluarga.netlify.app^
 ||kadang-rindu-kadang-mau-jalan.netlify.app^
 ||kadang-tualan.netlify.app^
@@ -29301,6 +29383,7 @@
 ||kawan888-wba.netlify.app^
 ||kawan888-weeb.netlify.app^
 ||kawantogel.netlify.app^
+||kawasan-about-303.netlify.app^
 ||kawasan-kemendikdasmen-03.netlify.app^
 ||kawasan-sound-303-01.netlify.app^
 ||kawasan-sound-303-03.netlify.app^
@@ -29337,6 +29420,7 @@
 ||kayatogelselalu.netlify.app^
 ||kayomax44.netlify.app^
 ||kayu16main.netlify.app^
+||kayu67-leppa.netlify.app^
 ||kayubalok-html-nawabot.netlify.app^
 ||kbagroup-1.netlify.app^
 ||kbagroup-2.netlify.app^
@@ -30851,6 +30935,7 @@
 ||lemacaukuh.netlify.app^
 ||lemakbet.netlify.app^
 ||lembaga-ares88.netlify.app^
+||lembaga188-super.netlify.app^
 ||lembaga365.netlify.app^
 ||lembah-beton88.netlify.app^
 ||lembahkawi.netlify.app^
@@ -31218,6 +31303,7 @@
 ||link-resmi-hatimanis88.netlify.app^
 ||link-resmi-kaizen88.netlify.app^
 ||link-resmi-klik88.netlify.app^
+||link-resmi-planet77.netlify.app^
 ||link-resmi-punya-ini.netlify.app^
 ||link-resmi-slot88-gacor-amp.netlify.app^
 ||link-resmi-warung138.netlify.app^
@@ -31748,6 +31834,7 @@
 ||lolipop138-shop.netlify.app^
 ||lolita-angellin.netlify.app^
 ||lomasa-hiro.netlify.app^
+||lomba77-gacor.netlify.app^
 ||lombaqq.netlify.app^
 ||lompat4d.netlify.app^
 ||lompat99.netlify.app^
@@ -32130,16 +32217,19 @@
 ||mader-fader-brader-keder.netlify.app^
 ||madicatedsoda69.netlify.app^
 ||madinaresmi.netlify.app^
+||madiuntoto-hihuu.netlify.app^
 ||madiverse.netlify.app^
 ||madrid778.netlify.app^
 ||madu11xjerseymikes.netlify.app^
 ||madu11xnumberonegardenchinese.netlify.app^
 ||madu168.netlify.app^
 ||madu805-theoracle-boxxed.netlify.app^
+||madura777-gaming.netlify.app^
 ||madura88.netlify.app^
 ||madura888.netlify.app^
 ||madura888-anti-badai.netlify.app^
 ||madura888-gaming.netlify.app^
+||madura99.netlify.app^
 ||maduxfoodkingbrooklyn.netlify.app^
 ||mae-mee-tang-leu.netlify.app^
 ||maellestore-produtos.netlify.app^
@@ -32452,6 +32542,7 @@
 ||malermeister-600s.netlify.app^
 ||malik4d.netlify.app^
 ||malik4d-login.netlify.app^
+||malika188-olraik.netlify.app^
 ||maling-maling-jambu.netlify.app^
 ||malkis4dterbaik.netlify.app^
 ||malkisbaik.netlify.app^
@@ -32580,6 +32671,7 @@
 ||maniaslot-id.netlify.app^
 ||maniaslotbosku.netlify.app^
 ||maniatoto.netlify.app^
+||manila69-indogamee.netlify.app^
 ||manis50.netlify.app^
 ||manisazabitabaru.netlify.app^
 ||manja-mengkek-awak.netlify.app^
@@ -32625,6 +32717,7 @@
 ||mantraslot88.netlify.app^
 ||mantu-idaman.netlify.app^
 ||mantul-kalilah-laeku.netlify.app^
+||mantul123-dolpin.netlify.app^
 ||mantul303.netlify.app^
 ||mantulslot888.netlify.app^
 ||manusia-berwajah-bahaya.netlify.app^
@@ -32673,6 +32766,7 @@
 ||marikcabs.netlify.app^
 ||marimoo.netlify.app^
 ||marina888.netlify.app^
+||marina99.netlify.app^
 ||marinademariana.netlify.app^
 ||marinaikmegaku.netlify.app^
 ||marinalosgigantes.netlify.app^
@@ -32933,6 +33027,7 @@
 ||masterslot88-web.netlify.app^
 ||masterslot88club.netlify.app^
 ||masterslot88hub.netlify.app^
+||masterslot88ic.netlify.app^
 ||masterslot88maxtop.netlify.app^
 ||masterslot99.netlify.app^
 ||masterslot99win.netlify.app^
@@ -32992,6 +33087,7 @@
 ||matahari138rtp.netlify.app^
 ||matahari88indo.netlify.app^
 ||matahari88name.netlify.app^
+||mataharibet77-cuan.netlify.app^
 ||matahitam.netlify.app^
 ||matakaulae.netlify.app^
 ||matasakit-html-nawabot.netlify.app^
@@ -33179,6 +33275,7 @@
 ||maynongsan.netlify.app^
 ||mayobet189.netlify.app^
 ||mayong138.netlify.app^
+||mayora168.netlify.app^
 ||mazo123-game.netlify.app^
 ||mazo88-game.netlify.app^
 ||mb303-rtp.netlify.app^
@@ -33251,7 +33348,9 @@
 ||medan-applle88.netlify.app^
 ||medan-horas888.netlify.app^
 ||medan-kota-brethrenarms.netlify.app^
+||medan77.netlify.app^
 ||medan777-alternatif.netlify.app^
+||medan88.netlify.app^
 ||medan888.netlify.app^
 ||medankia-comeback.netlify.app^
 ||medankia-sampai.netlify.app^
@@ -33364,6 +33463,7 @@
 ||megahoki88bosku.netlify.app^
 ||megahoki88kuh.netlify.app^
 ||megajackpot88.netlify.app^
+||megajudi333-homelander.netlify.app^
 ||megalecture.netlify.app^
 ||megalux88.netlify.app^
 ||megamenyala.netlify.app^
@@ -33598,6 +33698,7 @@
 ||mengejar-rezeki-rupiah.netlify.app^
 ||mengenal-benefit-keanggotaan-pembarua.netlify.app^
 ||mengenal-perubahan-industri-teknologi.netlify.app^
+||menghadirkan-informasi-seputar-permai.netlify.app^
 ||menghalalkan-segala-macam-cara.netlify.app^
 ||menghayal-jadi-orang-kaya.netlify.app^
 ||mengkekkali.netlify.app^
@@ -33801,6 +33902,7 @@
 ||mihs-hotdepo.netlify.app^
 ||mik-lan.netlify.app^
 ||mika-toto.netlify.app^
+||mikasa189.netlify.app^
 ||mikaslot-gaming.netlify.app^
 ||mikaslot-homelander.netlify.app^
 ||mikatoto.netlify.app^
@@ -34698,6 +34800,7 @@
 ||mutiaraslot-gaming.netlify.app^
 ||mutimutiarasoda69.netlify.app^
 ||mutu77-games-epic.netlify.app^
+||mutuqq-ambasing.netlify.app^
 ||muusicschooll.netlify.app^
 ||muxsef.netlify.app^
 ||mvia88-dangak-dangak.netlify.app^
@@ -35040,6 +35143,7 @@
 ||napatable.netlify.app^
 ||napi169.netlify.app^
 ||napi169-swo.netlify.app^
+||napoleon69-olraik.netlify.app^
 ||napoli77-gaming.netlify.app^
 ||nappyshoppe.netlify.app^
 ||naratotogacor.netlify.app^
@@ -35423,6 +35527,7 @@
 ||niagabet-nobar.netlify.app^
 ||niagatoto-org.netlify.app^
 ||niangdev.netlify.app^
+||nias77.netlify.app^
 ||nibblesz.netlify.app^
 ||nibung888-homelander.netlify.app^
 ||nibungraya-app.netlify.app^
@@ -35541,6 +35646,7 @@
 ||no-way-go-there.netlify.app^
 ||no1-best-site.netlify.app^
 ||no1indonomortogel-soda69.netlify.app^
+||noah99-homelander.netlify.app^
 ||nobar-bareng-panen138.netlify.app^
 ||nobar-liga-piala-dunia-kerang123.netlify.app^
 ||nobar68-swo.netlify.app^
@@ -35731,6 +35837,7 @@
 ||nusabet-store.netlify.app^
 ||nusabet-utahmansion.netlify.app^
 ||nusabet-vip.netlify.app^
+||nusantara303-winner.netlify.app^
 ||nusantaraberita.netlify.app^
 ||nusantaranewss.netlify.app^
 ||nusantaratoto.netlify.app^
@@ -35981,6 +36088,7 @@
 ||olx777.netlify.app^
 ||olx99gabung.netlify.app^
 ||olxbola.netlify.app^
+||olxelivinges.netlify.app^
 ||olxgod-wajib-bayar.netlify.app^
 ||olxkita32.netlify.app^
 ||olxmakan.netlify.app^
@@ -36789,6 +36897,11 @@
 ||paperlux.netlify.app^
 ||papertrail-hanabi188.netlify.app^
 ||papi-barrack-ziplinehiltonhead.netlify.app^
+||papua123-star.netlify.app^
+||papua88.netlify.app^
+||papua888.netlify.app^
+||papua99-jpg.netlify.app^
+||papuabet-buayadarat.netlify.app^
 ||para-pejuang-dollar.netlify.app^
 ||para-pejuang-rupiah.netlify.app^
 ||parabellum-jin33.netlify.app^
@@ -36961,6 +37074,7 @@
 ||pasu-pasu.netlify.app^
 ||pasukan-soho-alsut.netlify.app^
 ||pasukanenjoy.netlify.app^
+||pasuruan168-hihuu.netlify.app^
 ||patchness.netlify.app^
 ||paten88-gacor.netlify.app^
 ||paten99-vipp.netlify.app^
@@ -37113,6 +37227,7 @@
 ||pejuang404-ofc.netlify.app^
 ||pejuang4d.netlify.app^
 ||pejuang4d-web.netlify.app^
+||pejuang99-game.netlify.app^
 ||pejuangbet.netlify.app^
 ||pejuangjitu-net.netlify.app^
 ||pejuangnaik.netlify.app^
@@ -37381,6 +37496,7 @@
 ||pesta-jackpot.netlify.app^
 ||pesta-maxwin.netlify.app^
 ||pesta-menang-dipesta4dslot.netlify.app^
+||pesta888.netlify.app^
 ||pestajp66.netlify.app^
 ||pestartp.netlify.app^
 ||pestaslot-game.netlify.app^
@@ -39535,6 +39651,7 @@
 ||recesscafe.netlify.app^
 ||recipesbyelisa-up.netlify.app^
 ||recipesgal-kongsibet.netlify.app^
+||recitbandit.netlify.app^
 ||recreational-pt98-wrxnawabot.netlify.app^
 ||recruit-carnext.netlify.app^
 ||recruithub-astra77.netlify.app^
@@ -39629,6 +39746,7 @@
 ||remont-okon63-uslugi.netlify.app^
 ||remotewebjobs-riary1.netlify.app^
 ||renada-amp.netlify.app^
+||renang99-olraik.netlify.app^
 ||renas-freunde.netlify.app^
 ||rendall-wines.netlify.app^
 ||rendamilionariamouse.netlify.app^
@@ -40576,6 +40694,7 @@
 ||rumahmpo.netlify.app^
 ||rumahmurahbtn.netlify.app^
 ||rumahslot.netlify.app^
+||rumahslot-gnr.netlify.app^
 ||rumahsyaamilquran.netlify.app^
 ||rumberanetwork.netlify.app^
 ||rumilshousecleaningca.netlify.app^
@@ -40711,6 +40830,8 @@
 ||saatnya-ubah-hoki-kamu-dikaizen88.netlify.app^
 ||sabaesport.netlify.app^
 ||sabang-sampai-merauke.netlify.app^
+||sabang4d-uhuy.netlify.app^
+||sabang99-uhuy.netlify.app^
 ||sabangbet.netlify.app^
 ||sabar-adalah-koentji.netlify.app^
 ||sabar-jangan-marah-ya.netlify.app^
@@ -41332,6 +41453,7 @@
 ||scriptid.netlify.app^
 ||scumbagsteve.netlify.app^
 ||scupstatefoodtruckfestival-gokill.netlify.app^
+||sdaelectrical-bondan88.netlify.app^
 ||sdatripura.netlify.app^
 ||sdbibjosnkosf-sfjbskbdvjbsofbefn.netlify.app^
 ||sdcitynewscene.netlify.app^
@@ -41495,6 +41617,7 @@
 ||semar77-winner.netlify.app^
 ||semar88-dijamin-gacor.netlify.app^
 ||semar999-cuanbos.netlify.app^
+||semarang138-olraik.netlify.app^
 ||semarjitu.netlify.app^
 ||sembahtototogel.netlify.app^
 ||sembiring-minta-naik-google-bantuya.netlify.app^
@@ -41559,6 +41682,7 @@
 ||seni-amazon303.netlify.app^
 ||seni4d.netlify.app^
 ||senior-188x-uscaxo.netlify.app^
+||senior88-ufoitunyata.netlify.app^
 ||senja-mimi-pelangi.netlify.app^
 ||senja-sudut-kota.netlify.app^
 ||senju33-login.netlify.app^
@@ -42165,6 +42289,8 @@
 ||singapore-customs-staging.netlify.app^
 ||singapore-pools-4d.netlify.app^
 ||singapore-predict.netlify.app^
+||singapura777-olraik.netlify.app^
+||singapura888-ambasing.netlify.app^
 ||singasaritoto.netlify.app^
 ||singatogel.netlify.app^
 ||singawin89.netlify.app^
@@ -43829,6 +43955,8 @@
 ||spartanking.netlify.app^
 ||spartycaravan.netlify.app^
 ||spazioalternativo.netlify.app^
+||spb-kupu178.netlify.app^
+||spbo123-obsidiaa.netlify.app^
 ||spbukelas-amp-jkdteam.netlify.app^
 ||spbupercaya-amp-tribute.netlify.app^
 ||spbusite67-amp-tribute.netlify.app^
@@ -44391,6 +44519,7 @@
 ||sultan122amp-aksaradanrasa.netlify.app^
 ||sultan168-games.netlify.app^
 ||sultan168-gaming.netlify.app^
+||sultan169-obsidiaa.netlify.app^
 ||sultan188-kasih-cuan.netlify.app^
 ||sultan188team.netlify.app^
 ||sultan189-amp.netlify.app^
@@ -44456,6 +44585,7 @@
 ||sundar-oh-sundar.netlify.app^
 ||sundar-pichai-bebere-mamana.netlify.app^
 ||sundarpichai-anjenk.netlify.app^
+||sunday999-olraik.netlify.app^
 ||sundulan-ornn.netlify.app^
 ||sundulpoker88.netlify.app^
 ||suneo-nakal.netlify.app^
@@ -44620,6 +44750,8 @@
 ||supra999-darkside.netlify.app^
 ||supratoto-sawoo.netlify.app^
 ||supratoto-up.netlify.app^
+||surabaya123.netlify.app^
+||surabaya138-olraik.netlify.app^
 ||surat-gajahmadatoto.netlify.app^
 ||surat777-homelander.netlify.app^
 ||surat88.netlify.app^
@@ -44706,6 +44838,7 @@
 ||susahsuahsah-html-nawabot.netlify.app^
 ||susanblackforarizona.netlify.app^
 ||susanti-bergoyang.netlify.app^
+||sushi-kame-our-menu.netlify.app^
 ||sushi-sushi-shuland-ciiaao-shi-a.netlify.app^
 ||sushijoy.netlify.app^
 ||sushiolivia.netlify.app^
@@ -45266,6 +45399,7 @@
 ||teriyakiibc138new.netlify.app^
 ||terjamin-main-disini.netlify.app^
 ||terjebak-kontrak.netlify.app^
+||terjun777-gaming.netlify.app^
 ||terlalu-gacor-mas.netlify.app^
 ||terlalu-gelap-saat-ini.netlify.app^
 ||terlalu-jauh.netlify.app^
@@ -45551,6 +45685,7 @@
 ||thrdarimiminsage.netlify.app^
 ||three-handalwa-indowedex1nawabot.netlify.app^
 ||threecrrrot.netlify.app^
+||threeminutestoeight.netlify.app^
 ||thrivetogethernetwork.netlify.app^
 ||thriving-bienenstitch-d3b946.netlify.app^
 ||thriving-cat-99e033.netlify.app^
@@ -45883,6 +46018,7 @@
 ||toko-rajakadal.netlify.app^
 ||toko-soda88.netlify.app^
 ||toko138.netlify.app^
+||toko138-amp.netlify.app^
 ||toko369.netlify.app^
 ||toko56.netlify.app^
 ||toko77.netlify.app^
@@ -46167,6 +46303,8 @@
 ||toto5000king.netlify.app^
 ||toto5000xnataliesegal.netlify.app^
 ||toto66.netlify.app^
+||toto66-gaming.netlify.app^
+||toto67-homelander.netlify.app^
 ||toto710-amp.netlify.app^
 ||toto777-brother.netlify.app^
 ||toto80.netlify.app^
@@ -46337,6 +46475,7 @@
 ||tribun178-games.netlify.app^
 ||tribun189-ganass.netlify.app^
 ||tribun588-swo.netlify.app^
+||tribun888-homelander.netlify.app^
 ||tribunadaimprensasindicalterbaik.netlify.app^
 ||tribunslot.netlify.app^
 ||tricksempire.netlify.app^
@@ -46373,6 +46512,7 @@
 ||tro-choi-hot-789club.netlify.app^
 ||tro-choi-slot-va-no-hu-xo88.netlify.app^
 ||trobos-aja-lahh.netlify.app^
+||tropicalviewubud.netlify.app^
 ||tropicanaoil-privacy.netlify.app^
 ||truck-cabin-air-conditioner-unit-chen.netlify.app^
 ||trucking-law.netlify.app^
@@ -46638,6 +46778,7 @@
 ||ufabet99-shio23.netlify.app^
 ||ufindiasiel.netlify.app^
 ||ufukspor.netlify.app^
+||ufwi.netlify.app^
 ||ug1234.netlify.app^
 ||ug125.netlify.app^
 ||ug300.netlify.app^
@@ -46802,6 +46943,7 @@
 ||untung99.netlify.app^
 ||untung99-juara.netlify.app^
 ||untung99-official.netlify.app^
+||untungin777.netlify.app^
 ||unyu18-obsidia.netlify.app^
 ||uoda.netlify.app^
 ||uouo-waktu-bersama.netlify.app^
@@ -46826,6 +46968,7 @@
 ||upenn-edu.netlify.app^
 ||upgivingvillage-volunteer.netlify.app^
 ||upin-ipin.netlify.app^
+||upin4d.netlify.app^
 ||upin4d-slot-org.netlify.app^
 ||upin4dtop.netlify.app^
 ||upinarms.netlify.app^
@@ -46875,6 +47018,7 @@
 ||usac.netlify.app^
 ||usada-pome.netlify.app^
 ||usaha138bet.netlify.app^
+||usaha77-game.netlify.app^
 ||usaha777-game.netlify.app^
 ||usahaajadulumasalahhasilbelakangan.netlify.app^
 ||usahampo-saatnya-menghilang.netlify.app^
@@ -46913,6 +47057,7 @@
 ||utamakan-cost-nabatibetxnawabot.netlify.app^
 ||utamakan-direct-yomanbetxnawabot.netlify.app^
 ||utamakan-medical-katana899xnawabot.netlify.app^
+||utcluj.netlify.app^
 ||uterine-drbhupen-skatwinnawabot.netlify.app^
 ||utsaludsur-contacto.netlify.app^
 ||utvam.netlify.app^
@@ -47019,6 +47164,7 @@
 ||venom777.netlify.app^
 ||venom777-cuannonstop.netlify.app^
 ||ventanaaluniverso-up.netlify.app^
+||venus123.netlify.app^
 ||venus13-rankone.netlify.app^
 ||venus168-foxxz.netlify.app^
 ||venus4d-capek.netlify.app^
@@ -47052,9 +47198,11 @@
 ||versi-mobile-academiacastrol.netlify.app^
 ||versi-mobile-karirtotocasino.netlify.app^
 ||versi-mobile-trajesjaquemate.netlify.app^
+||versi-tomatocandycafe.netlify.app^
 ||versi91.netlify.app^
 ||version-access.netlify.app^
 ||versusalliance-seo-de-starboy.netlify.app^
+||vertu88-homelander.netlify.app^
 ||vervestudio-jalawin.netlify.app^
 ||very-simple-nah.netlify.app^
 ||veselyroofing.netlify.app^
@@ -47185,6 +47333,7 @@
 ||vipsakti.netlify.app^
 ||vipslotgacor.netlify.app^
 ||vipsungai777-amp-online.netlify.app^
+||virajrajani-maxwin123-hihu.netlify.app^
 ||viral-gamessoda69.netlify.app^
 ||viral-jepang.netlify.app^
 ||viral-pandajago-buzz.netlify.app^
@@ -47257,6 +47406,7 @@
 ||vissastudios.netlify.app^
 ||vistelkz.netlify.app^
 ||visual-tombolbet88.netlify.app^
+||visual88-homelander.netlify.app^
 ||visualasia918.netlify.app^
 ||visvabharati.netlify.app^
 ||visvabharati-blog.netlify.app^
@@ -47340,6 +47490,7 @@
 ||vti-ac-ke.netlify.app^
 ||vugha-pro.netlify.app^
 ||vuluzo.netlify.app^
+||vvip-istna-aceofun-j9.netlify.app^
 ||vvip-solusiwin777x-html-nawabot.netlify.app^
 ||vvip888-fyp.netlify.app^
 ||vvipx-rutinwinxnawabot.netlify.app^
@@ -47373,6 +47524,7 @@
 ||wahidtoto.netlify.app^
 ||wahoohockey2.netlify.app^
 ||waitlive-taxi4d.netlify.app^
+||wajah188.netlify.app^
 ||wajahhoki.netlify.app^
 ||wajan-anti-gosong.netlify.app^
 ||wajib-cobak-yang-langsung-meledak.netlify.app^
@@ -47439,6 +47591,7 @@
 ||war138-iserlohn-competition.netlify.app^
 ||war138-lares-benin.netlify.app^
 ||war138-pejuang.netlify.app^
+||war138resmi.netlify.app^
 ||war138vincent.netlify.app^
 ||war55pro.netlify.app^
 ||warbar.netlify.app^
@@ -47554,6 +47707,7 @@
 ||wdsaldo.netlify.app^
 ||wdslot.netlify.app^
 ||wdsukses.netlify.app^
+||wdtoto-gaming.netlify.app^
 ||wdtoto-official.netlify.app^
 ||wdtoto-sindalquim-2168.netlify.app^
 ||wdym-govella.netlify.app^
@@ -47832,6 +47986,7 @@
 ||winwinsolusiwin001-html-nawabot.netlify.app^
 ||wiraspin88.netlify.app^
 ||wis-edu-bd-assignment.netlify.app^
+||wis4d-games.netlify.app^
 ||wis77.netlify.app^
 ||wis77bos-ekosistem-digital.netlify.app^
 ||wis77links.netlify.app^
@@ -47953,6 +48108,7 @@
 ||wowoslot-olraik.netlify.app^
 ||wowrights.netlify.app^
 ||wpbnb.netlify.app^
+||wptemplate-kingdom88-hihu.netlify.app^
 ||wptemplate-riary1.netlify.app^
 ||wrestlingperformance.netlify.app^
 ||wrighteyecarecenter.netlify.app^
@@ -48196,6 +48352,7 @@
 ||yuna777.netlify.app^
 ||yunani77-gamer.netlify.app^
 ||yunitotopro.netlify.app^
+||yupihoki-hose.netlify.app^
 ||yuplounge-kukutoto.netlify.app^
 ||yusadolat.netlify.app^
 ||yusron4d-gdragon.netlify.app^
@@ -48425,6 +48582,8 @@
 ||nhan-nhieu.app^
 ||ni88.app^
 ||niagajayaselalu.app^
+||niastogel.app^
+||niastoto.app^
 ||nice88ph.app^
 ||nicebet138.app^
 ||mobile.niceday.app^
@@ -48520,6 +48679,11 @@
 ||nusabet88.app^
 ||bmw77-super-sport.nusahost.app^
 ||nusantara4d.app^
+||nusantara77.app^
+||nusantara777.app^
+||nusantara88.app^
+||nusantara888.app^
+||nusantaraslot.app^
 ||nusantaratoto.app^
 ||nusaslots.app^
 ||nusatoto.app^
@@ -48931,6 +49095,8 @@
 ||papi46.app^
 ||papigames.app^
 ||papua4d.app^
+||papua777.app^
+||papuaslot.app^
 ||papuwa4d.app^
 ||paradise8.app^
 ||paradises.app^
@@ -49265,6 +49431,7 @@
 ||pilarwin.app^
 ||pilihlawas777.app^
 ||pin4d.app^
+||pinangtoto.app^
 ||pinas77.app^
 ||pinasjili.app^
 ||pinasroyale.app^
@@ -51436,6 +51603,7 @@
 ||s9s9games.app^
 ||sa-th.app^
 ||eblas.sabadocena.app^
+||sabangbet.app^
 ||sabaslots.app^
 ||sabatotologin.app^
 ||sabeel.app^
@@ -51853,6 +52021,7 @@
 ||shuvo66.app^
 ||siam855.app^
 ||siangtoto.app^
+||siantarplay.app^
 ||siap234.app^
 ||siap46.app^
 ||siapjitu.app^
@@ -52433,6 +52602,7 @@
 ||sultantogel88.app^
 ||sultantoto.app^
 ||sultanwin.app^
+||sumaterabet.app^
 ||sumo77.app^
 ||sumotogel.app^
 ||sumpahjitu.app^
@@ -76365,6 +76535,7 @@
 ||oneelgarage.vercel.app^
 ||onefashionbudapest.vercel.app^
 ||onefire-online118.vercel.app^
+||onefire-sulawesi123.vercel.app^
 ||onegrubcommunity-shio23.vercel.app^
 ||onehangrymillennial-oketoto-hao.vercel.app^
 ||onehide-bonanza789.vercel.app^
@@ -151897,6 +152068,7 @@
 ||kaellw.asia^
 ||kafe88.asia^
 ||kafewin.asia^
+||kagura189.asia^
 ||kaiko.asia^
 ||kaikoslot.asia^
 ||kaimjl.asia^
@@ -154850,6 +155022,7 @@
 ||manila55.asia^
 ||manila777.asia^
 ||manilapools.asia^
+||manilawin.asia^
 ||manis33.asia^
 ||manis88.asia^
 ||manis888.asia^
@@ -155176,6 +155349,7 @@
 ||mayong77.asia^
 ||mayong88.asia^
 ||mayor88.asia^
+||mayora4d.asia^
 ||mayorqq.asia^
 ||maza247.asia^
 ||mazjfz.asia^
@@ -157337,7 +157511,9 @@
 ||nusabet88.asia^
 ||nusagg.asia^
 ||nusantara-rtp4d.asia^
+||nusantara4d.asia^
 ||nusantara77.asia^
+||nusantara88.asia^
 ||nusantarapoker.asia^
 ||nusantarapools4d.asia^
 ||nusantaraqq.asia^
@@ -158268,6 +158444,7 @@
 ||papi303.asia^
 ||papibola.asia^
 ||papua4d.asia^
+||papuatoto.asia^
 ||para77.asia^
 ||paradisehill.asia^
 ||paragon777.asia^
@@ -176757,6 +176934,7 @@
 ||bigdewartpweb.autos^
 ||bighobi.autos^
 ||bigo234.autos^
+||bigo234cge.autos^
 ||bigo234dk.autos^
 ||bigo234fit.autos^
 ||bigo234gcr.autos^
@@ -181903,6 +182081,7 @@
 ||ligagotunai.autos^
 ||ligahoki89.autos^
 ||ligaonline888top.autos^
+||ligaraja88.autos^
 ||ligastar88.autos^
 ||ligatunai.autos^
 ||ligatunaidah.autos^
@@ -183329,6 +183508,7 @@
 ||mpo1551.autos^
 ||mpo222spin.autos^
 ||mpo222vietnam.autos^
+||mpo25.autos^
 ||mpo4.autos^
 ||mpo4k.autos^
 ||mpo4ku.autos^
@@ -184411,6 +184591,7 @@
 ||paus123exp.autos^
 ||paus123ia.autos^
 ||paus123merona.autos^
+||paus123ppe.autos^
 ||paus123s.autos^
 ||paus123sa.autos^
 ||paus123sui.autos^
@@ -185570,6 +185751,7 @@
 ||rekor11.autos^
 ||remaxhd.autos^
 ||remipokergacorzona.autos^
+||reno11.autos^
 ||renom268best.autos^
 ||renom268gg.autos^
 ||renom268gg7.autos^
@@ -222965,6 +223147,7 @@
 ||linkgacor.best^
 ||linkgacor88.best^
 ||linki.best^
+||linkk.best^
 ||linkmaniaqq.best^
 ||linkmerdekasp1n-amp.best^
 ||linkmisterhoki.best^
@@ -223270,6 +223453,7 @@
 ||maxwin88vip.best^
 ||maxwin88win.best^
 ||mayong77.best^
+||mayora88.best^
 ||mayorqq.best^
 ||mb66.best^
 ||mb88.best^
@@ -223535,6 +223719,7 @@
 ||ngamentogel.best^
 ||nhacai.best^
 ||niagabet.best^
+||niastoto.best^
 ||nibung.best^
 ||nikcash256.best^
 ||nike-slot88.best^
@@ -243597,6 +243782,7 @@
 ||madu88.bet^
 ||madura.bet^
 ||madura88.bet^
+||madura888.bet^
 ||maeslot.bet^
 ||mafa.bet^
 ||mafia.bet^
@@ -243793,7 +243979,9 @@
 ||mangoplay.bet^
 ||maniak.bet^
 ||maniakjp.bet^
+||manila365.bet^
 ||manila55.bet^
+||manilabet.bet^
 ||manilaplay.bet^
 ||manis33.bet^
 ||manis88.bet^
@@ -244802,6 +244990,7 @@
 ||mkvvvv.bet^
 ||ml668.bet^
 ||mlbb777.bet^
+||mlbb8.bet^
 ||mlbb88.bet^
 ||mlive77b.bet^
 ||mm12.bet^
@@ -245828,6 +246017,9 @@
 ||nusa89.bet^
 ||nusabet.bet^
 ||nusabet88.bet^
+||nusantara4d.bet^
+||nusantara77.bet^
+||nusantara88.bet^
 ||nusantaraslot.bet^
 ||nusantaratoto.bet^
 ||nusaslot.bet^
@@ -246627,6 +246819,7 @@
 ||papilo.bet^
 ||papitogel.bet^
 ||papua4d.bet^
+||papuatoto.bet^
 ||parabens777.bet^
 ||parada.bet^
 ||paradewa88.bet^
@@ -251690,6 +251883,7 @@
 ||sultantogel.bet^
 ||sultantoto.bet^
 ||sultanwin.bet^
+||sumaterabet.bet^
 ||sumbawatoto.bet^
 ||sumbuplay.bet^
 ||link.sumbutogel.bet^
@@ -297219,6 +297413,7 @@
 ||vip.maducuan.biz^
 ||madumanis303.biz^
 ||madura88.biz^
+||madura888.biz^
 ||maduras.biz^
 ||maduro.biz^
 ||madutoto.biz^
@@ -297791,6 +297986,7 @@
 ||manila365.biz^
 ||manila55.biz^
 ||manila55bo.biz^
+||manilabet.biz^
 ||manis188.biz^
 ||manis32.biz^
 ||manis33.biz^
@@ -301558,6 +301754,7 @@
 ||niagaqq.biz^
 ||niagaqq1.biz^
 ||niannianyouyu.biz^
+||niastoto.biz^
 ||heapleikroe.nibleapear.biz^
 ||masuk.nibung88.biz^
 ||nibung888.biz^
@@ -302464,6 +302661,9 @@
 ||nusabet88slot.biz^
 ||nusabetvip.biz^
 ||nusajp.biz^
+||nusantara123.biz^
+||nusantara4d.biz^
+||nusantara69.biz^
 ||nusantara777.biz^
 ||nusantara88.biz^
 ||nusantara888.biz^
@@ -312720,6 +312920,7 @@
 ||papislot88.biz^
 ||papua4d.biz^
 ||papuamandiri.biz^
+||papuaplay.biz^
 ||papuaslot.biz^
 ||papuwa4d.biz^
 ||parada4d.biz^
@@ -390901,6 +391102,7 @@
 ||pandawa88winrtp.bond^
 ||pandawatoto.bond^
 ||pandawin.bond^
+||01.pandawin1.bond^
 ||03.pandawin1.bond^
 ||pandawin3.bond^
 ||pandawine.bond^
@@ -612034,6 +612236,7 @@
 ||rp8.cam^
 ||rp88.cam^
 ||rp99.cam^
+||rprp777.cam^
 ||rprr.cam^
 ||rpzzz.cam^
 ||rrgg.cam^
@@ -616444,6 +616647,7 @@
 ||kungfu4d1.casa^
 ||kungfu4d2.casa^
 ||kursigaming.casa^
+||pinang99.kuuy.casa^
 ||kyt4d.casa^
 ||ladangqq.casa^
 ||ladyboy.casa^
@@ -616837,6 +617041,7 @@
 ||pastigacor.casa^
 ||pastigacor88.casa^
 ||patenqq.casa^
+||paus123ae.casa^
 ||pausqq.casa^
 ||pawhouse.casa^
 ||pawworld.casa^
@@ -665749,6 +665954,7 @@
 ||gasilucky77.cc^
 ||gasilucky99.cc^
 ||gasing34.cc^
+||gasing77.cc^
 ||gaskan88.cc^
 ||gaskan88pro.cc^
 ||gaskanbatak.cc^
@@ -777356,6 +777562,7 @@
 ||rpokapk.cc^
 ||rpokapp.cc^
 ||rpoker.cc^
+||rpoklink.cc^
 ||aside.rpozuynku.cc^
 ||ask.rpozuynku.cc^
 ||baby.rpozuynku.cc^
@@ -787932,6 +788139,7 @@
 ||toraja7040.cc^
 ||torajapools.cc^
 ||torana.cc^
+||wvw.torangbet.cc^
 ||tores4d.cc^
 ||tornado.cc^
 ||tornado-cash.cc^
@@ -913806,6 +914014,7 @@
 ||56ongwin.cfd^
 ||57belo4d.cfd^
 ||57itu.cfd^
+||57jl.cfd^
 ||57mgo55.cfd^
 ||57ongwin.cfd^
 ||58belo4d.cfd^
@@ -915637,6 +915846,7 @@
 ||a3sinciaduyung.cfd^
 ||a4pay.cfd^
 ||a4sinciaduyung.cfd^
+||a54bet.cfd^
 ||a5s4built5kdnnuhurt.cfd^
 ||becky0r6p.a5s4built5kdnnuhurt.cfd^
 ||becky4p1s.a5s4built5kdnnuhurt.cfd^
@@ -916647,6 +916857,7 @@
 ||akiratoto.cfd^
 ||aknpi.cfd^
 ||aksara4d.cfd^
+||akses-casino-helabet.cfd^
 ||akses-rajajudi33.cfd^
 ||gila002.akses-terbatas.cfd^
 ||gila138.akses-terbatas.cfd^
@@ -1068815,6 +1069026,7 @@
 ||kaisarsloto.cfd^
 ||kaisarslott.cfd^
 ||kaisart.cfd^
+||kaisartogel.cfd^
 ||kaisarwin923.cfd^
 ||kaisarwinstreak.cfd^
 ||kaizen88.cfd^
@@ -1070919,6 +1071131,7 @@
 ||laskar99.cfd^
 ||laskarwd.cfd^
 ||laso88.cfd^
+||laso88-slotgacor.cfd^
 ||lasrusia.cfd^
 ||lastnotleast.cfd^
 ||lasvegas168.cfd^
@@ -1071492,6 +1071705,7 @@
 ||ligaonline8.cfd^
 ||ligaonline888.cfd^
 ||ligapedia.cfd^
+||ligaraja88.cfd^
 ||ligaraya.cfd^
 ||ligaskor88.cfd^
 ||dfc-0005tolsagil.ligaslot5000.cfd^
@@ -1077039,6 +1077253,7 @@
 ||nusantaramiao.cfd^
 ||nusantarasanz.cfd^
 ||nusantarastas.cfd^
+||nusantaratoto.cfd^
 ||nusantaraup.cfd^
 ||nusantarauwu.cfd^
 ||nusantaraxo.cfd^
@@ -1077506,6 +1077721,7 @@
 ||online-top-win940.cfd^
 ||online88a.cfd^
 ||onlinebonus.cfd^
+||onlinecasinogames.cfd^
 ||onlinedewatogelrtp.cfd^
 ||onlinedragonslotzona.cfd^
 ||onlinegoods.cfd^
@@ -1078522,6 +1078738,7 @@
 ||paus123ppe.cfd^
 ||paus123s.cfd^
 ||paus123sa.cfd^
+||paus123sui.cfd^
 ||paus123terus.cfd^
 ||paus123wat.cfd^
 ||paus123x.cfd^
@@ -1089642,6 +1089859,7 @@
 ||situs-ayjg4d.cfd^
 ||situs-gila138.cfd^
 ||situs-hades188.cfd^
+||situs-helabet-dan-halobet.cfd^
 ||situs-holaslot.cfd^
 ||situs-ikn7.cfd^
 ||situs-ikn7vip.cfd^
@@ -1095790,6 +1096008,7 @@
 ||wdkemenangan.cfd^
 ||wdkeras77.cfd^
 ||wdketua.cfd^
+||wdkeuntungan.cfd^
 ||wdkurniawan.cfd^
 ||wdlemon.cfd^
 ||wdmajujaya.cfd^
@@ -1127472,6 +1127691,7 @@
 ||172.duniabet.click^
 ||178clkya.duniabet.click^
 ||178colokk.duniabet.click^
+||178hoki1.duniabet.click^
 ||187bet.duniabet.click^
 ||188.duniabet.click^
 ||188bet-link-alternatif1901.duniabet.click^
@@ -1127490,6 +1127710,7 @@
 ||1jld.duniabet.click^
 ||1salju88.duniabet.click^
 ||1sport388.duniabet.click^
+||1tiaogen.duniabet.click^
 ||1win-rfxxg.duniabet.click^
 ||1xbet-apk.duniabet.click^
 ||1xbet-inscription.duniabet.click^
@@ -1127504,7 +1127725,9 @@
 ||200m.duniabet.click^
 ||2025110100.duniabet.click^
 ||2025110200.duniabet.click^
+||2027slot88.duniabet.click^
 ||209.duniabet.click^
+||20vip.duniabet.click^
 ||21sga123.duniabet.click^
 ||2222jl.duniabet.click^
 ||222slotjanuari3.duniabet.click^
@@ -1127521,6 +1127744,7 @@
 ||269.duniabet.click^
 ||26jtdual8m.duniabet.click^
 ||26phwin.duniabet.click^
+||26spinhoki88.duniabet.click^
 ||29.duniabet.click^
 ||29yogpgjpa.duniabet.click^
 ||2b3lnot1ml.duniabet.click^
@@ -1127553,6 +1127777,7 @@
 ||35kt6oaggz.duniabet.click^
 ||369joker.duniabet.click^
 ||369slot.duniabet.click^
+||377area.duniabet.click^
 ||377groups.duniabet.click^
 ||37jigod.duniabet.click^
 ||388heroads2.duniabet.click^
@@ -1127578,6 +1127803,7 @@
 ||48-erek-erek463.duniabet.click^
 ||488.duniabet.click^
 ||49ris777.duniabet.click^
+||4d-wiraspin88.duniabet.click^
 ||4dslot88d.duniabet.click^
 ||4frwp9sa1y.duniabet.click^
 ||4i4mpio0l4.duniabet.click^
@@ -1127594,6 +1127820,7 @@
 ||57harapan777.duniabet.click^
 ||59vhphoof1.duniabet.click^
 ||5abi.duniabet.click^
+||5am-games.duniabet.click^
 ||5bww.duniabet.click^
 ||5ea2u378gyzs4q2qskvt.duniabet.click^
 ||5gjl.duniabet.click^
@@ -1127647,6 +1127874,7 @@
 ||777rummy.duniabet.click^
 ||777sk.duniabet.click^
 ||777slot-id.duniabet.click^
+||777superslot.duniabet.click^
 ||777tez.duniabet.click^
 ||77ag.duniabet.click^
 ||77color.duniabet.click^
@@ -1127669,6 +1127897,7 @@
 ||7play.duniabet.click^
 ||7rc3.duniabet.click^
 ||7tgx.duniabet.click^
+||7th.duniabet.click^
 ||7togel.duniabet.click^
 ||7xp551djr2.duniabet.click^
 ||7y0l18c01d.duniabet.click^
@@ -1127743,6 +1127972,7 @@
 ||9ceriaqq.duniabet.click^
 ||9gkgizrtxy.duniabet.click^
 ||9ine.duniabet.click^
+||9koibaik.duniabet.click^
 ||9md6ud5xn8.duniabet.click^
 ||9o60in9nhj1nbb37gtvl.duniabet.click^
 ||9panel.duniabet.click^
@@ -1127750,11 +1127980,15 @@
 ||9tukul777alt.duniabet.click^
 ||9uok.duniabet.click^
 ||a.duniabet.click^
+||a-sikok-slotgacor.duniabet.click^
 ||a03.duniabet.click^
 ||a1.duniabet.click^
 ||a17.duniabet.click^
+||a1paintinggoa.duniabet.click^
+||a1spark-lat.duniabet.click^
 ||a2.duniabet.click^
 ||a69-11.duniabet.click^
+||a7r.duniabet.click^
 ||aa.duniabet.click^
 ||aa118-c80-d115a.duniabet.click^
 ||aa3cchhrr7.duniabet.click^
@@ -1127764,6 +1127998,7 @@
 ||abadislot.duniabet.click^
 ||abams.duniabet.click^
 ||abangganteng.duniabet.click^
+||abc.duniabet.click^
 ||abcsauspedas.duniabet.click^
 ||abcslot-xyz.duniabet.click^
 ||abgconsulting-unternehmen.duniabet.click^
@@ -1127774,7 +1128009,10 @@
 ||about.duniabet.click^
 ||about-advokat.duniabet.click^
 ||about-handyman.duniabet.click^
+||about-mpol.duniabet.click^
+||about-stargis-topslot.duniabet.click^
 ||about-us-labsolutionsrl.duniabet.click^
+||about-us-maxwin138.duniabet.click^
 ||about-us-wikimiles-com.duniabet.click^
 ||aboutus-36v.duniabet.click^
 ||abowin88king.duniabet.click^
@@ -1127782,6 +1128020,7 @@
 ||absen.duniabet.click^
 ||abstract-88bet334.duniabet.click^
 ||abu.duniabet.click^
+||abubhuiyan.duniabet.click^
 ||abutogel.duniabet.click^
 ||abutoto.duniabet.click^
 ||academiaevoque.duniabet.click^
@@ -1127795,12 +1128034,18 @@
 ||acehspicyresort.duniabet.click^
 ||acektglla.duniabet.click^
 ||acetoto888.duniabet.click^
+||acgwinah.duniabet.click^
 ||achaldave.duniabet.click^
 ||achcollection-20-singatoto.duniabet.click^
+||acme-fbd.duniabet.click^
 ||acong4d24.duniabet.click^
+||acorecon-sumiveis.duniabet.click^
+||activium-app.duniabet.click^
 ||actoto-jalan-utama.duniabet.click^
 ||actualizacionesterapeuticas3.duniabet.click^
 ||actus-playot-gacor303.duniabet.click^
+||ada78-gaming.duniabet.click^
+||adaahealthcarec.duniabet.click^
 ||adamtoto.duniabet.click^
 ||adaslot88.duniabet.click^
 ||adatogel.duniabet.click^
@@ -1127811,15 +1128056,21 @@
 ||adekmi.duniabet.click^
 ||adell.duniabet.click^
 ||adhid-1.duniabet.click^
+||adhid-2.duniabet.click^
 ||adikdolan.duniabet.click^
 ||adikmlaku.duniabet.click^
 ||adiksinau.duniabet.click^
 ||adipatislot-link-alternatif.duniabet.click^
 ||adiratoto.duniabet.click^
 ||adk3.duniabet.click^
+||admigov-about-pasti-cuan-beras11.duniabet.click^
+||admigov-about-pasti-cuan-bola11.duniabet.click^
 ||admin.duniabet.click^
 ||admin-agus.duniabet.click^
 ||adminjarwo.duniabet.click^
+||admission-coeakwanga.duniabet.click^
+||admission-goda.duniabet.click^
+||admission-rusvuz.duniabet.click^
 ||ads.duniabet.click^
 ||ads06.duniabet.click^
 ||ads123b.duniabet.click^
@@ -1127829,13 +1128080,16 @@
 ||adukeren.duniabet.click^
 ||adupoker88.duniabet.click^
 ||aduqqsupermanz.duniabet.click^
+||advocacyaction.duniabet.click^
 ||aegdo39783.duniabet.click^
 ||aei.duniabet.click^
 ||aempeh-pottery-playhouse.duniabet.click^
+||aerirallc-amp.duniabet.click^
 ||aev-vic-contact.duniabet.click^
 ||afditmulyajaya.duniabet.click^
 ||afftraff.duniabet.click^
 ||afghankabobrestaurant.duniabet.click^
+||afk168.duniabet.click^
 ||afslot.duniabet.click^
 ||afslotgacoan.duniabet.click^
 ||afsti.duniabet.click^
@@ -1127843,6 +1128097,7 @@
 ||afyv41jzcynbqcmefj6m.duniabet.click^
 ||agam29-coeymaey.duniabet.click^
 ||agam68.duniabet.click^
+||aganmelon.duniabet.click^
 ||agantoto-5c9.duniabet.click^
 ||agasari789.duniabet.click^
 ||agbet66.duniabet.click^
@@ -1127940,6 +1128195,7 @@
 ||albseru.duniabet.click^
 ||alexaslot138-6.duniabet.click^
 ||alexavgscuans.duniabet.click^
+||alexiskokusen.duniabet.click^
 ||alexistogel-177.duniabet.click^
 ||alexistogel-23.duniabet.click^
 ||alexistogel306.duniabet.click^
@@ -1127978,6 +1128234,7 @@
 ||alt.duniabet.click^
 ||alt-oxtotojitu.duniabet.click^
 ||alt1.duniabet.click^
+||alt12.duniabet.click^
 ||alt168.duniabet.click^
 ||alt2.duniabet.click^
 ||alt3.duniabet.click^
@@ -1128120,6 +1128377,7 @@
 ||anginadhem.duniabet.click^
 ||anginkenceng.duniabet.click^
 ||anginsemilir.duniabet.click^
+||angka.duniabet.click^
 ||angka-jitu-fajartoto-togel.duniabet.click^
 ||angka-jitu-macau.duniabet.click^
 ||angka-mistik-lama-dan-baru1908.duniabet.click^
@@ -1128149,6 +1128407,7 @@
 ||anjing-masuk-rumah1993.duniabet.click^
 ||annualslotonlineresmi.duniabet.click^
 ||anoboykicaumania.duniabet.click^
+||anoboytoto.duniabet.click^
 ||anonimbhngardencentre.duniabet.click^
 ||antarhokialternativ.duniabet.click^
 ||anti-rungkat.duniabet.click^
@@ -1128443,7 +1128702,9 @@
 ||atitentrem.duniabet.click^
 ||atitourscontactus.duniabet.click^
 ||atjapan.duniabet.click^
+||atlas.duniabet.click^
 ||atlasbet88.duniabet.click^
+||atlasbet88pedrosa.duniabet.click^
 ||atm1wlrtp.duniabet.click^
 ||atocy48926.duniabet.click^
 ||atom138-rtp.duniabet.click^
@@ -1128659,6 +1128920,7 @@
 ||bane77rtp.duniabet.click^
 ||bane77vip.duniabet.click^
 ||bang-obengbet.duniabet.click^
+||bangau88web.duniabet.click^
 ||bangjokodz.duniabet.click^
 ||bangkatogelvert.duniabet.click^
 ||bangkit-dari-tidur.duniabet.click^
@@ -1128691,6 +1128953,7 @@
 ||baresi1saham.duniabet.click^
 ||barista99-rtp8.duniabet.click^
 ||barmax888.duniabet.click^
+||baron42.duniabet.click^
 ||baron777262.duniabet.click^
 ||baron77726278.duniabet.click^
 ||baronlinkgacor.duniabet.click^
@@ -1128702,6 +1128965,7 @@
 ||basic4did.duniabet.click^
 ||basket168ii.duniabet.click^
 ||basketbuktijp.duniabet.click^
+||basketjitu.duniabet.click^
 ||basswin-casino.duniabet.click^
 ||basswin-uk.duniabet.click^
 ||bata-qris-amp.duniabet.click^
@@ -1128715,6 +1128979,7 @@
 ||batman69.duniabet.click^
 ||batman888.duniabet.click^
 ||batmanarenamaxwin99.duniabet.click^
+||batmansitusmantap.duniabet.click^
 ||batmantoto4dfullx1000.duniabet.click^
 ||baut777id.duniabet.click^
 ||bawangtoto341.duniabet.click^
@@ -1128805,11 +1129070,13 @@
 ||bento123-penipu.duniabet.click^
 ||bento133.duniabet.click^
 ||bento4d-aman.duniabet.click^
+||bento4d77.duniabet.click^
 ||benuabet634.duniabet.click^
 ||benuatotolinkdaftar.duniabet.click^
 ||benubenua.duniabet.click^
 ||berkah100.duniabet.click^
 ||berkah189hoki9.duniabet.click^
+||berkah189hoki91a.duniabet.click^
 ||berkahaman88.duniabet.click^
 ||berkahslotx.duniabet.click^
 ||berkat4d-jp.duniabet.click^
@@ -1129144,6 +1129411,7 @@
 ||bgaming.duniabet.click^
 ||bgwin919yesh.duniabet.click^
 ||bhaha69.duniabet.click^
+||biawakwin.duniabet.click^
 ||bibit168-login.duniabet.click^
 ||bibit168win.duniabet.click^
 ||bidadari29-login272.duniabet.click^
@@ -1129200,6 +1129468,7 @@
 ||blacktogel-link-alternatif414.duniabet.click^
 ||blog.duniabet.click^
 ||blog12.duniabet.click^
+||blog15.duniabet.click^
 ||blogmychessguru.duniabet.click^
 ||bm4d.duniabet.click^
 ||bmw4d.duniabet.click^
@@ -1129229,6 +1129498,7 @@
 ||bocahpkv.duniabet.click^
 ||bocilslot-rtp.duniabet.click^
 ||bocor88.duniabet.click^
+||bocoran.duniabet.click^
 ||bocoran-admin-juragan69.duniabet.click^
 ||bocoran-langit-hk.duniabet.click^
 ||bocoran-rtp-dewaslot99.duniabet.click^
@@ -1129294,6 +1129564,7 @@
 ||bolagaming88.duniabet.click^
 ||bolagg.duniabet.click^
 ||bolagilacom.duniabet.click^
+||bolahitprancis.duniabet.click^
 ||bolahiu.duniabet.click^
 ||bolahokiqq.duniabet.click^
 ||bolaindo88.duniabet.click^
@@ -1129326,6 +1129597,8 @@
 ||bolawins.duniabet.click^
 ||bolazone.duniabet.click^
 ||bom138.duniabet.click^
+||bom29amazing.duniabet.click^
+||bom88king.duniabet.click^
 ||bom89567.duniabet.click^
 ||bomba88.duniabet.click^
 ||bomjpterpercaya.duniabet.click^
@@ -1129447,10 +1129720,14 @@
 ||bukitbetplay.duniabet.click^
 ||bukti.duniabet.click^
 ||bukti3.duniabet.click^
+||bukti86.duniabet.click^
 ||buktibayar-rtp-prediksi-iwantogel.duniabet.click^
 ||buktijp2.duniabet.click^
+||buktijp41.duniabet.click^
 ||buktijp7.duniabet.click^
+||buktijp8.duniabet.click^
 ||buktijpcastoto.duniabet.click^
+||buktijpgo8.duniabet.click^
 ||buktijptoto12karya.duniabet.click^
 ||buku-erek-erek-2-angka288.duniabet.click^
 ||buku-erek-erek-2-angka288104.duniabet.click^
@@ -1129541,6 +1129818,7 @@
 ||butterfly-888-slot440.duniabet.click^
 ||bvicq36604.duniabet.click^
 ||bvsbz49121.duniabet.click^
+||bwd88.duniabet.click^
 ||bwkeu69856.duniabet.click^
 ||bwsya30361.duniabet.click^
 ||bxmiq10353.duniabet.click^
@@ -1129650,6 +1129928,7 @@
 ||celoslot-1.duniabet.click^
 ||ceojbtgl.duniabet.click^
 ||ceosbobet.duniabet.click^
+||cepat89osmo.duniabet.click^
 ||cepatkuatgg.duniabet.click^
 ||cerah88-jp.duniabet.click^
 ||ceria138-login-link-alternatif.duniabet.click^
@@ -1129781,23 +1130060,32 @@
 ||cuan303vip.duniabet.click^
 ||cuan328-122.duniabet.click^
 ||cuanbgn799.duniabet.click^
+||cuanblitar1.duniabet.click^
+||cuanblitar2.duniabet.click^
+||cuanblitar3.duniabet.click^
 ||cuanbola288.duniabet.click^
 ||cuancair.duniabet.click^
 ||cuanimpian.duniabet.click^
 ||cuanjp-rtp.duniabet.click^
 ||cuanjp148.duniabet.click^
+||cuanmetal.duniabet.click^
 ||cuannemo.duniabet.click^
 ||cuanpaten.duniabet.click^
 ||cuanwin138n1.duniabet.click^
+||cuanwin77daftar.duniabet.click^
 ||cucubetslotcor1.duniabet.click^
 ||cukong77.duniabet.click^
+||cukongbetsri.duniabet.click^
 ||cumaninirtp-idn89.duniabet.click^
 ||cumbalihotels.duniabet.click^
 ||cumi-cumi-togel544.duniabet.click^
 ||cumi4dkan.duniabet.click^
+||cun.duniabet.click^
 ||cun99.duniabet.click^
 ||cungkok371.duniabet.click^
+||cunjpmerah.duniabet.click^
 ||cunjppro.duniabet.click^
+||cunjprtpjos.duniabet.click^
 ||cupidwin.duniabet.click^
 ||customer-service-kingdomtoto.duniabet.click^
 ||cuvxt11237.duniabet.click^
@@ -1129961,6 +1130249,7 @@
 ||dewa1000balas.duniabet.click^
 ||dewa222winbet.duniabet.click^
 ||dewa234ceme.duniabet.click^
+||dewa288oke.duniabet.click^
 ||dewa55a.duniabet.click^
 ||dewa6dn.duniabet.click^
 ||dewa777.duniabet.click^
@@ -1130000,9 +1130289,11 @@
 ||dewi108quen.duniabet.click^
 ||dewi11roso.duniabet.click^
 ||dewi138live.duniabet.click^
+||dewi138origin.duniabet.click^
 ||dewi185axut.duniabet.click^
 ||dewi186pbjw.duniabet.click^
 ||dewi88.duniabet.click^
+||dewi88keno.duniabet.click^
 ||dewibolautama.duniabet.click^
 ||dewicasino88gg.duniabet.click^
 ||dewijudi789.duniabet.click^
@@ -1130031,6 +1130322,7 @@
 ||dinobet-rtplive.duniabet.click^
 ||dipemain88.duniabet.click^
 ||dipo4.duniabet.click^
+||dirgahayu4dmania.duniabet.click^
 ||disawit.duniabet.click^
 ||disdikmuaratebo.duniabet.click^
 ||distribuidorgasmedinaazahara-es-es.duniabet.click^
@@ -1130191,6 +1130483,7 @@
 ||dultogel.duniabet.click^
 ||dultogel-slot.duniabet.click^
 ||dultogel-slot-login.duniabet.click^
+||dumai.duniabet.click^
 ||dumaitotonirmala.duniabet.click^
 ||dumaitotosaga.duniabet.click^
 ||dumbo365-rtp.duniabet.click^
@@ -1130367,6 +1130660,7 @@
 ||enthoki.duniabet.click^
 ||eoot060rp3.duniabet.click^
 ||eos77585.duniabet.click^
+||epic-ran.duniabet.click^
 ||epic-win138-login.duniabet.click^
 ||epicplay88-aamp.duniabet.click^
 ||epicplay88-up.duniabet.click^
@@ -1130468,6 +1130762,8 @@
 ||eze-one158.duniabet.click^
 ||ezkhq31672.duniabet.click^
 ||ezuhp10778.duniabet.click^
+||f1w-2361.duniabet.click^
+||f1w-7059.duniabet.click^
 ||f200m-hoki.duniabet.click^
 ||f43730d4.duniabet.click^
 ||f648esoe1wq88zt8u1q1.duniabet.click^
@@ -1130493,6 +1130789,7 @@
 ||farmasi.duniabet.click^
 ||faseohouse.duniabet.click^
 ||fasilitasavajefindo.duniabet.click^
+||fast.duniabet.click^
 ||fast-8oodw6.duniabet.click^
 ||fast-bhsx80.duniabet.click^
 ||fast-f478j6.duniabet.click^
@@ -1130751,6 +1131048,7 @@
 ||gajahslot88-login-alternatif.duniabet.click^
 ||gajahslot88keren.duniabet.click^
 ||gajian123-1-9.duniabet.click^
+||gajitotokita.duniabet.click^
 ||gaketebak.duniabet.click^
 ||galaksi138.duniabet.click^
 ||galan4d559.duniabet.click^
@@ -1131036,6 +1131334,7 @@
 ||gol13221.duniabet.click^
 ||gold.duniabet.click^
 ||gold-rr-777.duniabet.click^
+||gold1.duniabet.click^
 ||golda.duniabet.click^
 ||golden-888-slot639.duniabet.click^
 ||golden-joy-of-life.duniabet.click^
@@ -1131154,6 +1131453,7 @@
 ||h2toto.duniabet.click^
 ||h3utnsd5jd.duniabet.click^
 ||habanero88tokyo.duniabet.click^
+||habawin.duniabet.click^
 ||hack-chumba-casino.duniabet.click^
 ||hacker789.duniabet.click^
 ||hacker97.duniabet.click^
@@ -1131163,12 +1131463,19 @@
 ||hadiah-jackpot.duniabet.click^
 ||hadiah-rajabandot.duniabet.click^
 ||hadiah168online.duniabet.click^
+||hadiahbomba1.duniabet.click^
+||hadiahbomba2.duniabet.click^
+||hadiahbomba3.duniabet.click^
 ||hadiahemas.duniabet.click^
 ||hadiahmatcha.duniabet.click^
+||hadiahrayu1.duniabet.click^
+||hadiahrayu2.duniabet.click^
+||hadiahrayu3.duniabet.click^
 ||hadiahrekomen.duniabet.click^
 ||hadiahternak.duniabet.click^
 ||hadir-77-slot.duniabet.click^
 ||hadirking.duniabet.click^
+||hadirseptember.duniabet.click^
 ||haduhdahlahyahtmlnawabot.duniabet.click^
 ||hah.duniabet.click^
 ||hahasurga.duniabet.click^
@@ -1131352,6 +1131659,7 @@
 ||hondatotox86xjp.duniabet.click^
 ||honey18.duniabet.click^
 ||hongwaringin.duniabet.click^
+||hopeng33.duniabet.click^
 ||hopeng33top.duniabet.click^
 ||horas7.duniabet.click^
 ||horas711mdn.duniabet.click^
@@ -1131374,6 +1131682,8 @@
 ||hpg1.duniabet.click^
 ||hprusak.duniabet.click^
 ||hptiba.duniabet.click^
+||hptoto150.duniabet.click^
+||hptoto28.duniabet.click^
 ||hptotomata.duniabet.click^
 ||hrcvol138.duniabet.click^
 ||hrkar37328.duniabet.click^
@@ -1131514,6 +1131824,8 @@
 ||indogenting1025b.duniabet.click^
 ||indojawa88.duniabet.click^
 ||indojoker88turbo.duniabet.click^
+||indomaster88-01.duniabet.click^
+||indomind.duniabet.click^
 ||indoslot77.duniabet.click^
 ||indoslot789.duniabet.click^
 ||indoslot97.duniabet.click^
@@ -1131570,11 +1131882,13 @@
 ||iscuan.duniabet.click^
 ||istana-casino.duniabet.click^
 ||istana-l-777481.duniabet.click^
+||istana189tech.duniabet.click^
 ||istana2000ct.duniabet.click^
 ||istana338-login-link-alternatif.duniabet.click^
 ||italia-l-777630.duniabet.click^
 ||itsks13841.duniabet.click^
 ||itsolutions8uu.duniabet.click^
+||ituh.duniabet.click^
 ||iuuks10108.duniabet.click^
 ||ivysoftworks.duniabet.click^
 ||iw777-login.duniabet.click^
@@ -1131591,6 +1131905,7 @@
 ||jackpot-world-redeem-code.duniabet.click^
 ||jackpot338bebas.duniabet.click^
 ||jackpot5000xjp.duniabet.click^
+||jackslotter.duniabet.click^
 ||jackspin.duniabet.click^
 ||jacpot1977.duniabet.click^
 ||jadijp184.duniabet.click^
@@ -1131612,6 +1131927,7 @@
 ||jakarta-slot888-login.duniabet.click^
 ||jako-motorsport.duniabet.click^
 ||jalak4d-net.duniabet.click^
+||jalancintaku.duniabet.click^
 ||jalankemenanganracik198.duniabet.click^
 ||jalursedaptogel.duniabet.click^
 ||jam-korea-sekarang.duniabet.click^
@@ -1131686,6 +1132002,7 @@
 ||jingga888-lol-home.duniabet.click^
 ||jis-g-3126.duniabet.click^
 ||jiso4dmax.duniabet.click^
+||jitu2.duniabet.click^
 ||jitu690666c44998d.duniabet.click^
 ||jitu99-bookie-loginjitujp.duniabet.click^
 ||jitubangetdede4d.duniabet.click^
@@ -1132448,6 +1132765,7 @@
 ||lunar-slot88.duniabet.click^
 ||lunar-toto327.duniabet.click^
 ||lunas33top.duniabet.click^
+||lunashptoto.duniabet.click^
 ||lunasmafiatoto.duniabet.click^
 ||lunatogel.duniabet.click^
 ||lunatogel-808.duniabet.click^
@@ -1134488,6 +1134806,7 @@
 ||taxi4db.duniabet.click^
 ||tc13apkvip.duniabet.click^
 ||teamwish20.duniabet.click^
+||tebakanhptoto.duniabet.click^
 ||tebotolcuan.duniabet.click^
 ||technologawy.duniabet.click^
 ||teck.duniabet.click^
@@ -1134699,6 +1135018,7 @@
 ||untung138slot.duniabet.click^
 ||untungjpslot.duniabet.click^
 ||up34047.duniabet.click^
+||ups4dberkat.duniabet.click^
 ||uripmulya.duniabet.click^
 ||uriptentrem.duniabet.click^
 ||usaha138slot.duniabet.click^
@@ -1145358,6 +1145678,7 @@
 ||jagoan-terbang.click^
 ||jagoan1.click^
 ||jagoan138.click^
+||jagoan303.click^
 ||jagoan303-a.click^
 ||jagoan303rtp.click^
 ||jagoan338.click^
@@ -1156034,6 +1156355,7 @@
 ||maniatogel.click^
 ||maniatogel-masuk.click^
 ||maniatools.click^
+||manila55.click^
 ||manila55f.click^
 ||manis1.click^
 ||amp1.manis1.click^
@@ -1157190,6 +1157512,7 @@
 ||mayong77jp.click^
 ||mayongjepara.click^
 ||mayongmu.click^
+||mayora4d.click^
 ||mayoracom.click^
 ||mayorpulsa.click^
 ||mayorslot.click^
@@ -1161773,6 +1162096,7 @@
 ||niagabetpp.click^
 ||niagahoki.click^
 ||niagaqq.click^
+||niastoto.click^
 ||nice14355.click^
 ||nice88.click^
 ||nice89-theslot777.click^
@@ -1162358,7 +1162682,9 @@
 ||nusainfo.click^
 ||nusaking168.click^
 ||nusamawar.click^
+||nusantara4d.click^
 ||nusantara4daccess.click^
+||nusantara88.click^
 ||nusantarabagus.click^
 ||nusantarabaik.click^
 ||nusantaraboy.click^
@@ -1162392,6 +1162718,7 @@
 ||nusantarapoker.click^
 ||nusantaraslot.click^
 ||nusantarastar.click^
+||nusantaratoto.click^
 ||nusantaratotoo.click^
 ||nusantarawow.click^
 ||nusantarawx.click^
@@ -1166372,6 +1166699,7 @@
 ||pinangrtp888.click^
 ||pinangrtp9.click^
 ||pinangrtp999.click^
+||pinangtoto.click^
 ||amp.pinangtoto-job.click^
 ||central.pinangtoto-sky.click^
 ||pinas77.click^
@@ -1225438,6 +1225766,7 @@
 ||daget77zupa.club^
 ||dagingnyamuk.club^
 ||dago138.club^
+||dagon123.club^
 ||dagopoker.club^
 ||dagopoker88.club^
 ||dagotogel.club^
@@ -1243834,6 +1244163,7 @@
 ||madukara.club^
 ||maduq.club^
 ||madura88.club^
+||maduralogin.club^
 ||maduraslot.club^
 ||maduslot.club^
 ||maduslot88.club^
@@ -1244708,9 +1245038,12 @@
 ||maniatoto.club^
 ||manila-55.club^
 ||manila365.club^
+||manila55.club^
 ||manila99.club^
+||manilabet.club^
 ||manilaqq.club^
 ||manilaresort.club^
+||manilawin.club^
 ||manis33.club^
 ||manis4d.club^
 ||manis77.club^
@@ -1245432,7 +1245765,9 @@
 ||mayong77jp.club^
 ||mayong77vip.club^
 ||mayongz.club^
+||mayora88.club^
 ||mayorapg.club^
+||mayoraslot.club^
 ||mayorbet.club^
 ||mayorqq.club^
 ||mb168.club^
@@ -1248526,6 +1248861,7 @@
 ||niagabetfly.club^
 ||niagabetinfo.club^
 ||niagaqq.club^
+||niastoto.club^
 ||niatmaha.club^
 ||nibble.club^
 ||nibung.club^
@@ -1248953,10 +1249289,12 @@
 ||nusajudi-benteng.club^
 ||nusanpkr.club^
 ||nusantara-qq.club^
+||nusantara4d.club^
 ||nusantara4daccess.club^
 ||nusantara77.club^
 ||nusantara78.club^
 ||nusantara88.club^
+||nusantara888.club^
 ||nusantarahadir.club^
 ||nusantaralogin.club^
 ||nusantarapkr.club^
@@ -1255242,6 +1255580,7 @@
 ||putarslot88.club^
 ||putin138.club^
 ||putin88.club^
+||puton888.club^
 ||putra-tiga.club^
 ||putra138.club^
 ||putralotre.club^
@@ -1261712,6 +1262051,7 @@
 ||singa4d.club^
 ||singa77.club^
 ||singa77aman.club^
+||singa77jos1.club^
 ||singa77kuy.club^
 ||singa77yuk.club^
 ||singa8.club^
@@ -1264164,6 +1264504,7 @@
 ||sum6.club^
 ||sum8.club^
 ||sumatera-bukti.club^
+||sumaterabet.club^
 ||sumbarlogin.club^
 ||sumbawafree.club^
 ||sumbawahoki.club^
@@ -1278434,6 +1278775,7 @@
 ||batam88.co^
 ||batamsloto.co^
 ||batamsloto88.co^
+||site.batamtogel.co^
 ||batamwin.co^
 ||batangjati.co^
 ||batara138.co^
@@ -1316785,6 +1317127,7 @@
 ||loginrtpastina333.co^
 ||loginsabungayam.co^
 ||loginsakti123.co^
+||loginsamurai99.co^
 ||loginsapitoto.co^
 ||loginsbobet.co^
 ||loginsbobetbola.co^
@@ -1317617,10 +1317960,13 @@
 ||madu88go.co^
 ||madu88sip.co^
 ||madu99.co^
+||madura188.co^
 ||madura4d.co^
 ||madura77.co^
+||madura777.co^
 ||madura88.co^
 ||madura888.co^
+||maduraslot.co^
 ||maduslot.co^
 ||maduslot88.co^
 ||madutogel.co^
@@ -1318786,6 +1319132,7 @@
 ||maniaslot.co^
 ||maniaslot88.co^
 ||maniatoto.co^
+||manila365.co^
 ||manilapools.co^
 ||manilaqq.co^
 ||manis138.co^
@@ -1319568,6 +1319915,7 @@
 ||mayong77vip.co^
 ||mayongku.co^
 ||mayor77.co^
+||mayoratoto.co^
 ||mayorbet.co^
 ||mayorbetslot.co^
 ||mayorqq.co^
@@ -1319953,6 +1320301,7 @@
 ||meja38.co^
 ||meja388.co^
 ||meja4d.co^
+||meja888.co^
 ||meja88slot.co^
 ||mejabandar.co^
 ||mejacapsa.co^
@@ -1333041,6 +1333390,8 @@
 ||niagabetku.co^
 ||niagabetrtp.co^
 ||niagaqq.co^
+||nias4d.co^
+||niastoto.co^
 ||niat4d.co^
 ||niatslot.co^
 ||nibung88.co^
@@ -1333569,7 +1333920,9 @@
 ||nusantara138.co^
 ||nusantara138slot.co^
 ||nusantara168.co^
+||nusantara188.co^
 ||nusantara303.co^
+||nusantara4d.co^
 ||nusantara69.co^
 ||nusantara88.co^
 ||nusantara888.co^
@@ -1333577,6 +1333930,7 @@
 ||nusantaragelper.co^
 ||nusantaraqq.co^
 ||nusantaraslot.co^
+||nusantaratogel.co^
 ||nusaplay.co^
 ||nusaslot88.co^
 ||nusaslots.co^
@@ -1334966,6 +1335320,7 @@
 ||palem77.co^
 ||palem777.co^
 ||palem99slot.co^
+||palembang777.co^
 ||palembet.co^
 ||palettestudios.co^
 ||palingakurat.co^
@@ -1335334,9 +1335689,11 @@
 ||paprika99.co^
 ||papua138.co^
 ||papua4d.co^
+||papua777.co^
 ||papua88.co^
 ||papuabaratnews.co^
 ||papuabet.co^
+||papuaplay.co^
 ||papuaslot.co^
 ||papuaslot88.co^
 ||papuatogel.co^
@@ -1335847,6 +1336204,7 @@
 ||pejuangsubur88.co^
 ||peka777.co^
 ||pekanbaru.co^
+||pekanbarutoto.co^
 ||pekanslot.co^
 ||pekob.co^
 ||pelaga138.co^
@@ -1338267,6 +1338625,7 @@
 ||popi99.co^
 ||popi999.co^
 ||popmolly.co^
+||popo4d.co^
 ||popo88.co^
 ||popotogel.co^
 ||popotogel88.co^
@@ -1345253,6 +1345612,8 @@
 ||saba4d.co^
 ||saba88.co^
 ||sabai99.co^
+||sabang777.co^
+||sabang88.co^
 ||sabangbet.co^
 ||sabangg.co^
 ||sabangpoker.co^
@@ -1347247,6 +1347608,7 @@
 ||sihokigacor.co^
 ||sihokitoto.co^
 ||sihteeriopisto.co^
+||sijago88.co^
 ||siji4d.co^
 ||siji99.co^
 ||sijoni88.co^
@@ -1348367,6 +1348729,7 @@
 ||slotindo.co^
 ||slotindo62.co^
 ||slotindobet.co^
+||slotitu.co^
 ||slotjackpot108.co^
 ||slotjackpot108a.co^
 ||slotjago.co^
@@ -1350292,6 +1350655,7 @@
 ||sur1778899004567231.co^
 ||sur31778899004567231.co^
 ||sur778899004567231.co^
+||surabaya138.co^
 ||surakarta4d.co^
 ||surance.co^
 ||surat4d.co^
@@ -1384144,6 +1384508,7 @@
 ||1-asian-sex-pussy.com^
 ||1-aslivip88.com^
 ||1-ass-nude-women-porno-pussy-pics-big-tits.com^
+||1-audy88.com^
 ||1-awesome-porn-site.com^
 ||1-backseat-bangers.com^
 ||1-balloon-sex-fetish-pics.com^
@@ -1436963,6 +1437328,7 @@
 ||777positif.com^
 ||777powernet.com^
 ||dev.777powernet.com^
+||777powernetbos.com^
 ||777powernetplay.com^
 ||777pragmatic.com^
 ||777pub.com^
@@ -1463118,6 +1463484,7 @@
 ||abc33ran.com^
 ||abc33ras.com^
 ||abc33res.com^
+||abc33sakti.com^
 ||abc33slot.com^
 ||abc33sol.com^
 ||abc33ums.com^
@@ -1511942,6 +1512309,7 @@
 ||akseskaswari77.com^
 ||bezita.akseskatsu5.com^
 ||ms.akseskedai69.com^
+||ms1.akseskedai69.com^
 ||akseskedalam.com^
 ||akseskemang1.com^
 ||akseskemang10.com^
@@ -1512593,8 +1512961,11 @@
 ||olx294.aksesyok.com^
 ||olx295.aksesyok.com^
 ||olx297.aksesyok.com^
+||olx299.aksesyok.com^
 ||olx3.aksesyok.com^
 ||olx30.aksesyok.com^
+||olx300.aksesyok.com^
+||olx302.aksesyok.com^
 ||olx31.aksesyok.com^
 ||olx32.aksesyok.com^
 ||olx33.aksesyok.com^
@@ -1518727,6 +1519098,7 @@
 ||alexis17choco.com^
 ||alexis17club.com^
 ||alexis17coc.com^
+||alexis17cod.com^
 ||alexis17cola.com^
 ||alexis17come.com^
 ||alexis17cop.com^
@@ -1518829,6 +1519201,7 @@
 ||alexis17peak.com^
 ||alexis17pepsi.com^
 ||alexis17pet.com^
+||alexis17pin.com^
 ||alexis17pip.com^
 ||alexis17po.com^
 ||alexis17poco.com^
@@ -1556768,6 +1557141,7 @@
 ||ampnetizen303.com^
 ||ampnewdewagacor89.com^
 ||amp.ampnewestsakura.com^
+||mobile.ampnewestsakura.com^
 ||ampnewms.com^
 ||ampnewrajajudi33.com^
 ||ampnews-putin138.com^
@@ -1629747,6 +1630121,7 @@
 ||autoslot88jaya.com^
 ||autoslot88ke.com^
 ||autoslot88keras.com^
+||autoslot88kh.com^
 ||autoslot88ku.com^
 ||autoslot88lagi.com^
 ||autoslot88mantul.com^
@@ -1657699,6 +1658074,7 @@
 ||balakgaming.com^
 ||balakhoki.com^
 ||balakindo.com^
+||balakjitu.com^
 ||balakjp28.com^
 ||balakkiu.com^
 ||balaklobby.com^
@@ -1739079,6 +1739455,7 @@
 ||bhimabuilders.com^
 ||bhimabusinessgroup.com^
 ||bhimapphelp.com^
+||bhimasresidency.com^
 ||bhimavaraminfo.com^
 ||bhimavarammunicipality.com^
 ||bhimbuddha.com^
@@ -1865837,301 +1866214,3 @@
 ||infokasqq.blogspot.com^
 ||infokawantogel.blogspot.com^
 ||infokds-2021.blogspot.com^
-||infokedas77.blogspot.com^
-||infokedasid.blogspot.com^
-||infokedassbeauty2021.blogspot.com^
-||infokejutan-shopee99.blogspot.com^
-||infokejutan-whatsapp.blogspot.com^
-||infokejutan3sakti.blogspot.com^
-||infokelastogel.blogspot.com^
-||infokeluaranhoki88.blogspot.com^
-||infokeluarantogel.blogspot.com^
-||infokeluarantogelhariini.blogspot.com^
-||infokemenanganmahjong.blogspot.com^
-||infokesehatanjasmani303.blogspot.com^
-||infokilatpenting.blogspot.com^
-||infokiniyuks.blogspot.com^
-||infokiosbetasia.blogspot.com^
-||infokita168.blogspot.com^
-||infokiu.blogspot.com^
-||infokjjjjjjejutan-whatsapp.blogspot.com^
-||infokoingeratis.blogspot.com^
-||infokomandomiliter.blogspot.com^
-||infokontesseo2017.blogspot.com^
-||infoktp88.blogspot.com^
-||infoladiessolo.blogspot.com^
-||infolayanan-2021.blogspot.com^
-||infolayanan99.blogspot.com^
-||infolayananundiundihepi.blogspot.com^
-||infolayar88.blogspot.com^
-||infolazada-33.blogspot.com^
-||infolazada-47.blogspot.com^
-||infolazada-8.blogspot.com^
-||infolazada111.blogspot.com^
-||infolazada12.blogspot.com^
-||infolazada12-12.blogspot.com^
-||infolazada27.blogspot.com^
-||infolazada299.blogspot.com^
-||infolazada33.blogspot.com^
-||infolazada547.blogspot.com^
-||infolazada57tbk.blogspot.com^
-||infolazada63.blogspot.com^
-||infolazada67.blogspot.com^
-||infolazada68.blogspot.com^
-||infolazada69.blogspot.com^
-||infolazada699.blogspot.com^
-||infolazada72.blogspot.com^
-||infolazada737.blogspot.com^
-||infolazada77.blogspot.com^
-||infolazada79.blogspot.com^
-||infolazada8.blogspot.com^
-||infolazada867.blogspot.com^
-||infolazada939.blogspot.com^
-||infolazada988.blogspot.com^
-||infolazadabirthday8.blogspot.com^
-||infolazadaid-2020.blogspot.com^
-||infolazadamidyearsale.blogspot.com^
-||infolazadapar7y.blogspot.com^
-||infolazadaramadhansale.blogspot.com^
-||infolendirxxx.blogspot.com^
-||infoleo4d.blogspot.com^
-||infolgoking.blogspot.com^
-||infoligabintang.blogspot.com^
-||infoligaindonesiaterbaru.blogspot.com^
-||infoliketogel.blogspot.com^
-||infolinkalternatifagenjudionline.blogspot.com^
-||infolinkgacor.blogspot.com^
-||infolinkslotgacor.blogspot.com^
-||infolinktogel.blogspot.com^
-||infolivecasino.blogspot.com^
-||infolivedingdong2021.blogspot.com^
-||infolokasijudiqq.blogspot.com^
-||infolokerkuh.blogspot.com^
-||infolokermania.blogspot.com^
-||infolokermasdimass.blogspot.com^
-||infoloptu.blogspot.com^
-||infoloremipsumdolor.blogspot.com^
-||infolowonganpekerkerja.blogspot.com^
-||infolucky303bola.blogspot.com^
-||infolucky303judi.blogspot.com^
-||infolucuunik.blogspot.com^
-||infom-kios72.blogspot.com^
-||infomainjudi.blogspot.com^
-||infomaintogelonline.blogspot.com^
-||infomakelarpoker.blogspot.com^
-||infomandiritogel4d3d2d.blogspot.com^
-||infomaney.blogspot.com^
-||infomania303.blogspot.com^
-||infomanis69.blogspot.com^
-||infomanutdfans.blogspot.com^
-||infomarketangk4.blogspot.com^
-||infomasaterkini.blogspot.com^
-||infomasikansaja.blogspot.com^
-||infomasnisjudi.blogspot.com^
-||infomatalelaki.blogspot.com^
-||infomaxiterbaru.blogspot.com^
-||infomejahokigoldenqq.blogspot.com^
-||infomenarik8888.blogspot.com^
-||infomenarikapicricket.blogspot.com^
-||infomenarikslotonline001.blogspot.com^
-||infomenarikslotonline002.blogspot.com^
-||infomenarikslotonline003.blogspot.com^
-||infomenarikslotonline004.blogspot.com^
-||infomenarikslotonline005.blogspot.com^
-||infomenarikslotonline006.blogspot.com^
-||infomenarikslotonline007.blogspot.com^
-||infomenarikslotonline008.blogspot.com^
-||infomenarikslotonline009.blogspot.com^
-||infomenarikslotonline010.blogspot.com^
-||infomenarikslotonline011.blogspot.com^
-||infomenarikslotonline012.blogspot.com^
-||infomercyslot.blogspot.com^
-||infomimpilengkap.blogspot.com^
-||infomkios.blogspot.com^
-||infomkios-69.blogspot.com^
-||infomkios2016.blogspot.com^
-||infomkios2019.blogspot.com^
-||infomkios57.blogspot.com^
-||infomkios74.blogspot.com^
-||infommmbbm.blogspot.com^
-||infomobo-indosat.blogspot.com^
-||infomobo15.blogspot.com^
-||infomobo17.blogspot.com^
-||infomobo18.blogspot.com^
-||infomobo25.blogspot.com^
-||infomobo69.blogspot.com^
-||infomoboindosat19.blogspot.com^
-||infomoboindosatt.blogspot.com^
-||infomubonus4d.blogspot.com^
-||infomuinfoku.blogspot.com^
-||infonagabola.blogspot.com^
-||infonagajitu.blogspot.com^
-||infonagaqq.blogspot.com^
-||infonakaldewasa.blogspot.com^
-||infonewsbokep.blogspot.com^
-||infonewzer.blogspot.com^
-||infongesex.blogspot.com^
-||infoniasia.blogspot.com^
-||infonomor.blogspot.com^
-||infonomortogelyangakankeluarhariini.blogspot.com^
-||infonsp1212.blogspot.com^
-||infonusa21.blogspot.com^
-||infonya-abg.blogspot.com^
-||infonyaslot.blogspot.com^
-||infoo-kedas2021.blogspot.com^
-||infoodomino.blogspot.com^
-||infoojudi.blogspot.com^
-||infoolahragadi.blogspot.com^
-||infoole365.blogspot.com^
-||infoombakpoker.blogspot.com^
-||infoomdomino.blogspot.com^
-||infooopopoker.blogspot.com^
-||infoopemenang.blogspot.com^
-||infooppopoker.blogspot.com^
-||infooshopee2020.blogspot.com^
-||infop0ker.blogspot.com^
-||infopaito1.blogspot.com^
-||infopakarwin.blogspot.com^
-||infopalingpopuler.blogspot.com^
-||infopantai4d.blogspot.com^
-||infopantaipoker.blogspot.com^
-||infopantipijat69.blogspot.com^
-||infopantipijat88.blogspot.com^
-||infopasarantogel.blogspot.com^
-||infopecintajudi.blogspot.com^
-||infopedia-20211.blogspot.com^
-||infopelangi1.blogspot.com^
-||infopelangi99.blogspot.com^
-||infopelangikoin.blogspot.com^
-||infopelangiku.blogspot.com^
-||infopemenang-12.blogspot.com^
-||infopemenang-2018.blogspot.com^
-||infopemenang-hadiah.blogspot.com^
-||infopemenang-hadiah20.blogspot.com^
-||infopemenang-hadiah2020.blogspot.com^
-||infopemenang-lazada.blogspot.com^
-||infopemenang-lazada19.blogspot.com^
-||infopemenang-lazada2019.blogspot.com^
-||infopemenang-pertamina.blogspot.com^
-||infopemenang-ptshopee.blogspot.com^
-||infopemenang-shopee789.blogspot.com^
-||infopemenang-telkomsel.blogspot.com^
-||infopemenang02.blogspot.com^
-||infopemenang0303.blogspot.com^
-||infopemenang097.blogspot.com^
-||infopemenang16.blogspot.com^
-||infopemenang35.blogspot.com^
-||infopemenang57.blogspot.com^
-||infopemenang6262.blogspot.com^
-||infopemenang9293.blogspot.com^
-||infopemenangbankbri.blogspot.com^
-||infopemenangbimoli.blogspot.com^
-||infopemenangerajaya.blogspot.com^
-||infopemenanghadiahptmkios.blogspot.com^
-||infopemenanghadiahshopee.blogspot.com^
-||infopemenanghadiahshopee2020.blogspot.com^
-||infopemenangm-kios2019.blogspot.com^
-||infopemenangm-tronik2017.blogspot.com^
-||infopemenangmkios2019.blogspot.com^
-||infopemenangpt-pertamina.blogspot.com^
-||infopemenangptpertamina.blogspot.com^
-||infopemenangshopee2020.blogspot.com^
-||infopemenangshopee44.blogspot.com^
-||infopemenangundianshopee.blogspot.com^
-||infopemenangwhatsapp77.blogspot.com^
-||infopencairan-bansos-umkm-2022.blogspot.com^
-||infopencairan-bansosumkm.blogspot.com^
-||infopencairan-dana-bansos-umkm-2022.blogspot.com^
-||infopencairan-dana-bansos-umkm-2023.blogspot.com^
-||infopencairan-dana-bansos-umkm2022.blogspot.com^
-||infopencairan-danabansos-umkm.blogspot.com^
-||infopencairan-danabansos-umkm-thn2022.blogspot.com^
-||infopencairan-danabansos-umkm2022.blogspot.com^
-||infopencairan-danabansosumkm-thn2022.blogspot.com^
-||infopengambilanhadiah.blogspot.com^
-||infopengeluarantogelhongkonghariini.blogspot.com^
-||infopengundian2018.blogspot.com^
-||infopenting88.blogspot.com^
-||infopentingvip.blogspot.com^
-||infoper-tamina35.blogspot.com^
-||infoper-tamina442.blogspot.com^
-||infoper-tamina57jnbb.blogspot.com^
-||infoper-tamina71.blogspot.com^
-||infoper-tamina98.blogspot.com^
-||infopermainanonline.blogspot.com^
-||infopertamina-44.blogspot.com^
-||infopertamina-557.blogspot.com^
-||infopertamina-584.blogspot.com^
-||infopertamina-ind.blogspot.com^
-||infopertamina2021.blogspot.com^
-||infopertamina25.blogspot.com^
-||infopertamina668.blogspot.com^
-||infopertamina79.blogspot.com^
-||infopertamina99nnn.blogspot.com^
-||infopertaminatbk.blogspot.com^
-||infopesta2019.blogspot.com^
-||infopestamkios.blogspot.com^
-||infopialadunia-aseangames.blogspot.com^
-||infopijatplus88.blogspot.com^
-||infopkv.blogspot.com^
-||infopkvgamesqq.blogspot.com^
-||infopkvonline.blogspot.com^
-||infoplus2.blogspot.com^
-||infopoinhadiah.blogspot.com^
-||infopoker-domino.blogspot.com^
-||infopoker-online.blogspot.com^
-||infopoker129.blogspot.com^
-||infopoker17.blogspot.com^
-||infopoker24jam.blogspot.com^
-||infopoker323.blogspot.com^
-||infopoker44.blogspot.com^
-||infopoker55.blogspot.com^
-||infopoker777.blogspot.com^
-||infopoker781.blogspot.com^
-||infopokerbaruku.blogspot.com^
-||infopokerboya.blogspot.com^
-||infopokerdewi.blogspot.com^
-||infopokerdomino99.blogspot.com^
-||infopokerhoho.blogspot.com^
-||infopokerid.blogspot.com^
-||infopokeridn.blogspot.com^
-||infopokerindonesia.blogspot.com^
-||infopokerindonesia123123.blogspot.com^
-||infopokerjitu303.blogspot.com^
-||infopokerku.blogspot.com^
-||infopokerland.blogspot.com^
-||infopokerlist.blogspot.com^
-||infopokernegara.blogspot.com^
-||infopokeronline111.blogspot.com^
-||infopokeronline2019.blogspot.com^
-||infopokeronline88.blogspot.com^
-||infopokeronline99.blogspot.com^
-||infopokeronline999.blogspot.com^
-||infopokeronlineidn.blogspot.com^
-||infopokeronlinepk.blogspot.com^
-||infopokeronlineqq.blogspot.com^
-||infopokeronlineqq8.blogspot.com^
-||infopokeronlineterbaik88.blogspot.com^
-||infopokeronlineterupdate.blogspot.com^
-||infopokerovoqq.blogspot.com^
-||infopokerq88.blogspot.com^
-||infopokers.blogspot.com^
-||infopokerseri.blogspot.com^
-||infopokersnow.blogspot.com^
-||infopokerterdepan.blogspot.com^
-||infopokerterupdate2019.blogspot.com^
-||infopokertop1.blogspot.com^
-||infopokerv99.blogspot.com^
-||infopokervip.blogspot.com^
-||infopolatogel2win.blogspot.com^
-||infopolitikbaru.blogspot.com^
-||infopolo303.blogspot.com^
-||infoprediksi-togel.blogspot.com^
-||infoprediksi816agent.blogspot.com^
-||infoprediksiakurat88.blogspot.com^
-||infoprediksibola189.blogspot.com^
-||infoprediksiparlay.blogspot.com^
-||infoprediksitogel-official.blogspot.com^
-||infoprediksiwahanatoto.blogspot.com^
-||infoprodukqq.blogspot.com^
-||infoprogram2020.blogspot.com^
