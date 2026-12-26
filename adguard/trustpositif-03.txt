@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 03 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122603
+! Serial: 26122604
 ! Part: 03/06
 ||oktogel-judi.raymon24.com^
 ||omtogel-88.raymon24.com^

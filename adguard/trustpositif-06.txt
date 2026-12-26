@@ -1,7 +1,11 @@
 ! Title: Trust Positif Kominfo part 06 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122603
+! Serial: 26122604
 ! Part: 06/06
+||bandar33pasti.top^
+||bandar33sz.top^
+||bandar33top.top^
+||bandar369.top^
 ||bandar36isthebest.top^
 ||bandar37.top^
 ||bandar389.top^

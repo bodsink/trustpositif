@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122603
+! Serial: 26122604
 ! Part: 04/06
 ||akun-pro-suwis.lesrocktambules.fr^
 ||akun-pro-tiongkok.lesrocktambules.fr^
@@ -210591,6 +210591,7 @@
 ||coreapps.id^
 ||corestrengths.id^
 ||coretanzone.id^
+||coretaxdjp-go.id^
 ||corezenboost.id^
 ||corezenlabs.id^
 ||corezenpro.id^
@@ -1730555,4 +1730556,3 @@
 ||enemascat.net^
 ||enemastories.net^
 ||enerc.net^
-||enercee.net^
