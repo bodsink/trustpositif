@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122800
+! Serial: 26122900
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||91.250.248.56^
@@ -3803,6 +3803,7 @@
 ||pornwizard.ai^
 ||pornworks.ai^
 ||pornx.ai^
+||poros77.ai^
 ||portalk.ai^
 ||powervoice.ai^
 ||pragmatic88.ai^
@@ -36304,6 +36305,7 @@
 ||oja89-superdreamcars.netlify.app^
 ||oja89official.netlify.app^
 ||ojek-slotonline.netlify.app^
+||ojek138-gaming.netlify.app^
 ||ojek43.netlify.app^
 ||ojktogel-jp1.netlify.app^
 ||ojol188-pangpot.netlify.app^
@@ -37589,6 +37591,9 @@
 ||pemdesgantar-huat888.netlify.app^
 ||pemenang-akurat.netlify.app^
 ||pemenangsoda69.netlify.app^
+||pemilu123-k27.netlify.app^
+||pemilu188-jpg.netlify.app^
+||pemilu69-wil7.netlify.app^
 ||pemprov-singkawang-rank1.netlify.app^
 ||pemuda-pancasila.netlify.app^
 ||pemuda77-vipp.netlify.app^
@@ -37702,6 +37707,7 @@
 ||perangtoto-bo.netlify.app^
 ||perasaan.netlify.app^
 ||perawang-desa888.netlify.app^
+||perawat188-winner.netlify.app^
 ||perayaan-mati-rasa-kaka303.netlify.app^
 ||perbanyak-berdoa.netlify.app^
 ||percament.netlify.app^
@@ -37763,6 +37769,7 @@
 ||perrysadamsmorgan.netlify.app^
 ||persewar-waropen.netlify.app^
 ||persia88.netlify.app^
+||persik188-cuanbos.netlify.app^
 ||personal-bro.netlify.app^
 ||personalabasnih.netlify.app^
 ||personaliid.netlify.app^
@@ -37779,7 +37786,9 @@
 ||perwira4d-non.netlify.app^
 ||perwira888-olraik.netlify.app^
 ||pesan-loklok-campur-togel.netlify.app^
+||pesawat303-homelander.netlify.app^
 ||pesawat4d.netlify.app^
+||pesawat4d-hihuu.netlify.app^
 ||pesawatkecil.netlify.app^
 ||pesiar88.netlify.app^
 ||pesona-game-gebyar138.netlify.app^
@@ -38087,6 +38096,7 @@
 ||pisang888.netlify.app^
 ||pisang888-foxxx.netlify.app^
 ||pisang888-gacoor.netlify.app^
+||pisang99-lucky.netlify.app^
 ||pisangbet-callit.netlify.app^
 ||pisangtogel-sawo.netlify.app^
 ||pisswife-rusiatogel.netlify.app^
@@ -38435,6 +38445,9 @@
 ||polawin15.netlify.app^
 ||poles92.netlify.app^
 ||poli-br.netlify.app^
+||polisi123-official.netlify.app^
+||polisi99-official.netlify.app^
+||polisi999-olraik.netlify.app^
 ||polisislot.netlify.app^
 ||polite-bubblegum-4f2a75.netlify.app^
 ||polite-fairy-fe835e.netlify.app^
@@ -38494,6 +38507,10 @@
 ||pornhub-indo.netlify.app^
 ||pornsclubvideos.netlify.app^
 ||pororo77.netlify.app^
+||poros138-sc1.netlify.app^
+||poros168-sc1.netlify.app^
+||poros69-sc1.netlify.app^
+||poros99.netlify.app^
 ||porsea77-leppa.netlify.app^
 ||portal-4d.netlify.app^
 ||portal-bom29.netlify.app^
@@ -39787,7 +39804,12 @@
 ||rakbon-galaxy69.netlify.app^
 ||raket99-game.netlify.app^
 ||rakjp.netlify.app^
+||rakyat69-jpg.netlify.app^
+||rakyat777-nona.netlify.app^
+||rakyat88-k27.netlify.app^
 ||rakyat88-sawoo.netlify.app^
+||rakyat99-jr4.netlify.app^
+||rakyat999-super.netlify.app^
 ||rakyatinstitute.netlify.app^
 ||rakyatmerdeka.netlify.app^
 ||ramadanaman-project.netlify.app^
@@ -41542,6 +41564,10 @@
 ||satgastoto-swo.netlify.app^
 ||satis-becommer-gajitoto1nawabot.netlify.app^
 ||sato-club.netlify.app^
+||satpam4d-obsidia.netlify.app^
+||satpam69-gaming.netlify.app^
+||satpam88-winner.netlify.app^
+||satpam999-olraik.netlify.app^
 ||satria-alpha.netlify.app^
 ||satria-zorototo.netlify.app^
 ||satria123-asiavip.netlify.app^
@@ -42108,6 +42134,9 @@
 ||seoulgriddle.netlify.app^
 ||sepakbolapl.netlify.app^
 ||separuh-npasku.netlify.app^
+||sepeda168-dolpin.netlify.app^
+||sepeda4d-nona.netlify.app^
+||sepeda777-ambasing.netlify.app^
 ||sepehrlib.netlify.app^
 ||seplag-panen138-manise.netlify.app^
 ||seplasium.netlify.app^
@@ -42546,6 +42575,11 @@
 ||simba88fans.netlify.app^
 ||simbahtogel.netlify.app^
 ||simbiot-bintang138.netlify.app^
+||simbol123.netlify.app^
+||simbol138.netlify.app^
+||simbol168-ambasing.netlify.app^
+||simbol77-olraik.netlify.app^
+||simbol88.netlify.app^
 ||simbolslot.netlify.app^
 ||simbolslot-gacor.netlify.app^
 ||simcoebeerbar-indexbg.netlify.app^
@@ -44734,6 +44768,7 @@
 ||suara-menyu.netlify.app^
 ||suara4d-joymunt.netlify.app^
 ||suara4d-stg-heywizard-lrdevteam.netlify.app^
+||suara777.netlify.app^
 ||suarahokitokekslot.netlify.app^
 ||suasana-tongkrongan-hoki.netlify.app^
 ||suasi128-eventworld.netlify.app^
@@ -45372,6 +45407,7 @@
 ||takjilslot77.netlify.app^
 ||takkan-berpaling.netlify.app^
 ||takoyaki-delicius.netlify.app^
+||taksi168-1xmaxbet.netlify.app^
 ||taksu787.netlify.app^
 ||taksu99-super.netlify.app^
 ||taktik-agenplay88.netlify.app^
@@ -46101,7 +46137,13 @@
 ||tiktok99.netlify.app^
 ||tiktoktiktok.netlify.app^
 ||tikung-terusss.netlify.app^
+||tikus168-go1.netlify.app^
+||tikus365-nona.netlify.app^
+||tikus365-ong.netlify.app^
 ||tikus4d.netlify.app^
+||tikus69-gaming.netlify.app^
+||tikus77.netlify.app^
+||tikus888-nona.netlify.app^
 ||tikyesea-zoomoptika.netlify.app^
 ||tim-it-karirtoto.netlify.app^
 ||tim-piala-dunia.netlify.app^
@@ -47399,6 +47441,7 @@
 ||utadon-winatuy.netlify.app^
 ||utama-jakartabetting69.netlify.app^
 ||utama189-bandelyaa.netlify.app^
+||utama69-jpg.netlify.app^
 ||utama777-gaming.netlify.app^
 ||utama77slot-apanihributkali.netlify.app^
 ||utamahanoii-priority.netlify.app^
@@ -49083,6 +49126,7 @@
 ||apkgames.oja89.app^
 ||demo.oja89.app^
 ||hoki.oja89.app^
+||ojek4d.app^
 ||ojktoto.app^
 ||ok01.app^
 ||ok330.app^
@@ -49599,6 +49643,7 @@
 ||permatawin.app^
 ||permenslot.app^
 ||persidentoto.app^
+||persiktoto.app^
 ||api.personalize.app^
 ||pertamabet88.app^
 ||pertamaslot.app^
@@ -49815,12 +49860,15 @@
 ||pirlotvhd.app^
 ||pirototo.app^
 ||pisang138.app^
+||pisang178.app^
 ||pisang4d.app^
 ||pisang69.app^
 ||pisang77.app^
 ||pisang777.app^
 ||pisang88.app^
 ||pisangslot.app^
+||pisangtogel.app^
+||pisangtoto.app^
 ||pisauselatan.app^
 ||piubet.app^
 ||pixelpeople.app^
@@ -49982,6 +50030,7 @@
 ||polaslot138.app^
 ||polatradisibet.app^
 ||polautama-win.app^
+||polisislot.app^
 ||polisitogel.app^
 ||library.poltekkes-maluku.app^
 ||slot.poltekkes-maluku.app^
@@ -50631,6 +50680,8 @@
 ||pornwebs.app^
 ||pornwebsite.app^
 ||pornworks.app^
+||poros77.app^
+||poros777.app^
 ||poros77apk.app^
 ||portbet88.app^
 ||bazaar.portfolioa.app^
@@ -51185,6 +51236,7 @@
 ||rajawalitoto.app^
 ||rajawd777.app^
 ||rajawin.app^
+||rajawin303.app^
 ||rajazeus.app^
 ||rajbet-apk.app^
 ||rajemplooyee.app^
@@ -52176,6 +52228,7 @@
 ||sensational77.app^
 ||senyumtoto.app^
 ||sepakbolacc.app^
+||sepedatogel.app^
 ||sepianba.app^
 ||lucky.sepin.app^
 ||sepuh77.app^
@@ -52899,6 +52952,7 @@
 ||studygang.app^
 ||studyplanmaker.app^
 ||suara.app^
+||suara4d.app^
 ||subporn.app^
 ||subur88wap.app^
 ||sg88.sudarshangears.app^
@@ -53109,6 +53163,7 @@
 ||poa88.take.app^
 ||rtpslothariini.take.app^
 ||takeaways.app^
+||taksi4d.app^
 ||talamubi.app^
 ||talibet.app^
 ||talos168.app^
@@ -53393,6 +53448,8 @@
 ||tikthots.app^
 ||tiktok-18.app^
 ||tiktokmonetize.app^
+||tikus4d.app^
+||tikustogel.app^
 ||tim138.app^
 ||file.timecaps.app^
 ||timetotest.app^
@@ -53884,6 +53941,9 @@
 ||usun888.app^
 ||ut9win.app^
 ||utabet.app^
+||utama4d.app^
+||utama88.app^
+||utamabet.app^
 ||uu31.app^
 ||uubdt.app^
 ||uujl.app^
@@ -80112,6 +80172,7 @@
 ||raksasa.vercel.app^
 ||raksasa99-imper.vercel.app^
 ||raksasaslot.vercel.app^
+||rakyat303-amp.vercel.app^
 ||rakyat66-horizon.vercel.app^
 ||rakyatsejahterabet.vercel.app^
 ||rallyx-eight.vercel.app^
@@ -160574,6 +160635,7 @@
 ||pornvip2.asia^
 ||pornxnxx.asia^
 ||pornxxx.asia^
+||poros77.asia^
 ||portal138.asia^
 ||portal138login.asia^
 ||portal77.asia^
@@ -162218,6 +162280,7 @@
 ||royalwinpro.asia^
 ||rozo28.asia^
 ||rp1m.asia^
+||rp2vip.asia^
 ||rp77.asia^
 ||rp88.asia^
 ||rp99login.asia^
@@ -167332,6 +167395,7 @@
 ||usun68.asia^
 ||ut9win.asia^
 ||utama4d.asia^
+||utama88.asia^
 ||utamatoto.asia^
 ||utanba.asia^
 ||utarea.asia^
@@ -199672,6 +199736,7 @@
 ||pokerpair88.bar^
 ||pokerplasa.bar^
 ||pokokpisang.bar^
+||polisitogel.bar^
 ||w1.polisitogel.bar^
 ||w10.polisitogel.bar^
 ||w11.polisitogel.bar^
@@ -199692,6 +199757,7 @@
 ||w25.polisitogel.bar^
 ||w26.polisitogel.bar^
 ||w27.polisitogel.bar^
+||w28.polisitogel.bar^
 ||w3.polisitogel.bar^
 ||w4.polisitogel.bar^
 ||w5.polisitogel.bar^
@@ -200120,6 +200186,7 @@
 ||silverstandard.bar^
 ||simanisladang.bar^
 ||simantan.bar^
+||simbolslot.bar^
 ||simenang02.bar^
 ||simenang1.bar^
 ||simenang2.bar^
@@ -247767,6 +247834,7 @@
 ||permatawin.bet^
 ||permen138.bet^
 ||persianaa.bet^
+||persiktoto.bet^
 ||pertamabet88.bet^
 ||pertaruhan.bet^
 ||peryaplay.bet^
@@ -248442,12 +248510,14 @@
 ||pirlotvhd.bet^
 ||pisang123.bet^
 ||pisang138.bet^
+||pisang178.bet^
 ||pisang69.bet^
 ||pisang77.bet^
 ||pisang777.bet^
 ||pisang888.bet^
 ||pisangbet.bet^
 ||pisangslot.bet^
+||pisangtoto.bet^
 ||pishbini90bet.bet^
 ||piso.bet^
 ||pisogame.bet^
@@ -248929,6 +248999,7 @@
 ||porno.bet^
 ||ru.porno.bet^
 ||pornvideo.bet^
+||poros77.bet^
 ||porschepg7.bet^
 ||porsches88.bet^
 ||portaltoto.bet^
@@ -251406,6 +251477,7 @@
 ||simba2.bet^
 ||simba4d.bet^
 ||simba9.bet^
+||simbolslot.bet^
 ||giris.simdibahisler.bet^
 ||simonsays.bet^
 ||simorgh.bet^
@@ -252540,6 +252612,7 @@
 ||su7777.bet^
 ||sua777.bet^
 ||suaescolhacerta.bet^
+||suara4d.bet^
 ||sub-stgg.bet^
 ||subjav.bet^
 ||subrtpsantagg.bet^
@@ -253027,6 +253100,8 @@
 ||take10.bet^
 ||take5.bet^
 ||takjub4d.bet^
+||taksi4d.bet^
+||taksi88.bet^
 ||taksim303.bet^
 ||taktik90.bet^
 ||takwirabet.bet^
@@ -254963,6 +255038,8 @@
 ||usun888.bet^
 ||ut9win.bet^
 ||utah168.bet^
+||utama4d.bet^
+||utama88.bet^
 ||utamabet.bet^
 ||utansvensklicens.bet^
 ||utbet.bet^
@@ -259101,6 +259178,7 @@
 ||pokervovo.bid^
 ||pokervqq.bid^
 ||polahokibet88.bid^
+||w1.polisitogel.bid^
 ||porn555.bid^
 ||porncartoonflash.bid^
 ||porncartoongames.bid^
@@ -314486,7 +314564,9 @@
 ||persberichtschrijven.biz^
 ||persian88.biz^
 ||persiankitty.biz^
+||persik88.biz^
 ||persikslot.biz^
+||persikwin.biz^
 ||personal-statements.biz^
 ||pertamabet88.biz^
 ||pertamabet88jp.biz^
@@ -315077,7 +315157,9 @@
 ||pisang123pioneer.biz^
 ||pisang123rtp.biz^
 ||pisang138.biz^
+||pisang168.biz^
 ||pisang178.biz^
+||pisang4d.biz^
 ||pisang77.biz^
 ||pisang88.biz^
 ||pisang99.biz^
@@ -315089,9 +315171,11 @@
 ||pisangemas4dslot.biz^
 ||pisangijo.biz^
 ||pisangoreng.biz^
+||pisangslot.biz^
 ||pisangtogel.biz^
 ||pisangtoto.biz^
 ||pisangtotomahjong.biz^
+||pisangwin.biz^
 ||pisaukeren.biz^
 ||pisces88.biz^
 ||pisceslogin.biz^
@@ -321471,6 +321555,17 @@
 ||sakuraslot.biz^
 ||sakutoto.biz^
 ||contra.salacontradesinformacao.biz^
+||salak123.biz^
+||salak138.biz^
+||salak168.biz^
+||salak4d.biz^
+||salak69.biz^
+||salak77.biz^
+||salak88.biz^
+||salak99.biz^
+||salakbet.biz^
+||salaktoto.biz^
+||salakwin.biz^
 ||salalot.biz^
 ||salam123.biz^
 ||salam303.biz^
@@ -772293,7 +772388,9 @@
 ||pisangbet.cc^
 ||pisangbet88.cc^
 ||pisangbetlink.cc^
+||pisangslot.cc^
 ||asia.pisangsusu.cc^
+||pisangwin.cc^
 ||piscesbmw.cc^
 ||piscesford.cc^
 ||pisceshonda.cc^
@@ -773729,6 +773826,7 @@
 ||pororo4d.cc^
 ||pororoabadi.cc^
 ||pororoslot.cc^
+||pro.poros77yes.cc^
 ||jagoan.porosclub.cc^
 ||kam.porosfc.cc^
 ||portalgacor.cc^
@@ -778614,6 +778712,7 @@
 ||rp369rtp.cc^
 ||rp524.cc^
 ||rp55.cc^
+||rp55apk.cc^
 ||rp5game.cc^
 ||rp666game.cc^
 ||rp66net.cc^
@@ -787194,6 +787293,7 @@
 ||super805.cc^
 ||super85.cc^
 ||super888.cc^
+||super88vip.cc^
 ||super99.cc^
 ||site01.superabbit77.cc^
 ||superace88.cc^
@@ -1077212,6 +1077312,7 @@
 ||mudahakseswings138.cfd^
 ||mudahjp.cfd^
 ||mudahkan.cfd^
+||tikuspoker.mudahlupa.cfd^
 ||mudahmenangwings.cfd^
 ||mueangdon.cfd^
 ||mugetogel.cfd^
@@ -1167357,6 +1167458,7 @@
 ||pelangiwarni.click^
 ||amp.pelantapipasti.click^
 ||pelarianmu.click^
+||pelaut88.click^
 ||pelayananterbaikk.click^
 ||peli-inyong.click^
 ||pelicancasifreespins.click^
@@ -1167686,6 +1167788,7 @@
 ||persiann.click^
 ||fasthoki4d.persiapanberenang.click^
 ||persiklembayung.click^
+||persiktoto.click^
 ||persikwin.click^
 ||persikwin88.click^
 ||personals.click^
@@ -1168421,6 +1168524,7 @@
 ||pisang123rtpnew.click^
 ||m.pisang178.click^
 ||pisang69.click^
+||pisangpro.pisang69five.click^
 ||pisangambon.click^
 ||pisangbakar.click^
 ||pisangbesar.click^
@@ -1170651,6 +1170755,7 @@
 ||pornxp.click^
 ||pornxxx.click^
 ||xn--2jrx35d.pornyjs.click^
+||poros77.click^
 ||porrfilm.click^
 ||ar.porrfilm.click^
 ||bg.porrfilm.click^
@@ -1185197,6 +1185302,7 @@
 ||sawo4djp.click^
 ||sawo4djp2.click^
 ||sawo4djp5.click^
+||sawogcr.click^
 ||sayabisa.click^
 ||sayaka1.click^
 ||sayang138.click^
@@ -1192860,6 +1192966,7 @@
 ||amp.tiktokonthefloor.click^
 ||tiktokpaylater.click^
 ||hook.tiktokvikikng88.click^
+||tikus4d.click^
 ||tikus778.click^
 ||tilerhinds.click^
 ||tilersolid.click^
@@ -1195378,6 +1195485,7 @@
 ||uspin777x.click^
 ||ut9win.click^
 ||utah168.click^
+||utama88.click^
 ||utama88g.click^
 ||utama88i.click^
 ||utama88j.click^
@@ -1253395,6 +1253503,7 @@
 ||ww6.pemburutogel.club^
 ||ww7.pemburutogel.club^
 ||pemenang777.club^
+||pemilutoto.club^
 ||pemuda99.club^
 ||pemudagamers.club^
 ||pen-jara-889.club^
@@ -1253624,6 +1253733,7 @@
 ||permen138.club^
 ||permentg.club^
 ||persija.club^
+||persiktoto.club^
 ||personalbesttrainingstudio.personalbesttrainingstudio.club^
 ||pertama-toto.club^
 ||pertamabet88.club^
@@ -1255877,6 +1255987,7 @@
 ||pororo4d.club^
 ||pororoslot.club^
 ||poros77.club^
+||poros777.club^
 ||porr24.club^
 ||portal88.club^
 ||portalbolaroma77.club^
@@ -1265906,6 +1266017,7 @@
 ||styleyou.club^
 ||suaka999.club^
 ||suapwasit.club^
+||suara303.club^
 ||suara4d.club^
 ||suara89.club^
 ||suara89c.club^
@@ -1267770,6 +1267882,7 @@
 ||tiktokslot88h.club^
 ||tiktokslot88j.club^
 ||tiktokslot88k.club^
+||tikus4d.club^
 ||tikus778.club^
 ||tikuskaya.club^
 ||tikusnegara.club^
@@ -1269925,6 +1270038,7 @@
 ||uswines.club^
 ||ut9win.club^
 ||utama4dip.club^
+||utama88.club^
 ||utama888.club^
 ||utama88j.club^
 ||utama88u.club^
@@ -1274643,6 +1274757,7 @@
 ||thepussypics.cn^
 ||thesexhot.cn^
 ||thewownude.cn^
+||thinkedpow.cn^
 ||chrissy-moran-porn-galleries.thinklosscouns.cn^
 ||thumbpost.cn^
 ||tieners.cn^
@@ -1293348,6 +1293463,7 @@
 ||rolexreplicawatches.com.co^
 ||romeroyjulieta.com.co^
 ||roximar.com.co^
+||rp55.com.co^
 ||rp77.com.co^
 ||rprr.com.co^
 ||rt99.com.co^
@@ -1335824,6 +1335940,7 @@
 ||oixtoto.co^
 ||ojek138.co^
 ||ojek4d.co^
+||ojek55.co^
 ||ojekslot.co^
 ||ojktoto.co^
 ||ojol69.co^
@@ -1337969,6 +1338086,7 @@
 ||pelatihpoker.co^
 ||pelatihslot.co^
 ||pelatihtoto.co^
+||pelaut88.co^
 ||peleslot.co^
 ||peliculasxxxgratis.co^
 ||pelisforte.co^
@@ -1338462,6 +1338580,9 @@
 ||persianku.co^
 ||persibtoto.co^
 ||persik338.co^
+||persik4d.co^
+||persik88.co^
+||persiktogel.co^
 ||persistencemarketresearch.co^
 ||persistentsolutions.co^
 ||personalizate.co^
@@ -1338478,6 +1338599,7 @@
 ||perwiratoto.co^
 ||peryagame.co^
 ||pesat77.co^
+||pesawat123.co^
 ||pesawatbesi.co^
 ||pesawatkenzo.co^
 ||pesawattoto.co^
@@ -1339096,6 +1339218,7 @@
 ||pisanghijau.co^
 ||pisangjitu.co^
 ||pisangslot.co^
+||pisangtogel.co^
 ||pisau4d.co^
 ||pisau88.co^
 ||pisces88superwin.co^
@@ -1349384,6 +1349507,9 @@
 ||simba777.co^
 ||simba789.co^
 ||simbol4d.co^
+||simbol77.co^
+||simbol777.co^
+||simbolslot.co^
 ||simbutparang.co^
 ||building.simeka.co^
 ||construction.simeka.co^
@@ -1350540,6 +1350666,7 @@
 ||slotmachinesonline.co^
 ||slotmade.co^
 ||slotmahjong100.co^
+||slotmain.co^
 ||slotmalam.co^
 ||slotmalaysia.co^
 ||slotmania188.co^
@@ -1353907,6 +1354034,7 @@
 ||tikus4drtpgacor.co^
 ||tikus778.co^
 ||tikus778gacor.co^
+||tikus99.co^
 ||tikuspoker.co^
 ||tikusslot.co^
 ||tilekeo.co^
@@ -1356383,6 +1356511,8 @@
 ||utama777.co^
 ||utama88.co^
 ||utama88a.co^
+||utama99.co^
+||utamabet.co^
 ||utamakangeber88.co^
 ||utamaqq.co^
 ||utamasbobet.co^
@@ -1433118,6 +1433248,7 @@
 ||615137.com^
 ||6151621.com^
 ||6151kjw.com^
+||615area.com^
 ||615xslot.com^
 ||61612a.com^
 ||61615a.com^
@@ -1540034,6 +1540165,7 @@
 ||alsgourmetpizzamenu.com^
 ||alshababdubai.com^
 ||alshahbaapack.com^
+||alshaheedparkmuseums.com^
 ||alshaheenholding.com^
 ||alshahidwitness.com^
 ||alshamey.com^
@@ -1557865,6 +1557997,7 @@
 ||ampking177.com^
 ||ampking403.com^
 ||ampkingceme.com^
+||rakyat123.ampkingdom.com^
 ||meitoto.ampkings.com^
 ||ampkingtoto.com^
 ||ampkios365.com^
@@ -1684924,6 +1685057,7 @@
 ||bannerlove.com^
 ||bannermetro.com^
 ||bannermile.com^
+||tim.bannernanastoto.com^
 ||bannerofthestars.com^
 ||bannerole.com^
 ||banneroverdrive.com^
@@ -1866685,85 +1866819,3 @@
 ||indian720phdpornvideos.blogspot.com^
 ||indianactressbluefilmvideo.blogspot.com^
 ||indianactressseximage.blogspot.com^
-||indianadultbutcams.blogspot.com^
-||indianamarriedsex.blogspot.com^
-||indianandsrilankannewleaks.blogspot.com^
-||indianarabsexvideos.blogspot.com^
-||indianasha.blogspot.com^
-||indianassfucking.blogspot.com^
-||indianauntiesclub.blogspot.com^
-||indianauntieshero.blogspot.com^
-||indianaunty6x.blogspot.com^
-||indianauntyclub.blogspot.com^
-||indianauntyromance.blogspot.com^
-||indianbanglasexlive.blogspot.com^
-||indianbengalisex.blogspot.com^
-||indianbhabhi89.blogspot.com^
-||indianbhabhiji.blogspot.com^
-||indianbhabhinudephoto.blogspot.com^
-||indianbhabhisexnudexxxpics.blogspot.com^
-||indianbhabisexvideos.blogspot.com^
-||indianbigasspics.blogspot.com^
-||indianboldgirls.blogspot.com^
-||indianboobsphotos.blogspot.com^
-||indianboudisexpicgallery.blogspot.com^
-||indianboysnude.blogspot.com^
-||indianbustyteensexyselfshotxxx.blogspot.com^
-||indiancallgirlnumber.blogspot.com^
-||indiancallgirlz.blogspot.com^
-||indiancamporn.blogspot.com^
-||indiancollageteen.blogspot.com^
-||indiancollegegirlsforsex.blogspot.com^
-||indiancuckoldposts.blogspot.com^
-||indianculture24.blogspot.com^
-||indiandatingforsex.blogspot.com^
-||indiandeshiromancex.blogspot.com^
-||indiandesi-sex.blogspot.com^
-||indiandesibabeseximage.blogspot.com^
-||indiandesibhabhixxxvideos.blogspot.com^
-||indiandesidownloads.blogspot.com^
-||indiandesigirlssex.blogspot.com^
-||indiandesisexforu.blogspot.com^
-||indiandesisexygirls.blogspot.com^
-||indiandesiteen.blogspot.com^
-||indianescortporn.blogspot.com^
-||indianewszzz.blogspot.com^
-||indianfreesexvideos.blogspot.com^
-||indianfuckpics1.blogspot.com^
-||indianfucksuck.blogspot.com^
-||indiangamblingcasinowwkbln.blogspot.com^
-||indiangamingcasinoymigr.blogspot.com^
-||indiangayboys.blogspot.com^
-||indiangayboysmen.blogspot.com^
-||indiangaysexx.blogspot.com^
-||indiangirls3x.blogspot.com^
-||indiangirlsexphoto.blogspot.com^
-||indiangirlsexy.blogspot.com^
-||indiangirlsnudephotos.blogspot.com^
-||indiangirlsnudepic.blogspot.com^
-||indiangirlspornmovies.blogspot.com^
-||indiangirlx.blogspot.com^
-||indianhornybitches.blogspot.com^
-||indianhotbabes.blogspot.com^
-||indianhotboobies.blogspot.com^
-||indianhotgirls123.blogspot.com^
-||indianhothunks.blogspot.com^
-||indianhotpornvideos.blogspot.com^
-||indianhotstories2016.blogspot.com^
-||indianhottits.blogspot.com^
-||indianhotwomen2.blogspot.com^
-||indianhousewivesauntiesbhabhis.blogspot.com^
-||indianhqporn.blogspot.com^
-||indianimagegirls.blogspot.com^
-||indianinterracial.blogspot.com^
-||indianlady143.blogspot.com^
-||indianlankagirls.blogspot.com^
-||indianleakmms.blogspot.com^
-||indianlesbiansex.blogspot.com^
-||indianmallushot.blogspot.com^
-||indianmasalamovies.blogspot.com^
-||indianmasalapixs.blogspot.com^
-||indianmasalaworald.blogspot.com^
-||indianmasalazz.blogspot.com^
-||indianmms-clips.blogspot.com^
-||indianmms-scandal.blogspot.com^
