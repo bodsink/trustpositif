@@ -1,7 +1,20 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122902
+! Serial: 26122903
 ! Part: 04/06
+||forcehumaine.fr^
+||forezbootcamp.fr^
+||forfait-ski.fr^
+||forge-utile.fr^
+||forma13.fr^
+||formation-google-earth.fr^
+||bellesetsexy.forumactif.fr^
+||sans-contraintes.forumactif.fr^
+||forumfraise.fr^
+||becahet.forumpro.fr^
+||cometas.forumpro.fr^
+||melodieparty.forumpro.fr^
+||forwardpulse.fr^
 ||forwardzonepath.fr^
 ||foterotik.fr^
 ||fotocommunity.fr^
@@ -529621,6 +529634,7 @@
 ||blog-amateur.info^
 ||blog-catalog.info^
 ||app.blog-king.info^
+||apps.blog-king.info^
 ||blog16.info^
 ||blog1asiatogel88.info^
 ||blog1ekotogel.info^
@@ -899199,6 +899213,7 @@
 ||kiss88toto.lat^
 ||kiss8toto.lat^
 ||web76_drakor.kita.lat^
+||web76drakor.kita.lat^
 ||kita-iklan4d.lat^
 ||kitaafk77.lat^
 ||kitaarah4d.lat^
@@ -1260699,7 +1260714,9 @@
 ||drakorindo78.kita.mom^
 ||web19_on_drakor.kita.mom^
 ||web32_drakor.kita.mom^
+||web32drakor.kita.mom^
 ||web64_nonton-drakor.kita.mom^
+||web64nonton-drakor.kita.mom^
 ||xdrakor39.kita.mom^
 ||kitabet138-go.mom^
 ||kitamain.mom^
@@ -1631217,6 +1631234,7 @@
 ||tv.nontondrama.my^
 ||tv1.nontondrama.my^
 ||tv4.nontondrama.my^
+||tv9.nontondrama.my^
 ||nosrtp.my^
 ||novid.my^
 ||02-togel.novid.my^
@@ -1728519,15 +1728537,3 @@
 ||wild-stars-slot-free-play.csharptuts.net^
 ||wildfire-wins-extreme-slot-free-play.csharptuts.net^
 ||win-togel-login.csharptuts.net^
-||win138.csharptuts.net^
-||winslot.csharptuts.net^
-||winsortoto-togel.csharptuts.net^
-||withdraw-cambodia-togel.csharptuts.net^
-||wow-888-slot-login.csharptuts.net^
-||wrestlemania-37.csharptuts.net^
-||www-888-slot.csharptuts.net^
-||www-data-keluaran-togel-hongkong.csharptuts.net^
-||www-indotogel-net.csharptuts.net^
-||www-mawartoto1717683641377330.csharptuts.net^
-||x-slot-888.csharptuts.net^
-||xboplay.csharptuts.net^

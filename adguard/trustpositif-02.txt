@@ -1,7 +1,13 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122902
+! Serial: 26122903
 ! Part: 02/06
+||horsexxxhubnting.blogspot.com^
+||horsexyz.blogspot.com^
+||horuseyee.blogspot.com^
+||horvet.blogspot.com^
+||hosea88.blogspot.com^
+||hosea88bet.blogspot.com^
 ||hoshisakiseira.blogspot.com^
 ||hosleosigfi.blogspot.com^
 ||hosojibef.blogspot.com^
@@ -43534,6 +43540,7 @@
 ||orangejavsub.blogspot.com^
 ||orangeogre.blogspot.com^
 ||orangkamparsunaipadi.blogspot.com^
+||orangmesumviralkan.blogspot.com^
 ||orangsirau.blogspot.com^
 ||orangviral2025.blogspot.com^
 ||orawaorawi.blogspot.com^
@@ -1835418,13 +1835425,3 @@
 ||rajagacorstore.com^
 ||rajagacorsuhu.com^
 ||rajagacorsun.com^
-||rajagacorsuper.com^
-||rajagacorsyap.com^
-||rajagacortepat.com^
-||rajagacortoday.com^
-||rajagacortop.com^
-||rajagacorup.com^
-||rajagacorupdate.com^
-||rajagacorurl.com^
-||rajagacorvip.com^
-||rajagacorvpn.com^

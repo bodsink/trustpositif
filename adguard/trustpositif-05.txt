@@ -1,7 +1,19 @@
 ! Title: Trust Positif Kominfo part 05 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122902
+! Serial: 26122903
 ! Part: 05/06
+||win138.csharptuts.net^
+||winslot.csharptuts.net^
+||winsortoto-togel.csharptuts.net^
+||withdraw-cambodia-togel.csharptuts.net^
+||wow-888-slot-login.csharptuts.net^
+||wrestlemania-37.csharptuts.net^
+||www-888-slot.csharptuts.net^
+||www-data-keluaran-togel-hongkong.csharptuts.net^
+||www-indotogel-net.csharptuts.net^
+||www-mawartoto1717683641377330.csharptuts.net^
+||x-slot-888.csharptuts.net^
+||xboplay.csharptuts.net^
 ||yoktogel-login.csharptuts.net^
 ||yypaus.csharptuts.net^
 ||zeus-888-slot.csharptuts.net^
@@ -430378,6 +430390,7 @@
 ||kolonel168yuk.online^
 ||koloniseru.online^
 ||kolossslots2023.online^
+||kolpri.online^
 ||kolubarskioglasi.online^
 ||komachineseonsol.online^
 ||komandan4d.online^
@@ -729133,6 +729146,7 @@
 ||iotbc2024.org^
 ||iotei.org^
 ||iotogel.org^
+||app.iotra.org^
 ||iottalent.org^
 ||iotweek.org^
 ||iotws.org^
@@ -818545,6 +818559,7 @@
 ||pgpkeckaduhejo.org^
 ||pgpkeckediri.org^
 ||app.pgpkecketol.org^
+||apps.pgpkecketol.org^
 ||pgpkeckintamani.org^
 ||pgpkeckuala.org^
 ||pgpkeckualapesisir.org^
@@ -1905079,6 +1905094,7 @@
 ||profitable.animatic.store^
 ||proxifier.animatic.store^
 ||rezo.animatic.store^
+||animeindo.store^
 ||animeloversense.store^
 ||animess.store^
 ||anitayarn.store^
@@ -1932879,6 +1932895,7 @@
 ||filmblurayku.store^
 ||filmeshdgratis.store^
 ||filmguruviral.store^
+||filmjapan.store^
 ||filmjepang.store^
 ||filmkuy21.store^
 ||filmnesia.store^
@@ -2017142,6 +2017159,7 @@
 ||viralviralabg.store^
 ||viralwikwik.store^
 ||viralwin788.store^
+||viralyandex.store^
 ||virdsam.store^
 ||virgo123.store^
 ||virgo138.store^
@@ -2055087,6 +2055105,7 @@
 ||toparmyslot88.today^
 ||topdewagacor77.today^
 ||topgamingstore77.today^
+||topglobal.today^
 ||topimiring77.today^
 ||toponlinecasinos.today^
 ||topslot.today^
@@ -2070759,28 +2070778,3 @@
 ||1137oc.7sq9wbrb.top^
 ||11397oc.7sq9wbrb.top^
 ||113c.7sq9wbrb.top^
-||113oc.7sq9wbrb.top^
-||1147oc.7sq9wbrb.top^
-||11497oc.7sq9wbrb.top^
-||114c.7sq9wbrb.top^
-||114oc.7sq9wbrb.top^
-||1157oc.7sq9wbrb.top^
-||11597oc.7sq9wbrb.top^
-||115c.7sq9wbrb.top^
-||115oc.7sq9wbrb.top^
-||1167oc.7sq9wbrb.top^
-||11697oc.7sq9wbrb.top^
-||116c.7sq9wbrb.top^
-||116oc.7sq9wbrb.top^
-||1177oc.7sq9wbrb.top^
-||11797oc.7sq9wbrb.top^
-||117c.7sq9wbrb.top^
-||117oc.7sq9wbrb.top^
-||1187oc.7sq9wbrb.top^
-||11897oc.7sq9wbrb.top^
-||118c.7sq9wbrb.top^
-||118oc.7sq9wbrb.top^
-||1197oc.7sq9wbrb.top^
-||11997oc.7sq9wbrb.top^
-||119c.7sq9wbrb.top^
-||119oc.7sq9wbrb.top^

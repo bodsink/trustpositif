@@ -1,7 +1,32 @@
 ! Title: Trust Positif Kominfo part 06 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122902
+! Serial: 26122903
 ! Part: 06/06
+||113oc.7sq9wbrb.top^
+||1147oc.7sq9wbrb.top^
+||11497oc.7sq9wbrb.top^
+||114c.7sq9wbrb.top^
+||114oc.7sq9wbrb.top^
+||1157oc.7sq9wbrb.top^
+||11597oc.7sq9wbrb.top^
+||115c.7sq9wbrb.top^
+||115oc.7sq9wbrb.top^
+||1167oc.7sq9wbrb.top^
+||11697oc.7sq9wbrb.top^
+||116c.7sq9wbrb.top^
+||116oc.7sq9wbrb.top^
+||1177oc.7sq9wbrb.top^
+||11797oc.7sq9wbrb.top^
+||117c.7sq9wbrb.top^
+||117oc.7sq9wbrb.top^
+||1187oc.7sq9wbrb.top^
+||11897oc.7sq9wbrb.top^
+||118c.7sq9wbrb.top^
+||118oc.7sq9wbrb.top^
+||1197oc.7sq9wbrb.top^
+||11997oc.7sq9wbrb.top^
+||119c.7sq9wbrb.top^
+||119oc.7sq9wbrb.top^
 ||11c.7sq9wbrb.top^
 ||11oc.7sq9wbrb.top^
 ||1207oc.7sq9wbrb.top^
@@ -518935,6 +518960,7 @@
 ||sobat168.website^
 ||sobat4d.website^
 ||sobatboss.website^
+||sobatfilm.website^
 ||sobatjp.website^
 ||sobatjpku.website^
 ||sobatkeren.website^
@@ -536386,6 +536412,7 @@
 ||siapbossq.wiki^
 ||siaptempur.wiki^
 ||sibayak99.wiki^
+||sibeep.wiki^
 ||sibokep.wiki^
 ||sibolga4d.wiki^
 ||sibuk99.wiki^
@@ -537938,6 +537965,7 @@
 ||toptoto.wiki^
 ||toptren.wiki^
 ||toptrend.wiki^
+||toptrending.wiki^
 ||topuikangenwin.wiki^
 ||topvideoviralindo.wiki^
 ||topvpn.wiki^
@@ -590828,6 +590856,7 @@
 ||top805host.work^
 ||top805sport.work^
 ||topari.work^
+||topglobal.work^
 ||topimiring77.work^
 ||toppedro88.work^
 ||topslot88.work^

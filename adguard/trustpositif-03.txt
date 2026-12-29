@@ -1,7 +1,17 @@
 ! Title: Trust Positif Kominfo part 03 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122902
+! Serial: 26122903
 ! Part: 03/06
+||rajagacorsuper.com^
+||rajagacorsyap.com^
+||rajagacortepat.com^
+||rajagacortoday.com^
+||rajagacortop.com^
+||rajagacorup.com^
+||rajagacorupdate.com^
+||rajagacorurl.com^
+||rajagacorvip.com^
+||rajagacorvpn.com^
 ||rajagacorvvip.com^
 ||rajagacorvvvip.com^
 ||rajagacorweb.com^
@@ -802975,6 +802985,7 @@
 ||userbet88.com^
 ||userbilisim.com^
 ||userbiola.com^
+||tv1.userbokep.com^
 ||userbola.com^
 ||userbola99.com^
 ||userbolaindo.com^
@@ -1130860,6 +1130871,7 @@
 ||yegonghaose14.com^
 ||yegthecomeup.com^
 ||horses.yeguadavaldeolivas.com^
+||yeguodj.com^
 ||yehclub.com^
 ||yehdo.com^
 ||yeheyuanstudio.com^
@@ -1704650,7 +1704662,9 @@
 ||kingwaduk.fit^
 ||web11_drakor.kita.fit^
 ||web32_drakor.kita.fit^
+||web32drakor.kita.fit^
 ||web39_drama.kita.fit^
+||web39drama.kita.fit^
 ||kitabet138n.fit^
 ||kitabpjs777.fit^
 ||havanabali.kitacafe.fit^
@@ -1732380,16 +1732394,3 @@
 ||folledegangbangs.fr^
 ||fontguenand.fr^
 ||kawaki-goo.footbal.fr^
-||forcehumaine.fr^
-||forezbootcamp.fr^
-||forfait-ski.fr^
-||forge-utile.fr^
-||forma13.fr^
-||formation-google-earth.fr^
-||bellesetsexy.forumactif.fr^
-||sans-contraintes.forumactif.fr^
-||forumfraise.fr^
-||becahet.forumpro.fr^
-||cometas.forumpro.fr^
-||melodieparty.forumpro.fr^
-||forwardpulse.fr^

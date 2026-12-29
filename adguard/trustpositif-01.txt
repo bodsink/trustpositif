@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26122902
+! Serial: 26122903
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||91.250.248.56^
@@ -192982,6 +192982,7 @@
 ||jitutoto77.baby^
 ||jiwaku88blue.baby^
 ||jktjkt.baby^
+||jmbtviral.baby^
 ||jnetoto.baby^
 ||jnt6d.baby^
 ||joinafk77.baby^
@@ -193269,8 +193270,11 @@
 ||drakorkita74.kita.baby^
 ||web20_drama.kita.baby^
 ||web23_on_drakor.kita.baby^
+||web23ondrakor.kita.baby^
 ||web71_nonton-drakor.kita.baby^
+||web71nonton-drakor.kita.baby^
 ||web8_drakor.kita.baby^
+||web8drakor.kita.baby^
 ||kita-iklan4d.baby^
 ||kitaarah4d.baby^
 ||kitabisa99.baby^
@@ -1438471,6 +1438475,7 @@
 ||678mei.com^
 ||678rao.com^
 ||678short1.com^
+||678short4.com^
 ||678short5.com^
 ||678shortvideo5.com^
 ||678win.com^
@@ -1818659,6 +1818664,7 @@
 ||beritaterkinihobiqq.blogspot.com^
 ||beritaterkinihotnews.blogspot.com^
 ||beritaterkinijuragan.blogspot.com^
+||beritaterkininewsjakarta.blogspot.com^
 ||beritaterkiniopera99.blogspot.com^
 ||beritaterkinipp.blogspot.com^
 ||beritaterkiniseasia.blogspot.com^
@@ -1867413,9 +1867419,3 @@
 ||horsefuckmomhardlyvideo.blogspot.com^
 ||horseracinggambling.blogspot.com^
 ||horsesframarwild.blogspot.com^
-||horsexxxhubnting.blogspot.com^
-||horsexyz.blogspot.com^
-||horuseyee.blogspot.com^
-||horvet.blogspot.com^
-||hosea88.blogspot.com^
-||hosea88bet.blogspot.com^
