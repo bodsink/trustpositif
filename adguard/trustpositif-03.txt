@@ -1,7 +1,19 @@
 ! Title: Trust Positif Kominfo part 03 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26123102
+! Serial: 26123104
 ! Part: 03/06
+||queen-japan168.com^
+||queen-lingerie.com^
+||queen-sex.com^
+||queen-sgpslot.com^
+||queen-suka77.com^
+||queen-toto.com^
+||queen123slot.com^
+||queen138.com^
+||queen138slot.com^
+||queen13au.com^
+||queen169.com^
+||queen303.com^
 ||queen33.com^
 ||queen33x.com^
 ||queen365slot.com^
@@ -439961,6 +439973,7 @@
 ||spiritedjourneyinn.com^
 ||spiritespressollc.com^
 ||spiritfilledchristianliving.com^
+||app.spiritflighthub.com^
 ||spiritgayandlesbiansingles.com^
 ||spiritgyde.com^
 ||spirithelps.com^
@@ -1694818,6 +1694831,7 @@
 ||abc8.digital^
 ||abctoto.digital^
 ||amp.abctoto.digital^
+||abgviral.digital^
 ||abidin.digital^
 ||abidintoto.digital^
 ||abk.digital^
@@ -1737332,13 +1737346,3 @@
 ||jvs-88-slot-login.dunkheim.fr^
 ||k-link-indonesia-home.dunkheim.fr^
 ||k1-togel.dunkheim.fr^
-||kabar-toto.dunkheim.fr^
-||kabartoto-rtp.dunkheim.fr^
-||kaca-138-slot.dunkheim.fr^
-||kaca-arloji.dunkheim.fr^
-||kaca-slot.dunkheim.fr^
-||kacang-bet.dunkheim.fr^
-||kacang-turbo.dunkheim.fr^
-||kacaslot.dunkheim.fr^
-||kadal-2d-togel.dunkheim.fr^
-||kadal-langit.dunkheim.fr^

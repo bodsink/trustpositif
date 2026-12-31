@@ -1,7 +1,17 @@
 ! Title: Trust Positif Kominfo part 04 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26123102
+! Serial: 26123104
 ! Part: 04/06
+||kabar-toto.dunkheim.fr^
+||kabartoto-rtp.dunkheim.fr^
+||kaca-138-slot.dunkheim.fr^
+||kaca-arloji.dunkheim.fr^
+||kaca-slot.dunkheim.fr^
+||kacang-bet.dunkheim.fr^
+||kacang-turbo.dunkheim.fr^
+||kacaslot.dunkheim.fr^
+||kadal-2d-togel.dunkheim.fr^
+||kadal-langit.dunkheim.fr^
 ||kadal-no-togel.dunkheim.fr^
 ||kadal-togel.dunkheim.fr^
 ||kadal-togel-4d.dunkheim.fr^
@@ -152963,6 +152973,7 @@
 ||superbet388.health^
 ||suryabulan.health^
 ||tektokbet.health^
+||terbit21.health^
 ||kelompok.theinsidestory.health^
 ||kelompok1.theinsidestory.health^
 ||theragenix.health^
@@ -1721167,9 +1721178,3 @@
 ||grage-hotel-bengkulu.blueridgeplasticsurgery.net^
 ||gramedia-lampung.blueridgeplasticsurgery.net^
 ||group-presidenttoto.blueridgeplasticsurgery.net^
-||guatogel.blueridgeplasticsurgery.net^
-||gym-bali.blueridgeplasticsurgery.net^
-||hadits-anak-anak.blueridgeplasticsurgery.net^
-||hahaslot.blueridgeplasticsurgery.net^
-||haircode-kokas.blueridgeplasticsurgery.net^
-||hakim4d.blueridgeplasticsurgery.net^

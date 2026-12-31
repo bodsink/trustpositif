@@ -1,7 +1,26 @@
 ! Title: Trust Positif Kominfo part 06 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26123102
+! Serial: 26123104
 ! Part: 06/06
+||camnanyccaute.tk^
+||camx1.tk^
+||camxxx.tk^
+||canbubunwarb.tk^
+||candconferachemes.tk^
+||canduqq.tk^
+||caniseeyourpussy.tk^
+||canresell.tk^
+||capoveparnana.tk^
+||capsabandar.tk^
+||capsabandarq.tk^
+||capsabanting.tk^
+||capsadominoqiu.tk^
+||capsadominoqq.tk^
+||capsaindoqq.tk^
+||capsaonline.tk^
+||capsaqq.tk^
+||capsasusun.tk^
+||capsasusunterbaik.tk^
 ||capsauangasli.tk^
 ||caraberhentijudi.tk^
 ||caracurang.tk^
@@ -565104,6 +565123,7 @@
 ||mamas.wiki^
 ||mamaslot99.wiki^
 ||mamaslot99rtp.wiki^
+||mamaviral.wiki^
 ||mambawingame.wiki^
 ||mambawinking.wiki^
 ||mambawinvip.wiki^

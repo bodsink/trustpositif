@@ -1,7 +1,9 @@
 ! Title: Trust Positif Kominfo part 02 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26123102
+! Serial: 26123104
 ! Part: 02/06
+||gaysexyandnudemen4men.blogspot.com^
+||gaysexymuscle.blogspot.com^
 ||gaysfollandox.blogspot.com^
 ||gayshaggymensclips.blogspot.com^
 ||gayshardcores.blogspot.com^
@@ -109640,6 +109642,7 @@
 ||viralslotgacor.blogspot.com^
 ||viralsosmed2025.blogspot.com^
 ||viralterbaru0289.blogspot.com^
+||viralterbaru2026hariini.blogspot.com^
 ||viralterbaruuuuuuuuuuu.blogspot.com^
 ||viraltercyduk.blogspot.com^
 ||viralterki.blogspot.com^
@@ -136189,6 +136192,7 @@
 ||bocilganteng.com^
 ||bocilgemoy.com^
 ||bocilhd.com^
+||bocilhot.com^
 ||bociljepe.com^
 ||bociljos.com^
 ||bociljoskan.com^
@@ -136197,6 +136201,7 @@
 ||bocilkami.com^
 ||bocilkaya.com^
 ||bocilkita.com^
+||bocillokal.com^
 ||bocilmadu.com^
 ||bocilmantap.com^
 ||bocilmovie.com^
@@ -815329,6 +815334,7 @@
 ||hg999-resmi.com^
 ||hga1050.com^
 ||hgahouse.com^
+||hgai123.com^
 ||hgakuen.com^
 ||hgalleries.com^
 ||hgame365.com^
@@ -1428245,6 +1428251,7 @@
 ||memekcewe.com^
 ||memekcoli.com^
 ||memekcrot.com^
+||memekdoyan.com^
 ||memekgacor.com^
 ||memekgadis.com^
 ||memekgadis21.com^
@@ -1598542,6 +1598549,7 @@
 ||okepastitop.com^
 ||okepaten.com^
 ||okepetir.com^
+||okepindo.com^
 ||okepitupitu.com^
 ||okepkv.com^
 ||okepkv1.com^
@@ -1675838,6 +1675846,7 @@
 ||tanhua-admin-test.peach-av.com^
 ||peach-beauty.com^
 ||peach-depot.com^
+||peach-drama.com^
 ||peach-fuzz.com^
 ||peach-n.com^
 ||peach-soku4.com^
@@ -1757976,6 +1757985,7 @@
 ||pornsnooper.com^
 ||pornsnow.com^
 ||pornso.com^
+||pornsoap.com^
 ||pornsocket.com^
 ||pornsofa.com^
 ||pornsofia.com^
@@ -1832661,15 +1832671,3 @@
 ||menyala.queen-boss.com^
 ||queen-casino.com^
 ||queen-city-recycling.com^
-||queen-japan168.com^
-||queen-lingerie.com^
-||queen-sex.com^
-||queen-sgpslot.com^
-||queen-suka77.com^
-||queen-toto.com^
-||queen123slot.com^
-||queen138.com^
-||queen138slot.com^
-||queen13au.com^
-||queen169.com^
-||queen303.com^

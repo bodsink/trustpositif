@@ -1,6 +1,6 @@
 ! Title: Trust Positif Kominfo part 01 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26123102
+! Serial: 26123104
 ! Part: 01/06
 ||38.54.1.102rtpmposurga^
 ||91.250.248.56^
@@ -1178040,6 +1178040,7 @@
 ||login01.pkvsakong.click^
 ||login02.pkvsakong.click^
 ||login03.pkvsakong.click^
+||lokerkoperasi-merahputihkc.pl1xcz.click^
 ||pl4ywgmvip.click^
 ||pl77luck.click^
 ||pl77way.click^
@@ -1868994,5 +1868995,3 @@
 ||gaysexviz.blogspot.com^
 ||gaysexvp.blogspot.com^
 ||gaysexwithrex.blogspot.com^
-||gaysexyandnudemen4men.blogspot.com^
-||gaysexymuscle.blogspot.com^

@@ -1,7 +1,13 @@
 ! Title: Trust Positif Kominfo part 05 of 06
 ! Description: Blocklist converted from RPZ trustpositifkominfo for AdGuard Home
-! Serial: 26123102
+! Serial: 26123104
 ! Part: 05/06
+||guatogel.blueridgeplasticsurgery.net^
+||gym-bali.blueridgeplasticsurgery.net^
+||hadits-anak-anak.blueridgeplasticsurgery.net^
+||hahaslot.blueridgeplasticsurgery.net^
+||haircode-kokas.blueridgeplasticsurgery.net^
+||hakim4d.blueridgeplasticsurgery.net^
 ||handle-gas-kapal.blueridgeplasticsurgery.net^
 ||hanny-trihandojo-lesmana.blueridgeplasticsurgery.net^
 ||happy-puppy-dinoyo.blueridgeplasticsurgery.net^
@@ -660411,6 +660417,7 @@
 ||domainehiron.org^
 ||alternatif.domainpedia.org^
 ||domainsiren.org^
+||app.domainsname.org^
 ||viral.domainsname.org^
 ||vt.domainsname.org^
 ||domasex.org^
@@ -900458,6 +900465,7 @@
 ||tellthetruth2016.org^
 ||telochki.org^
 ||telodicoio.org^
+||app.telolet-om.org^
 ||telolet99.org^
 ||telosgreen.org^
 ||gayguyspics.telrock.org^
@@ -943524,6 +943532,7 @@
 ||astonbet.page^
 ||atlasbet88.page^
 ||au88.page^
+||avtub.page^
 ||ayam4d.page^
 ||bagiqq.page^
 ||bagong4d.page^
@@ -1871862,6 +1871871,7 @@
 ||4wangi787.space^
 ||4wangi787new.space^
 ||4x4bet123.space^
+||4xplay.space^
 ||4zeus8m.space^
 ||5-bos868.space^
 ||5-elang.space^
@@ -2000482,6 +2000492,7 @@
 ||newttgg.store^
 ||newvalir4d.store^
 ||newvegas99.store^
+||newviralindonesia.store^
 ||newwestpress.store^
 ||newwinpos787.store^
 ||newyear-rajaolympus.store^
@@ -2066094,22 +2066105,3 @@
 ||cam69sluts.tk^
 ||cambabesfree.tk^
 ||camhealths.tk^
-||camnanyccaute.tk^
-||camx1.tk^
-||camxxx.tk^
-||canbubunwarb.tk^
-||candconferachemes.tk^
-||canduqq.tk^
-||caniseeyourpussy.tk^
-||canresell.tk^
-||capoveparnana.tk^
-||capsabandar.tk^
-||capsabandarq.tk^
-||capsabanting.tk^
-||capsadominoqiu.tk^
-||capsadominoqq.tk^
-||capsaindoqq.tk^
-||capsaonline.tk^
-||capsaqq.tk^
-||capsasusun.tk^
-||capsasusunterbaik.tk^
